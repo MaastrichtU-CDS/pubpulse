@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-23",
+ "checked_at": "2026-11-30",
  "people": {
   "ralph-brecheisen": {
    "name": "Ralph Brecheisen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leroy-volmer",
     "andre-dekker",
@@ -14,12 +14,10 @@
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
-   "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
-   ],
-   "complete": false,
+   "errors": [],
+   "complete": true,
    "orcid_decision": "known",
-   "scholar_decision": "deferred",
+   "scholar_decision": "not_found",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": "0000-0001-9937-2602",
@@ -29,10 +27,11 @@
   },
   "anshu-ankolekar": {
    "name": "Anshu Ankolekar",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "rianne-fijten",
     "anniek-van-hienen",
-    "rianne-fijten"
+    "simone-mingels"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -51,7 +50,7 @@
   },
   "joshi-hogenboom": {
    "name": "Joshi Hogenboom",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "andre-dekker",
@@ -61,18 +60,16 @@
     "ashish-jha",
     "rianne-fijten",
     "umesh-kumar-baburao-sherkhane",
-    "ananya-choudhury",
     "marine-jacquemin",
+    "ananya-choudhury",
     "luis-sanchez-gomez"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
-   "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
-   ],
-   "complete": false,
+   "errors": [],
+   "complete": true,
    "orcid_decision": "known",
-   "scholar_decision": "deferred",
+   "scholar_decision": "not_found",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": "0000-0003-1278-3295",
@@ -82,7 +79,7 @@
   },
   "leroy-volmer": {
    "name": "Leroy Volmer",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "leonard-wee",
@@ -93,18 +90,30 @@
     "hossein-rahmani",
     "zhen-zang",
     "leonard-nurnberg",
+    "hannah-mary-thomas",
     "rianne-fijten",
     "zhenwei-shi",
     "aiara-lobo-gomes"
    ],
    "orcid_candidates": [],
-   "scholar_candidates": [],
-   "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
+   "scholar_candidates": [
+    {
+     "id": "hLFoDd0AAAAJ",
+     "url": "https://scholar.google.com/citations?user=hLFoDd0AAAAJ",
+     "name": "Müller Pierre",
+     "affiliations": "Université d'Aix Marseille, CINaM",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
    ],
-   "complete": false,
+   "errors": [],
+   "complete": true,
    "orcid_decision": "known",
-   "scholar_decision": "deferred",
+   "scholar_decision": "insufficient_evidence",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": "0009-0001-4978-4024",
@@ -519,7 +528,7 @@
   },
   "matthijs-sloep": {
    "name": "Matthijs Sloep",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -538,23 +547,49 @@
   },
   "wenjie-liang": {
    "name": "Wenjie Liang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "petros-kalendralis",
     "andre-dekker",
     "aiara-lobo-gomes",
     "rutger-van-mierlo",
     "jikai-zhou",
-    "cecile-wolfs",
     "anne-lore-bynens",
+    "cecile-wolfs",
     "fariba-tohidinezhad",
     "xuanhe-hou",
     "leonard-wee",
     "en-hu"
    ],
    "orcid_candidates": [],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "whcbnuYAAAAJ",
+     "url": "https://scholar.google.com/citations?user=whcbnuYAAAAJ",
+     "name": "Wenjie Liang",
+     "affiliations": "Institute of Physics, Chinese Academy of Science",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "PS5HsoUAAAAJ",
+     "url": "https://scholar.google.com/citations?user=PS5HsoUAAAAJ",
+     "name": "Yang Luo",
+     "affiliations": "COPSAC, Copenhagen University",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
+   ],
    "errors": [
+    "More than five matching Scholar profiles require review",
     "Scholar search deferred: search budget reached or no search key configured"
    ],
    "complete": false,
@@ -569,16 +604,16 @@
   },
   "alessio-romita": {
    "name": "Alessio Romita",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "johan-van-soest",
     "andre-dekker",
     "alberto-traverso",
     "fariba-tohidinezhad",
+    "leonard-wee",
     "ananya-choudhury",
-    "varsha-gouthamchand",
     "tim-hendriks",
-    "leonard-wee"
+    "varsha-gouthamchand"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -624,15 +659,15 @@
   },
   "madeline-therrien": {
    "name": "Madeline Therrien",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "rianne-fijten",
     "simone-mingels",
+    "ekaterina-akhmad",
     "johan-van-soest",
     "anniek-van-hienen",
     "andre-dekker",
-    "hannah-piehl",
-    "ekaterina-akhmad"
+    "hannah-piehl"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -710,17 +745,18 @@
   },
   "simone-mingels": {
    "name": "Simone Mingels",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "rianne-fijten",
     "andre-dekker",
     "madeline-therrien",
     "hannah-piehl",
-    "johan-van-soest",
-    "ekaterina-akhmad",
     "anniek-van-hienen",
-    "aiara-lobo-gomes",
+    "ekaterina-akhmad",
+    "johan-van-soest",
+    "anshu-ankolekar",
     "daniel-slob",
+    "aiara-lobo-gomes",
     "manon-cloots"
    ],
    "orcid_candidates": [],
@@ -740,12 +776,12 @@
   },
   "yomi-okegunna": {
    "name": "Yomi Okegunna",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "rianne-fijten",
     "andre-dekker",
-    "manon-cloots",
     "jiaxu-zhang",
+    "manon-cloots",
     "sander-puts"
    ],
    "orcid_candidates": [],
@@ -792,15 +828,19 @@
   },
   "hannah-mary-thomas": {
    "name": "Hannah Mary Thomas",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "andre-dekker",
     "leonard-wee",
+    "andre-dekker",
     "balu-krishna-sasidharan",
     "rianne-fijten",
     "florian-van-daalen",
-    "louise-de-almeida-ferreira-fonseca",
-    "varsha-gouthamchand"
+    "zhen-zang",
+    "johan-van-soest",
+    "ananya-choudhury",
+    "leroy-volmer",
+    "varsha-gouthamchand",
+    "louise-de-almeida-ferreira-fonseca"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -1072,13 +1112,13 @@
   },
   "rutger-van-mierlo": {
    "name": "Rutger van Mierlo",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "petros-kalendralis",
     "andre-dekker",
     "wenjie-liang",
-    "anne-lore-bynens",
     "aiara-lobo-gomes",
+    "anne-lore-bynens",
     "cecile-wolfs",
     "anke-bruninx"
    ],
@@ -1099,15 +1139,15 @@
   },
   "ekaterina-akhmad": {
    "name": "Ekaterina Akhmad",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "johan-van-soest",
     "andre-dekker",
     "simone-mingels",
-    "aiara-lobo-gomes",
     "daniel-slob",
-    "anniek-van-hienen",
+    "aiara-lobo-gomes",
     "rianne-fijten",
+    "anniek-van-hienen",
     "hannah-piehl",
     "madeline-therrien"
    ],
@@ -1197,14 +1237,14 @@
   },
   "ivan-zhovannik": {
    "name": "Ivan Zhovannik",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
-    "aiara-lobo-gomes",
     "anne-lore-bynens",
+    "aiara-lobo-gomes",
+    "sure-pai",
     "dennis-bontempi",
-    "alberto-traverso",
-    "sure-pai"
+    "alberto-traverso"
    ],
    "orcid_candidates": [
     {
@@ -1235,15 +1275,15 @@
   },
   "jikai-zhou": {
    "name": "Jikai Zhou",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "petros-kalendralis",
     "wenjie-liang",
     "andre-dekker",
     "fariba-tohidinezhad",
     "aiara-lobo-gomes",
-    "cecile-wolfs",
-    "xuanhe-hou"
+    "xuanhe-hou",
+    "cecile-wolfs"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -1300,13 +1340,13 @@
   },
   "anne-lore-bynens": {
    "name": "Anne-Lore Bynens",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "petros-kalendralis",
-    "andre-dekker",
-    "wenjie-liang",
     "aiara-lobo-gomes",
+    "petros-kalendralis",
     "rutger-van-mierlo",
+    "wenjie-liang",
+    "andre-dekker",
     "cecile-wolfs",
     "ivan-zhovannik"
    ],
@@ -1327,13 +1367,13 @@
   },
   "balu-krishna-sasidharan": {
    "name": "Balu Krishna Sasidharan",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
-    "hannah-mary-thomas",
     "andre-dekker",
-    "rianne-fijten",
-    "florian-van-daalen"
+    "hannah-mary-thomas",
+    "florian-van-daalen",
+    "rianne-fijten"
    ],
    "orcid_candidates": [
     {
@@ -1367,14 +1407,14 @@
   },
   "hannah-piehl": {
    "name": "Hannah Piehl",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "rianne-fijten",
     "simone-mingels",
+    "ekaterina-akhmad",
     "johan-van-soest",
     "anniek-van-hienen",
     "andre-dekker",
-    "ekaterina-akhmad",
     "madeline-therrien"
    ],
    "orcid_candidates": [],
@@ -1438,12 +1478,12 @@
   },
   "marine-jacquemin": {
    "name": "Marine Jacquemin",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "leonard-wee",
-    "rianne-fijten",
     "ananya-choudhury",
+    "rianne-fijten",
     "joshi-hogenboom",
     "johan-van-soest",
     "florian-van-daalen"
@@ -1503,11 +1543,11 @@
   },
   "daniel-slob": {
    "name": "Daniel Slob",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "ekaterina-akhmad",
     "johan-van-soest",
     "andre-dekker",
-    "ekaterina-akhmad",
     "aiara-lobo-gomes",
     "simone-mingels"
    ],
@@ -1567,12 +1607,13 @@
   },
   "jiaxu-zhang": {
    "name": "Jiaxu Zhang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "sander-puts",
     "yomi-okegunna",
     "rianne-fijten",
-    "andre-dekker"
+    "sander-puts",
+    "andre-dekker",
+    "manon-cloots"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -1591,10 +1632,10 @@
   },
   "meng-zhou": {
    "name": "Meng Zhou",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "leonard-wee",
     "zhen-zang",
+    "leonard-wee",
     "andre-dekker",
     "minghua-li"
    ],
@@ -1654,10 +1695,10 @@
   },
   "minghua-li": {
    "name": "Minghua Li",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "leonard-wee",
     "zhen-zang",
+    "leonard-wee",
     "andre-dekker",
     "meng-zhou",
     "yanqi-huang"
@@ -1707,13 +1748,13 @@
   },
   "xuanhe-hou": {
    "name": "Xuanhe Hou",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "jikai-zhou",
     "petros-kalendralis",
+    "wenjie-liang",
     "andre-dekker",
-    "cecile-wolfs",
-    "wenjie-liang"
+    "cecile-wolfs"
    ],
    "orcid_candidates": [
     {
@@ -1746,7 +1787,7 @@
   },
   "en-hu": {
    "name": "En Hu",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "wenjie-liang",
@@ -1796,7 +1837,7 @@
   },
   "shreya-anand": {
    "name": "Shreya Anand",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "andre-dekker"
@@ -1818,7 +1859,7 @@
   },
   "thijs-ackermans": {
    "name": "Thijs Ackermans",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "geert-bosmans",
     "andre-dekker"
@@ -1840,14 +1881,14 @@
   },
   "tim-hendriks": {
    "name": "Tim Hendriks",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "leonard-wee",
     "johan-van-soest",
-    "andre-dekker",
-    "alessio-romita",
     "ananya-choudhury",
     "varsha-gouthamchand",
-    "leonard-wee"
+    "andre-dekker",
+    "alessio-romita"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -1896,7 +1937,7 @@
   },
   "ali-al-zein": {
    "name": "Ali Al Zein",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -1995,12 +2036,35 @@
      "coauthor_profiles": [],
      "institution_match": false,
      "accepted": false
+    },
+    {
+     "id": "a_PSs_YAAAAJ",
+     "url": "https://scholar.google.com/citations?user=a_PSs_YAAAAJ",
+     "name": "George Jackeli",
+     "affiliations": "Max Planck Institute for Solid State Research, Stuttgart",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "q7JXBUoAAAAJ",
+     "url": "https://scholar.google.com/citations?user=q7JXBUoAAAAJ",
+     "name": "Kavita Mehlawat",
+     "affiliations": "Institute for Solid State Physics, the University of Tokyo",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
     }
    ],
    "errors": [
     "More than five matching ORCID records require review",
-    "More than five matching Scholar profiles require review",
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching Scholar profiles require review"
    ],
    "complete": false,
    "orcid_decision": "deferred",
@@ -2014,7 +2078,7 @@
   },
   "ali-zaila": {
    "name": "Ali Zaila",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2033,12 +2097,10 @@
     }
    ],
    "scholar_candidates": [],
-   "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
-   ],
-   "complete": false,
+   "errors": [],
+   "complete": true,
    "orcid_decision": "insufficient_evidence",
-   "scholar_decision": "deferred",
+   "scholar_decision": "not_found",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": null,
@@ -2048,7 +2110,7 @@
   },
   "andrea-pradas-agujetas": {
    "name": "Andrea Pradas Agujetas",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2067,7 +2129,7 @@
   },
   "ayesha-qayyum": {
    "name": "Ayesha Qayyum",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2128,14 +2190,38 @@
      "accepted": false
     }
    ],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "Lx_2S_wAAAAJ",
+     "url": "https://scholar.google.com/citations?user=Lx_2S_wAAAAJ",
+     "name": "Ayesha Qayyum",
+     "affiliations": "Department of Chemistry, Dong-A University, Busan, South Korea",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "K-n5OT8AAAAJ",
+     "url": "https://scholar.google.com/citations?user=K-n5OT8AAAAJ",
+     "name": "Tehmeena Ishaq",
+     "affiliations": "The University of Lahore",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
+   ],
    "errors": [
-    "More than five matching ORCID records require review",
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching ORCID records require review"
    ],
    "complete": false,
    "orcid_decision": "deferred",
-   "scholar_decision": "deferred",
+   "scholar_decision": "insufficient_evidence",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": null,
@@ -2145,7 +2231,7 @@
   },
   "carlos-santiago-rios": {
    "name": "Carlos Santiago Rios",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2206,12 +2292,11 @@
    ],
    "scholar_candidates": [],
    "errors": [
-    "More than five matching ORCID records require review",
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching ORCID records require review"
    ],
    "complete": false,
    "orcid_decision": "deferred",
-   "scholar_decision": "deferred",
+   "scholar_decision": "not_found",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": null,
@@ -2221,7 +2306,7 @@
   },
   "ekatarina-kondrateva": {
    "name": "Ekatarina Kondrateva",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2240,7 +2325,7 @@
   },
   "elif-sevim": {
    "name": "Elif Sevim",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2305,14 +2390,26 @@
      "accepted": false
     }
    ],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "jB43ctkAAAAJ",
+     "url": "https://scholar.google.com/citations?user=jB43ctkAAAAJ",
+     "name": "Beqe Hulaj",
+     "affiliations": "Head of Bacteriology and Parasitology Unit",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
+   ],
    "errors": [
-    "More than five matching ORCID records require review",
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching ORCID records require review"
    ],
    "complete": false,
    "orcid_decision": "deferred",
-   "scholar_decision": "deferred",
+   "scholar_decision": "insufficient_evidence",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": null,
@@ -2322,7 +2419,7 @@
   },
   "farshad-jafarpour": {
    "name": "Farshad Jafarpour",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2370,7 +2467,7 @@
   },
   "fiona-zegwaard-gelink": {
    "name": "Fiona Zegwaard - Gelink",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2403,10 +2500,10 @@
   },
   "frederik-behets": {
    "name": "Frederik Behets",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "andre-dekker",
-    "rianne-fijten"
+    "rianne-fijten",
+    "andre-dekker"
    ],
    "orcid_candidates": [
     {
@@ -2441,7 +2538,7 @@
   },
   "gleb-tsikhanovich": {
    "name": "Gleb Tsikhanovich",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2460,7 +2557,7 @@
   },
   "karlien-schmeetz": {
    "name": "Karlien Schmeetz",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2479,7 +2576,7 @@
   },
   "martijn-hector": {
    "name": "Martijn Hector",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2498,7 +2595,7 @@
   },
   "meltem-isik": {
    "name": "Meltem Isik",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2540,7 +2637,7 @@
   },
   "monique-roos-koekkelkoren": {
    "name": "Monique Roos-Koekkelkoren",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2559,7 +2656,7 @@
   },
   "prabash-darshanapriya-galgane-banduge": {
    "name": "Prabash Darshanapriya Galgane Banduge",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2590,7 +2687,7 @@
   },
   "tafadzwa-chaunzwa": {
    "name": "Tafadzwa Chaunzwa",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2624,7 +2721,7 @@
   },
   "varnita-mathur": {
    "name": "Varnita Mathur",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -2643,7 +2740,7 @@
   },
   "vikram-baliga": {
    "name": "Vikram Baliga",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2728,7 +2825,7 @@
   },
   "yang-yao": {
    "name": "Yang Yao",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2789,10 +2886,71 @@
      "accepted": false
     }
    ],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "QnOsBfYAAAAJ",
+     "url": "https://scholar.google.com/citations?user=QnOsBfYAAAAJ",
+     "name": "Yang Yao",
+     "affiliations": "Professor of Economics, Peking University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "M1HgU8wAAAAJ",
+     "url": "https://scholar.google.com/citations?user=M1HgU8wAAAAJ",
+     "name": "Yang Yao",
+     "affiliations": "Assistant Professor at University of Basel",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "t9rMD0gAAAAJ",
+     "url": "https://scholar.google.com/citations?user=t9rMD0gAAAAJ",
+     "name": "Niu Yang-Yao",
+     "affiliations": "Tamkang University",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "kVZ3hRMAAAAJ",
+     "url": "https://scholar.google.com/citations?user=kVZ3hRMAAAAJ",
+     "name": "Qian Yang",
+     "affiliations": "Professor in Center of Scientific Research, Chengdu Medical College",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "7_BOB_EAAAAJ",
+     "url": "https://scholar.google.com/citations?user=7_BOB_EAAAAJ",
+     "name": "Nancy Qian",
+     "affiliations": "Kellogg MEDS Northwestern University",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
+   ],
    "errors": [
     "More than five matching ORCID records require review",
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching Scholar profiles require review"
    ],
    "complete": false,
    "orcid_decision": "deferred",
@@ -2806,7 +2964,7 @@
   },
   "yemu-katanda": {
    "name": "Yemu Katanda",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -2842,7 +3000,7 @@
   },
   "zhen-zang": {
    "name": "Zhen Zhang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "leonard-wee",
@@ -2852,15 +3010,77 @@
     "alberto-traverso",
     "meng-zhou",
     "johan-van-soest",
-    "leroy-volmer",
     "ananya-choudhury",
+    "leroy-volmer",
+    "petros-kalendralis",
     "shenlun-chen",
-    "petros-kalendralis"
+    "hannah-mary-thomas"
    ],
    "orcid_candidates": [],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "dHCOlGEAAAAJ",
+     "url": "https://scholar.google.com/citations?user=dHCOlGEAAAAJ",
+     "name": "Zhen Zhang",
+     "affiliations": "Lawerence Berkeley National Lab; Massachusetts Institute of Technology",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "MzTxKGkAAAAJ",
+     "url": "https://scholar.google.com/citations?user=MzTxKGkAAAAJ",
+     "name": "Zhen Zhang",
+     "affiliations": "UCSB",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "4xlUKtAAAAAJ",
+     "url": "https://scholar.google.com/citations?user=4xlUKtAAAAAJ",
+     "name": "Zhen Zhang",
+     "affiliations": "Division of Applied Mathematics, Brown University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "yF80nYQAAAAJ",
+     "url": "https://scholar.google.com/citations?user=yF80nYQAAAAJ",
+     "name": "Zhen Zhang",
+     "affiliations": "Professor of Management, Southern Methodist University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "F8Tr8aQAAAAJ",
+     "url": "https://scholar.google.com/citations?user=F8Tr8aQAAAAJ",
+     "name": "Prof. Dr. Zhen Zhang",
+     "affiliations": "Tsinghua University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
+   ],
    "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching Scholar profiles require review"
    ],
    "complete": false,
    "orcid_decision": "known",
@@ -4312,7 +4532,7 @@
   },
   "fariba-tohidinezhad": {
    "name": "Fariba Tohidinezhad",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "alberto-traverso",
@@ -4399,19 +4619,6 @@
        ]
       },
       {
-       "work": "W7225566754",
-       "title": "1930 Integrating Clinical, Radiomics, and Deep Learning Features for 12-Month Overall Survival Prediction in NSCLC Patients Treated with Radiotherapy",
-       "url": "https://doi.org/10.1016/s0167-8140(26)03802-8",
-       "coauthors": [
-        "aiara-lobo-gomes",
-        "andre-dekker",
-        "fariba-tohidinezhad",
-        "jikai-zhou",
-        "petros-kalendralis",
-        "wenjie-liang"
-       ]
-      },
-      {
        "work": "W4408980986",
        "title": "231P: Prognostic factors for survival in unresectable stage III non-small cell lung cancer (NSCLC) receiving chemoradiotherapy (CRT)",
        "url": "https://doi.org/10.1016/s1556-0864(25)00424-1",
@@ -4422,16 +4629,15 @@
        ]
       },
       {
-       "work": "W4402044888",
-       "title": "1733: Factors associated with cardiac toxicity after radical radiotherapy in patients with lung cancer",
-       "url": "https://doi.org/10.1016/s0167-8140(24)02075-9",
+       "work": "W4402037306",
+       "title": "Predicting neurocognitive decline after brain irradiation in adult patients with primary brain tumor",
+       "url": "https://doi.org/10.1016/s0167-8140(24)01011-9",
        "coauthors": [
         "alberto-traverso",
         "andre-dekker",
-        "dennis-bontempi",
         "fariba-tohidinezhad",
         "femke-vaassen",
-        "leonard-nurnberg"
+        "wouter-van-elmpt"
        ]
       }
      ],
@@ -4559,13 +4765,13 @@
   },
   "florian-van-daalen": {
    "name": "Florian van Daalen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "leonard-wee",
-    "hannah-mary-thomas",
-    "rianne-fijten",
     "balu-krishna-sasidharan",
+    "rianne-fijten",
+    "hannah-mary-thomas",
     "ralph-brecheisen",
     "johan-van-soest",
     "marine-jacquemin"
@@ -4684,10 +4890,10 @@
   },
   "girma-gilano": {
    "name": "Girma Gilano",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "andre-dekker",
-    "rianne-fijten"
+    "rianne-fijten",
+    "andre-dekker"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -5505,15 +5711,15 @@
   },
   "sure-pai": {
    "name": "Suraj Pai",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "dennis-bontempi",
-    "hugo-aerts",
     "vasco-prudente",
+    "hugo-aerts",
     "andre-dekker",
     "leonard-nurnberg",
-    "alberto-traverso",
-    "ivan-zhovannik"
+    "ivan-zhovannik",
+    "alberto-traverso"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -5584,7 +5790,7 @@
   },
   "zhixiang-wang": {
    "name": "Zhixiang Wang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "zhen-zang",
@@ -5675,10 +5881,10 @@
   },
   "vasco-prudente": {
    "name": "Vasco Prudente",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "dennis-bontempi",
     "sure-pai",
+    "dennis-bontempi",
     "hugo-aerts",
     "leonard-nurnberg",
     "leonard-wee",
@@ -5777,13 +5983,13 @@
   },
   "dennis-bontempi": {
    "name": "Dennis Bontempi",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "sure-pai",
     "andre-dekker",
     "leonard-nurnberg",
-    "hugo-aerts",
     "vasco-prudente",
+    "hugo-aerts",
     "alberto-traverso",
     "fariba-tohidinezhad",
     "ivan-zhovannik"
@@ -5863,10 +6069,10 @@
   },
   "femke-vaassen": {
    "name": "Femke Vaassen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "fariba-tohidinezhad",
     "andre-dekker",
+    "fariba-tohidinezhad",
     "alberto-traverso",
     "leonard-nurnberg",
     "wouter-van-elmpt",
@@ -5905,16 +6111,98 @@
   },
   "hossein-rahmani": {
    "name": "Hossein Rahmani",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "ralph-brecheisen",
     "leroy-volmer",
     "andre-dekker"
    ],
    "orcid_candidates": [],
-   "scholar_candidates": [],
+   "scholar_candidates": [
+    {
+     "id": "zFyT_gwAAAAJ",
+     "url": "https://scholar.google.com/citations?user=zFyT_gwAAAAJ",
+     "name": "Hossein Rahmani",
+     "affiliations": "Lancaster University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "odntAewAAAAJ",
+     "url": "https://scholar.google.com/citations?user=odntAewAAAAJ",
+     "name": "Hossein Rahmani",
+     "affiliations": "Banting Postdoctoral Fellow, Complex Fluids Laboratory, University of British Columbia",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "NlfAUdYAAAAJ",
+     "url": "https://scholar.google.com/citations?user=NlfAUdYAAAAJ",
+     "name": "Hossein Rahmani",
+     "affiliations": "Associate Professor, school of Engineering, Damghan University",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "-uipkmUAAAAJ",
+     "url": "https://scholar.google.com/citations?user=-uipkmUAAAAJ",
+     "name": "hossein rahmani",
+     "affiliations": "Machine Learning Scientist @ TD",
+     "name_match": true,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "QG0zenkAAAAJ",
+     "url": "https://scholar.google.com/citations?user=QG0zenkAAAAJ",
+     "name": "Hossein Rahmani",
+     "affiliations": "IUST",
+     "name_match": true,
+     "shared_works": [
+      {
+       "work": "W4416147748",
+       "title": "The influence of AI on surgical and ablative treatments for colorectal liver metastases: a review of the current literature",
+       "url": "https://doi.org/10.1186/s13244-025-02072-9",
+       "coauthors": [
+        "andre-dekker",
+        "hossein-rahmani",
+        "leroy-volmer",
+        "ralph-brecheisen"
+       ]
+      },
+      {
+       "work": "W7204170550",
+       "title": "Comparing the reliability of three software programmes for manual and (semi-)automatic volumetry in healthy livers",
+       "url": "https://doi.org/10.4329/wjr.123720",
+       "coauthors": [
+        "hossein-rahmani",
+        "ralph-brecheisen"
+       ]
+      }
+     ],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": true
+    }
+   ],
    "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
+    "More than five matching Scholar profiles require review"
    ],
    "complete": false,
    "orcid_decision": "known",
@@ -5967,14 +6255,14 @@
   },
   "ashish-jha": {
    "name": "Ashish Jha",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "leonard-wee",
     "andre-dekker",
+    "leonard-wee",
     "umesh-kumar-baburao-sherkhane",
     "johan-van-soest",
-    "joshi-hogenboom",
-    "varsha-gouthamchand"
+    "varsha-gouthamchand",
+    "joshi-hogenboom"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -6145,20 +6433,43 @@
   },
   "anke-bruninx": {
    "name": "Anke Bruninx",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "rutger-van-mierlo",
     "petros-kalendralis"
    ],
    "orcid_candidates": [],
-   "scholar_candidates": [],
-   "errors": [
-    "Scholar search deferred: search budget reached or no search key configured"
+   "scholar_candidates": [
+    {
+     "id": "7-Tc-3oAAAAJ",
+     "url": "https://scholar.google.com/citations?user=7-Tc-3oAAAAJ",
+     "name": "David Schönheit",
+     "affiliations": "Former Research Associate at Chair of Energy Economics, TU Dresden",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "dkKUyVIAAAAJ",
+     "url": "https://scholar.google.com/citations?user=dkKUyVIAAAAJ",
+     "name": "Prof. Dr. Dominik Möst",
+     "affiliations": "Professor, TU Dresden",
+     "name_match": false,
+     "shared_works": [],
+     "known_coauthors": [],
+     "coauthor_profiles": [],
+     "institution_match": false,
+     "accepted": false
+    }
    ],
-   "complete": false,
+   "errors": [],
+   "complete": true,
    "orcid_decision": "known",
-   "scholar_decision": "deferred",
+   "scholar_decision": "insufficient_evidence",
    "status": "no_new_confirmed_profile",
    "identifiers": {
     "orcid": "0000-0002-5916-8735",
@@ -6211,11 +6522,11 @@
   },
   "shenlun-chen": {
    "name": "Shenlun Chen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
-    "andre-dekker",
     "petros-kalendralis",
+    "andre-dekker",
     "zhen-zang"
    ],
    "orcid_candidates": [],
@@ -6465,12 +6776,12 @@
   },
   "hajar-hasannejadasl": {
    "name": "Hajar Hasannejadasl",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "rianne-fijten",
     "andre-dekker",
-    "biche-osong",
-    "johan-van-soest"
+    "rianne-fijten",
+    "johan-van-soest",
+    "biche-osong"
    ],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -6517,21 +6828,38 @@
   },
   "louise-de-almeida-ferreira-fonseca": {
    "name": "Louise de Almeida Ferreira Fonseca",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "leonard-wee",
     "hannah-mary-thomas",
-    "rianne-fijten",
-    "andre-dekker",
     "varsha-gouthamchand",
-    "leonard-wee"
+    "rianne-fijten",
+    "andre-dekker"
    ],
-   "orcid_candidates": [],
+   "orcid_candidates": [
+    {
+     "id": "0000-0001-8479-161X",
+     "url": "https://orcid.org/0000-0001-8479-161X",
+     "name": "Louise de Almeida Ferreira Fonseca",
+     "affiliations": [
+      "KU Leuven",
+      "Faculdade de Medicina de Jundiaí",
+      "Universidade Estadual de Maringá",
+      "Maastricht University"
+     ],
+     "name_match": true,
+     "shared_works": [],
+     "linked_verified_scholar": false,
+     "institution_match": true,
+     "accepted": false
+    }
+   ],
    "scholar_candidates": [],
    "errors": [
     "Scholar search deferred: search budget reached or no search key configured"
    ],
    "complete": false,
-   "orcid_decision": "not_found",
+   "orcid_decision": "insufficient_evidence",
    "scholar_decision": "deferred",
    "status": "no_new_confirmed_profile",
    "identifiers": {
@@ -6542,7 +6870,7 @@
   },
   "luis-sanchez-gomez": {
    "name": "Luis Sanchez Gomez",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "joshi-hogenboom",
@@ -6566,7 +6894,7 @@
   },
   "yanqi-huang": {
    "name": "Yanqi Huang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "minghua-li",
@@ -6603,7 +6931,7 @@
   },
   "aria-dianati": {
    "name": "Aria Dianati",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leonard-wee",
     "andre-dekker"
@@ -6783,13 +7111,13 @@
   },
   "ibrahim-hadzic": {
    "name": "Ibrahim Hadzic",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
-    "sure-pai",
-    "ivan-zhovannik",
-    "alberto-traverso",
     "andre-dekker",
-    "dennis-bontempi"
+    "alberto-traverso",
+    "ivan-zhovannik",
+    "dennis-bontempi",
+    "sure-pai"
    ],
    "orcid_candidates": [
     {
@@ -6914,13 +7242,13 @@
   },
   "mattea-welch": {
    "name": "Mattea Welch",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "varsha-gouthamchand",
+    "andre-dekker",
     "ananya-choudhury",
     "johan-van-soest",
-    "leonard-wee",
-    "andre-dekker",
-    "varsha-gouthamchand"
+    "leonard-wee"
    ],
    "orcid_candidates": [
     {
@@ -6951,7 +7279,7 @@
   },
   "melle-sieswerda": {
    "name": "Melle Sieswerda",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker"
    ],
@@ -6998,12 +7326,12 @@
   },
   "michal-kazmierski": {
    "name": "Michal Kazmierski",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "leroy-volmer",
+    "andre-dekker",
     "ralph-brecheisen",
-    "leonard-wee",
-    "andre-dekker"
+    "leonard-wee"
    ],
    "orcid_candidates": [
     {
@@ -7037,11 +7365,11 @@
   },
   "stuti-nayak": {
    "name": "Stuti Nayak",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
+    "andre-dekker",
     "sander-puts",
-    "martijn-nobel",
-    "andre-dekker"
+    "martijn-nobel"
    ],
    "orcid_candidates": [
     {
@@ -7094,7 +7422,7 @@
   },
   "abhimanyu-anand": {
    "name": "Abhimanyu Anand",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7127,7 +7455,7 @@
   },
   "audrey-janssen": {
    "name": "Audrey Janssen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7160,7 +7488,7 @@
   },
   "bas-nijsten": {
    "name": "Bas Nijsten",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "cecile-wolfs"
    ],
@@ -7181,7 +7509,7 @@
   },
   "chaitanya-kulkarni": {
    "name": "Chaitanya Kulkarni",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7259,7 +7587,7 @@
   },
   "chengbing-zeng": {
    "name": "Chengbing Zeng",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7290,7 +7618,7 @@
   },
   "chinmay-rao": {
    "name": "Chinmay Rao",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7352,7 +7680,7 @@
   },
   "chong-zhang": {
    "name": "Chong Zhang",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7428,7 +7756,7 @@
   },
   "elisabeth-pfaehler": {
    "name": "Elisabeth Pfaehler",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7459,7 +7787,7 @@
   },
   "emese-szakaly": {
    "name": "Emese Szakaly",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7478,7 +7806,7 @@
   },
   "emmanuel-rios": {
    "name": "Emmanuel Rios",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7539,20 +7867,9 @@
   },
   "erik-roelofs": {
    "name": "Erik Roelofs",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
-    {
-     "id": "0000-0003-1797-7451",
-     "url": "https://orcid.org/0000-0003-1797-7451",
-     "name": "Erik Roelofs",
-     "affiliations": [],
-     "name_match": true,
-     "shared_works": [],
-     "linked_verified_scholar": false,
-     "institution_match": false,
-     "accepted": false
-    },
     {
      "id": "0000-0003-2172-8669",
      "url": "https://orcid.org/0000-0003-2172-8669",
@@ -7567,6 +7884,17 @@
      "shared_works": [],
      "linked_verified_scholar": false,
      "institution_match": true,
+     "accepted": false
+    },
+    {
+     "id": "0000-0003-1797-7451",
+     "url": "https://orcid.org/0000-0003-1797-7451",
+     "name": "Erik Roelofs",
+     "affiliations": [],
+     "name_match": true,
+     "shared_works": [],
+     "linked_verified_scholar": false,
+     "institution_match": false,
      "accepted": false
     }
    ],
@@ -7586,7 +7914,7 @@
   },
   "esther-bloemen": {
    "name": "Esther Bloemen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7605,20 +7933,9 @@
   },
   "francesco-cellini": {
    "name": "Francesco Cellini",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
-    {
-     "id": "0000-0002-2145-2300",
-     "url": "https://orcid.org/0000-0002-2145-2300",
-     "name": "francesco cellini",
-     "affiliations": [],
-     "name_match": true,
-     "shared_works": [],
-     "linked_verified_scholar": false,
-     "institution_match": false,
-     "accepted": false
-    },
     {
      "id": "0000-0002-8429-9614",
      "url": "https://orcid.org/0000-0002-8429-9614",
@@ -7626,6 +7943,17 @@
      "affiliations": [
       "Agenzia Lucana di Sviluppo e di Innovazione in Agricoltura"
      ],
+     "name_match": true,
+     "shared_works": [],
+     "linked_verified_scholar": false,
+     "institution_match": false,
+     "accepted": false
+    },
+    {
+     "id": "0000-0002-2145-2300",
+     "url": "https://orcid.org/0000-0002-2145-2300",
+     "name": "francesco cellini",
+     "affiliations": [],
      "name_match": true,
      "shared_works": [],
      "linked_verified_scholar": false,
@@ -7649,7 +7977,7 @@
   },
   "frank-dankers": {
    "name": "Frank Dankers",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7682,7 +8010,7 @@
   },
   "gabrielle-edgecombe": {
    "name": "Gabrielle Edgecombe",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7701,7 +8029,7 @@
   },
   "geetha-mahadevaiah": {
    "name": "Geetha Mahadevaiah",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7737,7 +8065,7 @@
   },
   "gijs-frenken": {
    "name": "Gijs Frenken",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7756,7 +8084,7 @@
   },
   "glauco-lorenzut": {
    "name": "Glauco Lorenzut",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7775,7 +8103,7 @@
   },
   "gokul-jayakumar": {
    "name": "Gokul Jayakumar",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7832,7 +8160,7 @@
   },
   "haiming-li": {
    "name": "Haiming Li",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -7908,7 +8236,7 @@
   },
   "inigo-bermejo-delgado": {
    "name": "Inigo Bermejo Delgado",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7927,7 +8255,7 @@
   },
   "jan-super": {
    "name": "Jan Super",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7946,7 +8274,7 @@
   },
   "jasper-snel": {
    "name": "Jasper Snel",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7965,7 +8293,7 @@
   },
   "jim-bemelen": {
    "name": "Jim Bemelen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -7984,7 +8312,7 @@
   },
   "jing-jing-you": {
    "name": "Jing Jing You",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8060,7 +8388,7 @@
   },
   "johannes-petermann": {
    "name": "Johannes Petermann",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8079,7 +8407,7 @@
   },
   "julian-posch": {
    "name": "Julian Posch",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8133,7 +8461,7 @@
   },
   "junhua-chen": {
    "name": "Junhua Chen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8212,7 +8540,7 @@
   },
   "lerau-seyben": {
    "name": "Lerau Seyben",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8243,7 +8571,7 @@
   },
   "lotte-schyns": {
    "name": "Lotte Schyns",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8262,7 +8590,7 @@
   },
   "luca-pamboer": {
    "name": "Luca Pamboer",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8281,7 +8609,7 @@
   },
   "maija-utriainen": {
    "name": "Maija Utriainen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8300,12 +8628,13 @@
   },
   "manon-cloots": {
    "name": "Manon Cloots",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [
     "andre-dekker",
     "rianne-fijten",
     "yomi-okegunna",
-    "simone-mingels"
+    "simone-mingels",
+    "jiaxu-zhang"
    ],
    "orcid_candidates": [
     {
@@ -8340,7 +8669,7 @@
   },
   "marie-picquet": {
    "name": "Marie Picquet",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8379,7 +8708,7 @@
   },
   "michel-saleh": {
    "name": "Michel Saleh",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8398,7 +8727,7 @@
   },
   "miriam-babukhian": {
    "name": "Miriam Babukhian",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8432,7 +8761,7 @@
   },
   "naziha-el-aissati": {
    "name": "Naziha el Aissati",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8451,7 +8780,7 @@
   },
   "nibin-moni-george": {
    "name": "Nibin Moni George",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8482,7 +8811,7 @@
   },
   "ravindra-patil": {
    "name": "Ravindra Patil",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8562,7 +8891,7 @@
   },
   "sanchi-bhalla": {
    "name": "Sanchi Bhalla",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8581,7 +8910,7 @@
   },
   "seok-ho-lee": {
    "name": "Seok Ho Lee",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8661,7 +8990,7 @@
   },
   "shashank-chakravarthy": {
    "name": "Shashank Chakravarthy",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8695,7 +9024,7 @@
   },
   "siva-teja-kakileti": {
    "name": "Siva Teja Kakileti",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8731,7 +9060,7 @@
   },
   "sneha-nair": {
    "name": "Sneha Nair",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8810,7 +9139,7 @@
   },
   "sonia-potalivo": {
    "name": "Sonia Potalivo",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8829,7 +9158,7 @@
   },
   "steven-petit": {
    "name": "Steven Petit",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8871,7 +9200,7 @@
   },
   "swapneel-datta": {
    "name": "Swapneel Datta",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8890,7 +9219,7 @@
   },
   "thuyila-robinson": {
    "name": "Thuyila Robinson",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8909,7 +9238,7 @@
   },
   "tim-lustberg": {
    "name": "Tim Lustberg",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8940,7 +9269,7 @@
   },
   "timo-deist": {
    "name": "Timo Deist",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -8971,7 +9300,7 @@
   },
   "tom-sinsel": {
    "name": "Tom Sinsel",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -8990,7 +9319,7 @@
   },
   "tutku-kilicaslan": {
    "name": "Tutku Kılıçaslan",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -9009,7 +9338,7 @@
   },
   "valerie-van-nielen": {
    "name": "Valerie van Nielen",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [],
    "scholar_candidates": [],
@@ -9028,7 +9357,7 @@
   },
   "vincenzo-forte": {
    "name": "Vincenzo Forte",
-   "checked_at": "2026-11-23",
+   "checked_at": "2026-11-30",
    "known_coauthors": [],
    "orcid_candidates": [
     {
@@ -9091,7 +9420,7 @@
   }
  },
  "accepted_orcids": 0,
- "accepted_scholar": 3,
+ "accepted_scholar": 0,
  "searches_used": 30,
  "search_budget": 30,
  "coverage": {

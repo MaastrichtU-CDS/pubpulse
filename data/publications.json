@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T15:55:13+00:00",
+ "generated": "2026-11-30T17:48:38+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -11,10 +11,14 @@
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "baseline": false,
-  "new_count": 0,
-  "new_ids": [],
+  "new_count": 3,
+  "new_ids": [
+   "W7239358834",
+   "W7239387471",
+   "W7239427129"
+  ],
   "needs_review": [
    "alexandra-afanasiuc",
    "ali-al-zein",
@@ -1292,8 +1296,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1323,8 +1327,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 19,
     "recent_shared_papers": 16,
@@ -1370,8 +1374,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 17,
     "recent_shared_papers": 3,
@@ -1403,8 +1407,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -1437,8 +1441,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -1468,8 +1472,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 4,
@@ -1502,8 +1506,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1530,8 +1534,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -1560,8 +1564,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -1590,8 +1594,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1618,8 +1622,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1646,8 +1650,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1674,8 +1678,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1702,8 +1706,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1732,8 +1736,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 2,
@@ -1763,8 +1767,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1791,8 +1795,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1819,8 +1823,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1847,8 +1851,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1875,8 +1879,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1905,8 +1909,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 9,
     "recent_shared_papers": 3,
@@ -1940,8 +1944,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 0,
@@ -1970,11 +1974,11 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 8,
-    "recent_shared_papers": 6,
+    "recent_shared_papers": 5,
     "last_collaboration_date": "2026-02-27",
     "followup_until": "2028-02-27",
     "current_coauthors": [
@@ -2007,8 +2011,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2035,8 +2039,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2063,8 +2067,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2093,8 +2097,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2124,8 +2128,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2152,8 +2156,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2182,8 +2186,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -2213,8 +2217,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2241,8 +2245,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2269,8 +2273,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2299,8 +2303,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 0,
@@ -2331,8 +2335,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2365,8 +2369,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -2398,8 +2402,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2426,8 +2430,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2454,8 +2458,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2482,8 +2486,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2510,8 +2514,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2538,8 +2542,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2566,8 +2570,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2594,8 +2598,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2622,8 +2626,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2650,8 +2654,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2678,8 +2682,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2708,8 +2712,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2741,8 +2745,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2771,8 +2775,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 2,
@@ -2804,8 +2808,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2834,8 +2838,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2866,8 +2870,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2900,8 +2904,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2930,8 +2934,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 1,
@@ -2960,8 +2964,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2990,8 +2994,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -3020,8 +3024,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3048,8 +3052,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3076,8 +3080,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3104,8 +3108,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3132,8 +3136,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3163,8 +3167,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 6,
     "recent_shared_papers": 4,
@@ -3193,8 +3197,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3221,8 +3225,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3249,8 +3253,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3277,8 +3281,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3307,8 +3311,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3339,8 +3343,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3367,8 +3371,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3395,8 +3399,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3423,8 +3427,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3453,8 +3457,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3483,8 +3487,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3514,8 +3518,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3542,8 +3546,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3570,8 +3574,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3598,8 +3602,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3626,8 +3630,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3654,8 +3658,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3682,8 +3686,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3712,8 +3716,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 12,
     "recent_shared_papers": 10,
@@ -3753,8 +3757,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3785,8 +3789,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3815,8 +3819,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 1,
@@ -3848,8 +3852,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -3881,8 +3885,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 22,
     "recent_shared_papers": 15,
@@ -3922,8 +3926,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -3956,8 +3960,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-11-27",
-    "window_start": "2024-11-27",
+    "checked_at": "2026-11-30",
+    "window_start": "2024-11-30",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 3,
@@ -3974,6 +3978,402 @@
   }
  ],
  "works": [
+  {
+   "id": "W7239427129",
+   "openalex_url": "https://openalex.org/W7239427129",
+   "doi": "https://doi.org/10.1016/j.pec.2026.110045",
+   "title": "Processing Risk: How Narratives and Health Literacy Influence Reasoning in a Breast Cancer Decision-Aid",
+   "publication_date": "2026-11-24",
+   "year": 2026,
+   "type": "article",
+   "journal": "Patient Education and Counseling",
+   "source_id": "S39041608",
+   "biblio": {
+    "volume": "153",
+    "first_page": "110045",
+    "last_page": "110045"
+   },
+   "landing_url": "https://doi.org/10.1016/j.pec.2026.110045",
+   "is_oa": false,
+   "oa_url": null,
+   "license": null,
+   "pdf_url": null,
+   "authors": [
+    "Therrien M",
+    "Simone M.B. Mingels",
+    "Fijten R",
+    "Damman O",
+    "Boersma L"
+   ],
+   "author_members": [
+    null,
+    "simone-mingels",
+    null,
+    null,
+    null
+   ],
+   "author_profiles": {
+    "simone-mingels": {
+     "openalex_id": "A5119867252",
+     "orcid": "0009-0000-9848-2391",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+     ]
+    }
+   },
+   "author_positions": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "author_count": 5,
+   "group_members": [
+    "simone-mingels"
+   ],
+   "member_affiliations": {
+    "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+    ]
+   },
+   "affiliation_status": {
+    "simone-mingels": "verified"
+   },
+   "senior_affiliations": [
+    "Maastricht University Medical Centre",
+    "Maastro Clinic",
+    "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+   ],
+   "cited_by_count": 0,
+   "abstract": null,
+   "verified": false,
+   "counted_members": [],
+   "counted": false,
+   "listed_elsewhere": true,
+   "first_seen": "2026-11-30",
+   "other_group": "Boersma L",
+   "journal_impact": 2.8,
+   "journal_h_index": 247
+  },
+  {
+   "id": "W7239387471",
+   "openalex_url": "https://openalex.org/W7239387471",
+   "doi": "https://doi.org/10.1016/j.pec.2026.110162",
+   "title": "Usability of Three Shared Decision-Making Questionnaires in Radiotherapy",
+   "publication_date": "2026-11-24",
+   "year": 2026,
+   "type": "article",
+   "journal": "Patient Education and Counseling",
+   "source_id": "S39041608",
+   "biblio": {
+    "volume": "153",
+    "first_page": "110162",
+    "last_page": "110162"
+   },
+   "landing_url": "https://doi.org/10.1016/j.pec.2026.110162",
+   "is_oa": false,
+   "oa_url": null,
+   "license": null,
+   "pdf_url": null,
+   "authors": [
+    "Claudia J.W. Offermann",
+    "van Hienen A",
+    "Simone M.B. Mingels",
+    "Cremers P",
+    "Boersma L",
+    "Jacobs M",
+    "Fijten R"
+   ],
+   "author_members": [
+    null,
+    null,
+    "simone-mingels",
+    null,
+    null,
+    null,
+    null
+   ],
+   "author_profiles": {
+    "simone-mingels": {
+     "openalex_id": "A5119867252",
+     "orcid": "0009-0000-9848-2391",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   "author_positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "author_count": 7,
+   "group_members": [
+    "simone-mingels"
+   ],
+   "member_affiliations": {
+    "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+    ]
+   },
+   "affiliation_status": {
+    "simone-mingels": "verified"
+   },
+   "senior_affiliations": [
+    "Maastricht University Medical Centre",
+    "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+   ],
+   "cited_by_count": 0,
+   "abstract": null,
+   "verified": false,
+   "counted_members": [],
+   "counted": false,
+   "listed_elsewhere": true,
+   "first_seen": "2026-11-30",
+   "other_group": "Fijten R",
+   "journal_impact": 2.8,
+   "journal_h_index": 247
+  },
+  {
+   "id": "W7239366106",
+   "openalex_url": "https://openalex.org/W7239366106",
+   "doi": "https://doi.org/10.1016/j.pec.2026.110421",
+   "title": "Comparing patient experiences with SDM-Q-9, CollaboRATE, and iSHAREpatient in routine oncology care: A patient-centred evaluation",
+   "publication_date": "2026-11-24",
+   "year": 2026,
+   "type": "article",
+   "journal": "Patient Education and Counseling",
+   "source_id": "S39041608",
+   "biblio": {
+    "volume": "155",
+    "first_page": "110421",
+    "last_page": "110421"
+   },
+   "landing_url": "https://doi.org/10.1016/j.pec.2026.110421",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1016/j.pec.2026.110421",
+   "license": "cc-by",
+   "pdf_url": null,
+   "authors": [
+    "Claudia J.W. Offermann-Wulms",
+    "Anniek R. van Hienen",
+    "Anshu Ankolekar",
+    "Simone M.B. Mingels",
+    "Henricus‐Paul Cremers",
+    "Cheryl Roumen",
+    "Liesbeth Jorinne Boersma",
+    "Maria Jacobs",
+    "Rianne Fijten"
+   ],
+   "author_members": [
+    null,
+    "anniek-van-hienen",
+    "anshu-ankolekar",
+    "simone-mingels",
+    null,
+    null,
+    null,
+    null,
+    "rianne-fijten"
+   ],
+   "author_profiles": {
+    "anniek-van-hienen": {
+     "openalex_id": "A5117621657",
+     "orcid": "0009-0000-9454-6124",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+     ]
+    },
+    "anshu-ankolekar": {
+     "openalex_id": "A5075943046",
+     "orcid": "0000-0001-7681-1254",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+     ]
+    },
+    "simone-mingels": {
+     "openalex_id": "A5119867252",
+     "orcid": "0009-0000-9848-2391",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+     ]
+    },
+    "rianne-fijten": {
+     "openalex_id": "A5081642553",
+     "orcid": "0000-0002-1964-6317",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   "author_positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "author_count": 9,
+   "group_members": [
+    "anniek-van-hienen",
+    "anshu-ankolekar",
+    "simone-mingels",
+    "rianne-fijten"
+   ],
+   "member_affiliations": {
+    "anniek-van-hienen": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+    ],
+    "anshu-ankolekar": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+    ],
+    "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+    ],
+    "rianne-fijten": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+    ]
+   },
+   "affiliation_status": {
+    "anniek-van-hienen": "verified",
+    "anshu-ankolekar": "verified",
+    "simone-mingels": "verified",
+    "rianne-fijten": "verified"
+   },
+   "senior_affiliations": [
+    "Maastricht University Medical Centre",
+    "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
+    "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
+   ],
+   "cited_by_count": 0,
+   "abstract": "Objective Shared decision-making (SDM) is preferred in oncology, yet routine evaluation in clinical practice remains challenging. This study aimed to compare patients’experiences of completing three widely used patient-reported SDM questionnaires (SDM-Q-9, CollaboRATE, and iSHAREpatient) under the same routine oncology-care conditions. Methods This multiple-methods study included 159 patients attending radiotherapy intake consultations at a large academic radiotherapy centre. Immediately after consultation, participants were randomised to complete one of three SDM questionnaires. Quantitative measures comprised the After-Scenario-Questionnaire (ASQ), (perceived ease, time investment, and support needs) completion time and clarification questions. Qualitative methods comprised think-aloud sessions followed by codebook thematic analysis. Results ASQ scores did not differ significantly between questionnaires for perceived ease, time investment, or support (p > 0.05 ). CollaboRATE was fastest to complete (mean 52 seconds), followed by SDM-Q-9 (2:17 minutes) and iSHAREpatient (3:46 minutes) (p < 0.001). iSHAREpatient generated more clarification questions than SDM-Q-9 and CollaboRATE. Qualitative findings revealed differences in patients’ completion experiences. SDM-Q-9 and iSHAREpatient prompted reflection on consultations and treatment decisions; while this may support engagement, it may also increase cognitive effort . When patients did not perceive a meaningful treatment choice, SDM-related questions were sometimes experienced as irrelevant, reflecting a mismatch between questionnaire assumptions and patients’ decision-making experiences. Conclusion SDM-Q-9 showed a favourable balance between comprehensiveness and ease of completion. CollaboRATE was the fastest to complete and may be particularly useful in time-constrained settings, whereas iSHAREpatient provided a more detailed assessment of the decision-making process. Practice implications Questionnaire selection should consider decision context, patient burden and the measurement purpose: SDM-Q-9 may be particularly useful when meaningful treatment choices are discussed, whereas CollaboRATE may be more suitable in time-constrained or predetermined decision settings, and iSHAREpatient when a more detailed exploration of the decision-making process is desired.",
+   "verified": false,
+   "counted_members": [],
+   "counted": false,
+   "listed_elsewhere": true,
+   "first_seen": "2026-11-25",
+   "other_group": "Liesbeth Jorinne Boersma",
+   "journal_impact": 2.8,
+   "journal_h_index": 247
+  },
+  {
+   "id": "W7239358834",
+   "openalex_url": "https://openalex.org/W7239358834",
+   "doi": "https://doi.org/10.1016/j.pec.2026.110040",
+   "title": "Clinician as Translator: Patient Communication Needs in AI-Supported Shared Decision-Making",
+   "publication_date": "2026-11-24",
+   "year": 2026,
+   "type": "article",
+   "journal": "Patient Education and Counseling",
+   "source_id": "S39041608",
+   "biblio": {
+    "volume": "153",
+    "first_page": "110040",
+    "last_page": "110040"
+   },
+   "landing_url": "https://doi.org/10.1016/j.pec.2026.110040",
+   "is_oa": false,
+   "oa_url": null,
+   "license": null,
+   "pdf_url": null,
+   "authors": [
+    "Simone M.B. Mingels",
+    "Therrien M",
+    "Damman O",
+    "Fijten R"
+   ],
+   "author_members": [
+    "simone-mingels",
+    null,
+    null,
+    null
+   ],
+   "author_profiles": {
+    "simone-mingels": {
+     "openalex_id": "A5119867252",
+     "orcid": "0009-0000-9848-2391",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+     ]
+    }
+   },
+   "author_positions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "author_count": 4,
+   "group_members": [
+    "simone-mingels"
+   ],
+   "member_affiliations": {
+    "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+    ]
+   },
+   "affiliation_status": {
+    "simone-mingels": "verified"
+   },
+   "senior_affiliations": [
+    "Maastricht University Medical Centre",
+    "Maastro Clinic",
+    "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+   ],
+   "cited_by_count": 0,
+   "abstract": null,
+   "verified": true,
+   "counted_members": [
+    "simone-mingels"
+   ],
+   "counted": true,
+   "listed_elsewhere": false,
+   "first_seen": "2026-11-30",
+   "journal_impact": 2.8,
+   "journal_h_index": 247
+  },
   {
    "id": "W7235745647",
    "openalex_url": "https://openalex.org/W7235745647",
@@ -4001,7 +4401,7 @@
     "Wouter De Baene",
     "Andre L.A.J. Dekker",
     "A. Lobo Gomes",
-    "P. Kalendralis"
+    "Petros Kalendralis"
    ],
    "author_members": [
     null,
@@ -4010,12 +4410,21 @@
     null,
     "andre-dekker",
     null,
-    null
+    "petros-kalendralis"
    ],
    "author_profiles": {
     "andre-dekker": {
      "openalex_id": "A5013513157",
      "orcid": "0000-0002-0422-7996",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University",
+      "Department of Radiation Oncology, Maastricht University, Maastricht, Netherlands"
+     ]
+    },
+    "petros-kalendralis": {
+     "openalex_id": "A5068572381",
+     "orcid": "0000-0002-4471-2021",
      "match": "openalex",
      "affiliations": [
       "Maastricht University",
@@ -4034,16 +4443,22 @@
    ],
    "author_count": 7,
    "group_members": [
-    "andre-dekker"
+    "andre-dekker",
+    "petros-kalendralis"
    ],
    "member_affiliations": {
     "andre-dekker": [
      "Maastricht University",
      "Department of Radiation Oncology, Maastricht University, Maastricht, Netherlands"
+    ],
+    "petros-kalendralis": [
+     "Maastricht University",
+     "Department of Radiation Oncology, Maastricht University, Maastricht, Netherlands"
     ]
    },
    "affiliation_status": {
-    "andre-dekker": "unspecific"
+    "andre-dekker": "unspecific",
+    "petros-kalendralis": "unspecific"
    },
    "senior_affiliations": [
     "Maastricht University",
@@ -4053,7 +4468,8 @@
    "abstract": null,
    "verified": false,
    "counted_members": [
-    "andre-dekker"
+    "andre-dekker",
+    "petros-kalendralis"
    ],
    "counted": true,
    "listed_elsewhere": false,
@@ -5082,7 +5498,8 @@
    "biblio": {
     "volume": "7",
     "issue": "10",
-    "first_page": "ztag176"
+    "first_page": "ztag176",
+    "last_page": "ztag176"
    },
    "landing_url": "https://doi.org/10.1093/ehjdh/ztag176",
    "is_oa": true,
@@ -5228,8 +5645,8 @@
      ]
     },
     "aiara-lobo-gomes": {
-     "openalex_id": "A5160821168",
-     "orcid": null,
+     "openalex_id": "A5082702576",
+     "orcid": "0000-0003-4670-6036",
      "match": "openalex",
      "affiliations": [
       "RWTH Aachen University",
@@ -5357,7 +5774,7 @@
    },
    "senior_affiliations": [],
    "cited_by_count": 0,
-   "abstract": "Aims Digital applications have high potential in myocardial infarction management. This study aims to harmonize personal health data using a workflow driven by an Artificial Intelligence-assisted virtual assistant prototype, then reuse the data to facilitate the creation of standardized patient summaries and risk assessment. Methods and results The required configurations for data documentation and curation were developed to drive the workflow execution. With consent and data transfer agreements, data of patients with myocardial infarction were extracted from multi-source medical records, structured, and ingested into the workflow. After transformation, personal health data were mapped into concrete clinical concepts connected with specific relationships defined by the reference ontology, forming source health knowledge graphs as the basic structure of personal health knowledge graphs. Then the constructed graphs were validated using Shapes Constraint Language-based constraints, triggering the human-in-the-loop process to enhance data quality. Information queries were conducted for data reuse. Thirty eight out of 45 planned patients were recruited with signed informed consent. Thirty patients finalized the study. The overall successful data ingestion rate is approximately 83%. The average data quality score is 95.45/100. Constructed personal health knowledge graphs can be reused to represent medical information as an international patient summary and evaluate individual risk of future cardiovascular events by calculating the Second Manifestations of Arterial Disease risk score. Conclusion Our proposed workflow is feasible for semi-automated personal health data curation and secondary use. It provides a potential solution to enhance medical data interoperability, thereby facilitating risk assessment in cardiovascular diseases.",
+   "abstract": "Aims: Digital applications have high potential in myocardial infarction management. This study aims to harmonize personal health data using a workflow driven by an Artificial Intelligence-assisted virtual assistant prototype, then reuse the data to facilitate the creation of standardized patient summaries and risk assessment. Methods and results: The required configurations for data documentation and curation were developed to drive the workflow execution. With consent and data transfer agreements, data of patients with myocardial infarction were extracted from multi-source medical records, structured, and ingested into the workflow. After transformation, personal health data were mapped into concrete clinical concepts connected with specific relationships defined by the reference ontology, forming source health knowledge graphs as the basic structure of personal health knowledge graphs. Then the constructed graphs were validated using Shapes Constraint Language-based constraints, triggering the human-in-the-loop process to enhance data quality. Information queries were conducted for data reuse. Thirty eight out of 45 planned patients were recruited with signed informed consent. Thirty patients finalized the study. The overall successful data ingestion rate is approximately 83%. The average data quality score is 95.45/100. Constructed personal health knowledge graphs can be reused to represent medical information as an international patient summary and evaluate individual risk of future cardiovascular events by calculating the Second Manifestations of Arterial Disease risk score. Conclusion: Our proposed workflow is feasible for semi-automated personal health data curation and secondary use. It provides a potential solution to enhance medical data interoperability, thereby facilitating risk assessment in cardiovascular diseases.",
    "verified": true,
    "counted_members": [
     "wenjie-liang",
@@ -5458,151 +5875,6 @@
    "first_seen": "2026-11-06",
    "journal_impact": 4.4,
    "journal_h_index": 656
-  },
-  {
-   "id": "W7239366106",
-   "openalex_url": "https://openalex.org/W7239366106",
-   "doi": "https://doi.org/10.1016/j.pec.2026.110421",
-   "title": "Comparing Patient Experiences with SDM-Q-9, CollaboRATE, and iSHAREpatient in Routine Oncology Care: A Patient-Centred Evaluation",
-   "publication_date": "2026-11-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Patient Education and Counseling",
-   "source_id": "S39041608",
-   "biblio": {
-    "first_page": "110421",
-    "last_page": "110421"
-   },
-   "landing_url": "https://doi.org/10.1016/j.pec.2026.110421",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.1016/j.pec.2026.110421",
-   "license": "cc-by",
-   "pdf_url": null,
-   "authors": [
-    "Claudia J.W. Offermann-Wulms",
-    "Anniek R. van Hienen",
-    "Anshu Ankolekar",
-    "Simone M.B. Mingels",
-    "Henricus‐Paul Cremers",
-    "Cheryl Roumen",
-    "Liesbeth Jorinne Boersma",
-    "Maria Jacobs",
-    "Rianne Fijten"
-   ],
-   "author_members": [
-    null,
-    "anniek-van-hienen",
-    "anshu-ankolekar",
-    "simone-mingels",
-    null,
-    null,
-    null,
-    null,
-    "rianne-fijten"
-   ],
-   "author_profiles": {
-    "anniek-van-hienen": {
-     "openalex_id": "A5117621657",
-     "orcid": "0009-0000-9454-6124",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-     ]
-    },
-    "anshu-ankolekar": {
-     "openalex_id": "A5075943046",
-     "orcid": "0000-0001-7681-1254",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-     ]
-    },
-    "simone-mingels": {
-     "openalex_id": "A5119867252",
-     "orcid": "0009-0000-9848-2391",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-     ]
-    },
-    "rianne-fijten": {
-     "openalex_id": "A5081642553",
-     "orcid": "0000-0002-1964-6317",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-      "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-     ]
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "author_count": 9,
-   "group_members": [
-    "anniek-van-hienen",
-    "anshu-ankolekar",
-    "simone-mingels",
-    "rianne-fijten"
-   ],
-   "member_affiliations": {
-    "anniek-van-hienen": [
-     "Maastricht University Medical Centre",
-     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-    ],
-    "anshu-ankolekar": [
-     "Maastricht University Medical Centre",
-     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-    ],
-    "simone-mingels": [
-     "Maastricht University Medical Centre",
-     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-    ],
-    "rianne-fijten": [
-     "Maastricht University Medical Centre",
-     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-     "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-    ]
-   },
-   "affiliation_status": {
-    "anniek-van-hienen": "verified",
-    "anshu-ankolekar": "verified",
-    "simone-mingels": "verified",
-    "rianne-fijten": "verified"
-   },
-   "senior_affiliations": [
-    "Maastricht University Medical Centre",
-    "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands",
-    "Maastro, Maastricht Radiation Oncology Institute, Maastricht, the Netherlands"
-   ],
-   "cited_by_count": 0,
-   "abstract": "Objective Shared decision-making (SDM) is preferred in oncology, yet routine evaluation in clinical practice remains challenging. This study aimed to compare patients’experiences of completing three widely used patient-reported SDM questionnaires (SDM-Q-9, CollaboRATE, and iSHAREpatient) under the same routine oncology-care conditions. Methods This multiple-methods study included 159 patients attending radiotherapy intake consultations at a large academic radiotherapy centre. Immediately after consultation, participants were randomised to complete one of three SDM questionnaires. Quantitative measures comprised the After-Scenario-Questionnaire (ASQ), (perceived ease, time investment, and support needs) completion time and clarification questions. Qualitative methods comprised think-aloud sessions followed by codebook thematic analysis. Results ASQ scores did not differ significantly between questionnaires for perceived ease, time investment, or support (p > 0.05 ). CollaboRATE was fastest to complete (mean 52 seconds), followed by SDM-Q-9 (2:17 minutes) and iSHAREpatient (3:46 minutes) (p < 0.001). iSHAREpatient generated more clarification questions than SDM-Q-9 and CollaboRATE. Qualitative findings revealed differences in patients’ completion experiences. SDM-Q-9 and iSHAREpatient prompted reflection on consultations and treatment decisions; while this may support engagement, it may also increase cognitive effort . When patients did not perceive a meaningful treatment choice, SDM-related questions were sometimes experienced as irrelevant, reflecting a mismatch between questionnaire assumptions and patients’ decision-making experiences. Conclusion SDM-Q-9 showed a favourable balance between comprehensiveness and ease of completion. CollaboRATE was the fastest to complete and may be particularly useful in time-constrained settings, whereas iSHAREpatient provided a more detailed assessment of the decision-making process. Practice implications Questionnaire selection should consider decision context, patient burden and the measurement purpose: SDM-Q-9 may be particularly useful when meaningful treatment choices are discussed, whereas CollaboRATE may be more suitable in time-constrained or predetermined decision settings, and iSHAREpatient when a more detailed exploration of the decision-making process is desired.",
-   "verified": false,
-   "counted_members": [],
-   "counted": false,
-   "listed_elsewhere": true,
-   "first_seen": "2026-11-25",
-   "other_group": "Liesbeth Jorinne Boersma",
-   "journal_impact": 2.8,
-   "journal_h_index": 247
   },
   {
    "id": "W7225885787",
@@ -5742,7 +6014,7 @@
    "pdf_url": null,
    "authors": [
     "Han Wang",
-    "Joe Poh Sheng YEONG",
+    "Joe Yeong",
     "Yunhua Zhao",
     "Yuhui Zhao",
     "Zizhong Yu",
@@ -5921,8 +6193,8 @@
    "counted": true,
    "listed_elsewhere": false,
    "first_seen": "2026-10-30",
-   "journal_impact": 7.1,
-   "journal_h_index": 53
+   "journal_impact": 9.4,
+   "journal_h_index": 68
   },
   {
    "id": "W7224308387",
@@ -6056,7 +6328,7 @@
    "pdf_url": null,
    "authors": [
     "Han Wang",
-    "Joe Poh Sheng YEONG",
+    "Joe Yeong",
     "Yunhua Zhao",
     "Yuhui Zhao",
     "Zizhong Yu",
@@ -6178,7 +6450,7 @@
    "pdf_url": null,
    "authors": [
     "Han Wang",
-    "Joe Poh Sheng YEONG",
+    "Joe Yeong",
     "Yunhua Zhao",
     "Yuhui Zhao",
     "Zizhong Yu",
@@ -6562,7 +6834,7 @@
     "Egnosis SRL (Romania)",
     "Egnosis, Sfantu Gheorghe, Romania"
    ],
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "abstract": "Integrating heterogeneous personal health data and maintaining clinical registries for breast cancer management is labor-intensive. This study presents an AI-powered virtual assistant transforming identifiable breast cancer patient data into interoperable personal health knowledge graphs for secondary use. The first-generation prototype was deployed across three hospitals to extract and ingest patient data under informed consent, mapped to ontology-compliant knowledge graphs, with SHACL-based structural validation and human-in-the-loop review. Curated data covered demographics, diagnosis, pathology, laboratory results, surgery, therapy, and follow-up, from which local SPARQL queries generated per-site standardized registries. Ingestion and curation results were completed at two sites: ingestion success of 51–94%, curation success of 59–64% and automated curation of 41–47%. Overall, SHACL-based structural data quality was 94.5–96.1% (validity: >98%; completeness: 76–81%). These results demonstrate the feasibility of semi-automated health data harmonization and knowledge graph construction, representing an initial step toward scalable, interoperable registry infrastructure in breast cancer.",
    "verified": true,
    "counted_members": [
@@ -7108,7 +7380,7 @@
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre, Maastricht, The Netherlands"
    ],
    "cited_by_count": 0,
-   "abstract": "Intratumor heterogeneity (ITH), the coexistence of diverse subclones within a single tumor, may pose a major challenge to effective chemotherapy in breast cancer. This cellular diversity contributes to treatment failure, residual disease, and early relapse by enabling tumor adaptation and therapeutic resistance. Although increasingly recognized as a critical feature of breast cancer biology, it remains under-investigated and has not yet been integrated into routine clinical care. This review synthesizes current evidence on the role of ITH in chemotherapy resistance in primary breast cancer. Following PRISMA guidelines, we searched MEDLINE via PubMed, Web of Science, and Scopus through June 2026. Twelve studies met the inclusion criteria. Data were extracted on tumor subtypes, study design, ITH assessment modality (genomic, transcriptomic, radiomic, or immunologic), sampling method, treatment type, and outcomes. Among the 12 included studies, covering triple-negative, HER2-positive, and mixed breast cancer cohorts, high or increasing ITH, assessed using molecular or imaging-based methods, was associated with reduced sensitivity to chemotherapy. Proposed mechanisms underlying resistance included clonal selection, transcriptional plasticity, immune exclusion, and phenotypic drift. Radiomic and MRI-derived features may provide additional predictive value beyond molecular classifiers, and integrated radiomic-genomic models outperformed either modality alone in identifying patients with poor treatment response. In conclusion, current evidence suggests that ITH may be associated with chemotherapy resistance in primary breast cancer through several biological mechanisms. Integrating radiomic and imaging-based assessments with molecular profiling has the potential to improve the prediction of treatment response and facilitate monitoring of changes in tumor heterogeneity during therapy, although further prospective validation is needed before routine clinical implementation.Protocol Registration Number at PROSPERO: CRD42024533885.",
+   "abstract": "Intratumor heterogeneity (ITH), the coexistence of diverse subclones within a single tumor, may pose a major challenge to effective chemotherapy in breast cancer. This cellular diversity contributes to treatment failure, residual disease, and early relapse by enabling tumor adaptation and therapeutic resistance. Although increasingly recognized as a critical feature of breast cancer biology, it remains under-investigated and has not yet been integrated into routine clinical care. This review synthesizes current evidence on the role of ITH in chemotherapy resistance in primary breast cancer. Following PRISMA guidelines, we searched MEDLINE via PubMed, Web of Science, and Scopus through June 2026. Twelve studies met the inclusion criteria. Data were extracted on tumor subtypes, study design, ITH assessment modality (genomic, transcriptomic, radiomic, or immunologic), sampling method, treatment type, and outcomes. Among the 12 included studies, covering triple-negative, HER2-positive, and mixed breast cancer cohorts, high or increasing ITH, assessed using molecular or imaging-based methods, was associated with reduced sensitivity to chemotherapy. Proposed mechanisms underlying resistance included clonal selection, transcriptional plasticity, immune exclusion, and phenotypic drift. Radiomic and MRI-derived features may provide additional predictive value beyond molecular classifiers, and integrated radiomic-genomic models outperformed either modality alone in identifying patients with poor treatment response. In conclusion, current evidence suggests that ITH may be associated with chemotherapy resistance in primary breast cancer through several biological mechanisms. Integrating radiomic and imaging-based assessments with molecular profiling has the potential to improve the prediction of treatment response and facilitate monitoring of changes in tumor heterogeneity during therapy, although further prospective validation is needed before routine clinical implementation. Protocol Registration Number at PROSPERO: CRD42024533885.",
    "verified": true,
    "counted_members": [
     "aria-dianati",
@@ -7509,7 +7781,7 @@
     "Andrew Warrington",
     "Suraj Pai",
     "Dirk De Ruysscher",
-    "Christian Guthier",
+    "Christian V. Guthier",
     "Benjamin Harris Kann",
     "Vadim N Gladyshev",
     "Hugo J.W.L. Aerts",
@@ -7689,7 +7961,7 @@
    "pdf_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=123720&filepath=8E31D0401EB18CD6271A9142AB7E05E369D96C985907EB5F5BD6BB074ECFE6DD9DE1F9CFC3C348E0",
    "authors": [
     "Ariadne L van der Velden",
-    "Robrecht R M M Knapen",
+    "Robrecht R. M. M. Knapen",
     "Sinéad James",
     "Hossein Rahmani",
     "Ralph Brecheisen",
@@ -8285,7 +8557,7 @@
    "title": "Spatiotemporal AI Morphometry for Early Recurrence Assessment in Rectal Cancer After Neoadjuvant Chemoradiotherapy: A Multi-Model Ablation Study",
    "publication_date": "2026-09-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
    "biblio": {
@@ -8448,7 +8720,7 @@
     "K. Bhatt",
     "Andre L.A.J. Dekker",
     "Alan M. Kalet",
-    "S.M. Luk"
+    "Samuel M. H. Luk"
    ],
    "author_members": [
     "petros-kalendralis",
@@ -8619,7 +8891,7 @@
    "license": "cc-by-nc-nd",
    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2331518026000533/pdf",
    "authors": [
-    "Ester M. Orlandi",
+    "Ester Maria Orlandi",
     "Anna Maria Camarda",
     "Alexandra Clement",
     "Andre L.A.J. Dekker",
@@ -9256,7 +9528,7 @@
     "University of Duisburg-Essen",
     "Department of Surgery, Maastricht University Medical Center+, Maastricht, the Netherlands; Department of Surgery, Institute of Nutrition and Translational Research in Metabolism (NUTRIM), Maastricht University, Maastricht, the Netherlands; Bridge Institute of Experimental Tumor Therapy (BIT), Division of Solid Tumor Translational Oncology (DKTK) and Department of Medical Oncology, West German Cancer Center, University Hospital Essen, University of Duisburg-Essen, Essen, Germany; German Cancer Consortium (DKTK), partner site Essen, a partnership between German Cancer Research Center (DKFZ) and University Hospital Essen, Essen, Germany; Department of General Visceral, Vascular and Transplantation Surgery, University Medicine Essen, Essen, Germany. Electronic address: steven.oldedamink@maastrichtuniversity.nl"
    ],
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "abstract": "INTRODUCTION: Most present-day survival-models of patients with cancer do not account for tumor-host interactions. We hypothesized that host phenotypes based on systemic inflammation and body composition are prognostic of overall survival (OS) in patients with pancreatic ductal adenocarcinoma (PDAC). METHODS: We performed a post-hoc analysis of the nationwide PORSCH-trial, including all patients undergoing pancreatoduodenectomy for PDAC. Primary outcome was OS. Body composition analysis was performed using automatic segmentation (Mosamatic™) of preoperative abdominal computed tomography scans. Low muscle mass and myosteatosis were defined using log-rank stratification of sex-standardized Z-values of skeletal muscle index and radiation attenuation, respectively. Patients were clustered in eight host phenotypes based on combinations of adverse host factors: [1] low muscle mass, [2] myosteatosis, [3] systemic inflammation (C-reactive protein >6mg/L). Their association with OS was tested using multivariable-adjusted Cox-proportional hazard-analysis. Distinct combinations of adverse host factors were stratified into low-, intermediate-, and high-risk phenotypes according to k-means clustering based on log hazard-ratio's. RESULTS: 549 patients were included. The high-risk phenotype, characterized by the presence of all adverse host factors, showed lower median OS than intermediate ([1], [2], [1 +2], [1 +3], [2 +3]) and low-risk ([3]; none) phenotypes (13.0 months [95%CI 11.4-19.3] vs. 21.9 months [95%CI 19.3-24.7] vs. 35.2 months [95%CI 29.2-45.3], respectively; p < 0.001). In multivariable analysis, host phenotypes were associated with OS (adjusted [a]HR 1.39 [95%CI 1.08-1.80, p = 0.01; aHR 2.10 [95%CI 1.53-2.88], p < 0.01, for intermediate- and high-risk respectively), independent of tumor stage. DISCUSSION: Host phenotypes based on body composition and systemic inflammation predict OS independent of tumor stage in patients with resected PDAC, underscoring the importance of tumor-host interactions for clinical survival prediction.",
    "verified": true,
    "counted_members": [
@@ -9337,7 +9609,7 @@
    },
    "senior_affiliations": [],
    "cited_by_count": 0,
-   "abstract": "This deliverable reports on the explainability/causability-related work done in Task 5.3 of the AIDAVA project. It briefly describes the conceptualisation of the explainability module which served as a blueprint for the explainability features implemented in the AIDAVA G2 prototype. The core emphasis of this deliverable is the formative causability evaluation of the implemented explainability features. The causability evaluation aimed to determine whether explanations were understandable, useful for users’ tasks, and free of missing or misleading information that could impair safe use. To achieve this, controlled user tests (n=6) were carried out in the causability lab using a think‑aloud protocol comprising five task‑based sessions, which covered the main explainability features of AIDAVA G2. Complementing these lab tests, explainability-related feedback was systematically collected via targeted questionnaires from curators/study nurses (n=9) participating in the AIDAVA G2 prototype assessment study in the Netherlands, Estonia, and Austria.Key findingsCausability evaluation results confirmed that the overall concept of the AIDAVA explainability module with layered information design and on-demand progressive disclosure is appropriate —users prefer concise top‑level explanations in lay language with optional deeper detail and tailoring to digital literacy.Identified strengths of the implemented explainability features included explicit “relevant part” text in human-in-the-loop (HITL) dialogues and visual highlighting of related source text which were deemed to be useful and valued when these worked as intended.Major weaknesses were confusing or misleading provenance views for International Patient Summary (IPS) entries, unclear attribution of human contributors in HITL interactions, overly technical and poorly structured descriptions of curation tools/processes, and critical safety messages buried in long global explanations.Perceived importance of explainability features varies by role and task: for test users in the lab tests (who assessed AIDAVA from point of view of patients) the most important explainability feature was the provenance of IPS entries since they wanted to understand curated results, while curators prioritized explanations that pinpoint which input triggered a HITL request and what issue the request aims to resolve since these explanations support their curation work.Recommendations for future developments to improve causability-Improve provenance: make “source” links open the source document and auto-highlight exact excerpt(s); show clear name, role and timestamp where humans entered data.-Simplify and structure explanations: default to brief, lay-language descriptions with clear “more information” links; make technical terms clickable for obtaining concise descriptions of their meaning, and provide expert-level links separately.-Make critical safety and AI-disclosure messages prominent on the pre-login and IPS screens.ConclusionThe AIDAVA G2 explainability module concept establishes a solid, principled foundation—modular, layered, and on-demand explanations—validated by formative testing. The causability evaluation identified clear, actionable improvements (provenance clarity, simplification of technical explanations, and consistent application of the principle of ‘progressive disclosure’ in all explanations) that are essential (future) steps towards a safe, trustworthy application and regulatory alignment.",
+   "abstract": "This deliverable reports on the explainability/causability-related work done in Task 5.3 of the AIDAVA project. It briefly describes the conceptualisation of the explainability module which served as a blueprint for the explainability features implemented in the AIDAVA G2 prototype. The core emphasis of this deliverable is the formative causability evaluation of the implemented explainability features. The causability evaluation aimed to determine whether explanations were understandable, useful for users’ tasks, and free of missing or misleading information that could impair safe use. To achieve this, controlled user tests (n=6) were carried out in the causability lab using a think‑aloud protocol comprising five task‑based sessions, which covered the main explainability features of AIDAVA G2. Complementing these lab tests, explainability-related feedback was systematically collected via targeted questionnaires from curators/study nurses (n=9) participating in the AIDAVA G2 prototype assessment study in the Netherlands, Estonia, and Austria. Key findingsCausability evaluation results confirmed that the overall concept of the AIDAVA explainability module with layered information design and on-demand progressive disclosure is appropriate —users prefer concise top‑level explanations in lay language with optional deeper detail and tailoring to digital literacy. Identified strengths of the implemented explainability features included explicit “relevant part” text in human-in-the-loop (HITL) dialogues and visual highlighting of related source text which were deemed to be useful and valued when these worked as intended. Major weaknesses were confusing or misleading provenance views for International Patient Summary (IPS) entries, unclear attribution of human contributors in HITL interactions, overly technical and poorly structured descriptions of curation tools/processes, and critical safety messages buried in long global explanations. Perceived importance of explainability features varies by role and task: for test users in the lab tests (who assessed AIDAVA from point of view of patients) the most important explainability feature was the provenance of IPS entries since they wanted to understand curated results, while curators prioritized explanations that pinpoint which input triggered a HITL request and what issue the request aims to resolve since these explanations support their curation work. Recommendations for future developments to improve causability-Improve provenance: make “source” links open the source document and auto-highlight exact excerpt(s); show clear name, role and timestamp where humans entered data.-Simplify and structure explanations: default to brief, lay-language descriptions with clear “more information” links; make technical terms clickable for obtaining concise descriptions of their meaning, and provide expert-level links separately.-Make critical safety and AI-disclosure messages prominent on the pre-login and IPS screens. ConclusionThe AIDAVA G2 explainability module concept establishes a solid, principled foundation—modular, layered, and on-demand explanations—validated by formative testing. The causability evaluation identified clear, actionable improvements (provenance clarity, simplification of technical explanations, and consistent application of the principle of ‘progressive disclosure’ in all explanations) that are essential (future) steps towards a safe, trustworthy application and regulatory alignment.",
    "verified": false,
    "counted_members": [
     "rutger-van-mierlo"
@@ -9745,7 +10017,7 @@
     "M. Bergmans",
     "Rahul Ranjan",
     "Vasileios Exadaktylos",
-    "Tessa Niemeyer van der Kolk",
+    "Tessa Niemeyer‐van der Kolk",
     "Marieke M.B. Seyger",
     "Leonard Wee",
     "Deepak Balak",
@@ -10832,9 +11104,9 @@
      "affiliations": []
     },
     "madeline-therrien": {
-     "openalex_id": "A5134896436",
-     "orcid": null,
-     "match": "name",
+     "openalex_id": "A5119867254",
+     "orcid": "0009-0001-0466-0722",
+     "match": "openalex",
      "affiliations": []
     }
    },
@@ -10881,7 +11153,7 @@
    "title": "Multi-Model Transcriptomic Profiling Identifies Core Gene Networks of Prostate Cancer Radioresistance",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -10986,7 +11258,7 @@
    "title": "The interplay between the hypoxic tumour microenvironment and neutrophils in bladder cancer radiotherapy resistance",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11076,7 +11348,7 @@
    "title": "Patterns and outcomes of androgen deprivation therapy duration in intermediate-risk prostate cancer",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11145,7 +11417,7 @@
    "title": "Impact of immobilisation on patient comfort on the MR Linac: results of a patient experience questionnaire",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11244,7 +11516,7 @@
    "title": "Discovery and validation of whole blood microRNAs associated with late radiation toxicity in breast cancer patients",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11361,7 +11633,7 @@
    "title": "Vector Space Model and Statistics for Quantifying Multi-Institutional Differences in Radiation Oncology Clinical Practices",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11380,7 +11652,7 @@
     "Kaivalya Bhatt",
     "Andre Dekker",
     "Alan M. Kalet",
-    "Samuel Luk"
+    "Samuel M. H. Luk"
    ],
    "author_members": [
     "petros-kalendralis",
@@ -11446,7 +11718,7 @@
    "title": "A pan-cancer multi-omics meta-analysis unexpectedly associates severe hypoxia with radiotherapy benefit and enhanced extracellular matrix remodelling",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11686,7 +11958,7 @@
    "title": "An interpretable multimodal radiopathomics model predicting pCR to neoadjuvant chemoimmunotherapy in esophageal squamous cell carcinoma",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11774,7 +12046,7 @@
    "title": "A blood leucocyte-based radiotherapy transcriptomic prognostic signature in prostate, cervical, and bladder cancer",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11879,7 +12151,7 @@
    "title": "Decreased skeletal muscle quantity is associated with inferior overall survival in bladder cancer patients treated with radiotherapy.",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -11954,7 +12226,7 @@
    "title": "Normal tissue genetically-adjusted radiation dose (NT_GARD) for causal inference models of late toxicity after breast cancer radiotherapy",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12083,7 +12355,7 @@
    "title": "Early PSA trajectories as a surrogate biomarker for treatment failure in low and intermediate risk prostate cancer after SBRT and variable use of ADT.",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12098,14 +12370,14 @@
    "pdf_url": null,
    "authors": [
     "Vodathi Bamunuarachchi",
-    "Zhu-Chuen Oong",
+    "Zhu Chuen Oong",
     "Ereny Samwel Poles Saad",
     "Jane Shortall",
     "Hitesh B. Mistry",
     "Alan McWilliam",
     "Ruth Conroy",
     "Maria Serra",
-    "Anna Tran",
+    "A. Tran",
     "Hanis Hanafi",
     "Martin Swinton",
     "Andrew Hudson",
@@ -12191,7 +12463,7 @@
    "title": "Morphometric Outlier Detection for Automated Quality Assurance of Deep Learning-Segmented Thoracic Structures",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12210,7 +12482,7 @@
     "Jan‐Jakob Sonke",
     "Leonard Wee",
     "Zeno A.R. Gouw",
-    "Tomas Janssen"
+    "Tomas M. Janssen"
    ],
    "author_members": [
     null,
@@ -12266,7 +12538,7 @@
    "title": "Shared Decision-Making in Radiotherapy: Status Quo and Opportunities to Improve",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12326,7 +12598,7 @@
    "title": "A European survey on current practices of in-house medical device software (MDSW) development, management and use in medical physics",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12419,7 +12691,7 @@
    "title": "Understanding clinicians’ informational needs for AI-driven clinical decision support systems: Qualitative interview study",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12564,7 +12836,7 @@
    "title": "Impact of rare genetic variants in muscle repair genes on post-radiotherapy toxicities in patients with breast, lung, and prostate cancers",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12600,7 +12872,7 @@
     "Elena Sperk",
     "Christopher J. Talbot",
     "Liv Veldeman",
-    "Adam Webb",
+    "A. Webb",
     "Catharine West",
     "Ana Vega"
    ],
@@ -12696,7 +12968,7 @@
    "title": "Deformable registration-based accumulated dose and patient outcomes for MR-guided liver SABR",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12792,7 +13064,7 @@
    "title": "Early, Consistent PSA Monitoring After Prostate Radiotherapy predicts Improved Outcomes: A Multicentre Study",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -12810,7 +13082,7 @@
     "Vodathi Bamunuarachchi",
     "Conor K. McGarry",
     "Guillermo Lorenzo",
-    "Peter McHale",
+    "Peter D. McHale",
     "Ananya Choudhury",
     "Peter Hoskin",
     "Kimberley Jayne Reeves",
@@ -12879,7 +13151,7 @@
    "title": "PRE-ACT-01: an international, multicenter, randomized study on communicating a personalized AI-based lymphedema risk to breast cancer patients",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13018,7 +13290,7 @@
    "title": "Conventional to ultra-hypofractionated prostate cancer radiotherapy: Does the dose to the internal anal sphincter nerve predict late bowel symptoms?",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13032,7 +13304,7 @@
    "license": null,
    "pdf_url": null,
    "authors": [
-    "Christian AM Jongen",
+    "Christian A.M. Jongen",
     "Ben J.M. Heijmen",
     "Andras G. Zolnay",
     "Luca Incrocci",
@@ -13106,7 +13378,7 @@
    "title": "Characterising intra and inter-fraction rectal motion for MR guided radiotherapy",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13199,7 +13471,7 @@
    "title": "Development & validation of a prospective radiomics-clinical signature for locoregional recurrence in locally advanced head and neck cancer",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13320,7 +13592,7 @@
    "title": "Integrating Clinical, Radiomics, and Deep Learning Features for 12-Month Overall Survival Prediction in NSCLC Patients Treated with Radiotherapy",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13363,8 +13635,8 @@
      "affiliations": []
     },
     "aiara-lobo-gomes": {
-     "openalex_id": "A5160821168",
-     "orcid": null,
+     "openalex_id": "A5082702576",
+     "orcid": "0000-0003-4670-6036",
      "match": "openalex",
      "affiliations": []
     },
@@ -13442,7 +13714,7 @@
    "title": "Daily Adaptive MR-Guided RT Improves Urinary Symptoms in Prostate Cancer: A Prospective International Cohort Study (NCT04075305)",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13665,7 +13937,7 @@
    "title": "Ultrahypofractionation in prostate radiotherapy -does bladder size matter?",
    "publication_date": "2026-05-01",
    "year": 2026,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
    "biblio": {
@@ -13826,7 +14098,7 @@
     "Leiden Institute of Advanced Computer Science (LIACS) , Leiden University , NL"
    ],
    "cited_by_count": 3,
-   "abstract": "Metaphors play an important role in communication between cancer patients and clinicians.In this work, we present the first study on automated extraction of Dutch metaphors from cancer patient interviews and online forum data using large language models (LLMs) and human validation.We develop a human-in-the-loop extraction framework combining structured prompting, automatic verification, and expert linguistic evaluation.We evaluate multiple open-source LLMs and prompting strategies, including chain-of-thought and knowledge-guided prompting.Our approach resulted in the HealthQuote.NL dataset, containing 130 validated metaphors.We analyse common model errors, including hallucination and confusion with idioms, and show that refined prompting achieved 63.2% precision.This work provides both a novel dataset and an extraction framework to support patient-centred healthcare communication and future metaphor research.We share our prompts and resources at https://github.com/4dpicture/HealthQuote.",
+   "abstract": "Metaphors play an important role in communication between cancer patients and clinicians. In this work, we present the first study on automated extraction of Dutch metaphors from cancer patient interviews and online forum data using large language models (LLMs) and human validation. We develop a human-in-the-loop extraction framework combining structured prompting, automatic verification, and expert linguistic evaluation. We evaluate multiple open-source LLMs and prompting strategies, including chain-of-thought and knowledge-guided prompting. Our approach resulted in the HealthQuote.NL dataset, containing 130 validated metaphors. We analyse common model errors, including hallucination and confusion with idioms, and show that refined prompting achieved 63.2% precision. This work provides both a novel dataset and an extraction framework to support patient-centred healthcare communication and future metaphor research. We share our prompts and resources at https://github.com/4dpicture/HealthQuote.",
    "verified": true,
    "counted_members": [
     "sander-puts"
@@ -16619,7 +16891,7 @@
     "Nadia Harbeck",
     "Julian Koch",
     "Irene Lopez",
-    "Julia Kasprzak",
+    "Julia M. Kasprzak",
     "Giuseppe Curigliano",
     "Sindhu Bhaarrati Naidu",
     "Beatrice Taurelli Salimbeni",
@@ -17016,7 +17288,7 @@
     "4Medical Oncology, Cliniques universitaires Saint-Luc, Brussels, BELGIUM"
    ],
    "cited_by_count": 0,
-   "abstract": "Background Despite early detection and treatment, ∼30% of early-stage HR+ HER2− breast cancer (BC) patients relapse. Rebiopsy at recurrence is recommended by international guidelines when feasible, as it informs optimal treatment selection. Molecular profiling of metastatic sites is essential to reassess HER2 status and detect actionable genomic alterations such as BRCA1/2, PIK3CA, and AKT1, guiding sequencing of therapies in the metastatic setting. The DIGICORE consortium enables detailed cancer phenotyping and quality of care assessment through automated near real-time data extraction. Here, we report real-world data from HR+ HER2- mBC patients treated at five European DIGICORE centres. Methods Cohorts of HR+ (ER ≥ 10%) HER2- mBC diagnosed between 2018 and 2023 were identified at each centre. Clinical data structured to the OMOP common data model and aligned to key oncological variables in the Minimal Essential Description of Cancer framework (DIGICORE) were automatically extracted. Data were analysed using the Vantage6 federation platform (IKNL, Netherlands) via Medical Data Works (Netherlands). Subcohorts were defined by disease history (de novo vs recurrent mBC) and HER2 status (HER2-low vs HER2-zero). Only anonymous, aggregate results were shared across centres, preserving privacy. Results A total of 1175 HR+HER2- mBC patients were identified. Due to ongoing curation, analyses focus on 529 patients with deep phenotypic data. Of these patients, 33.3% were de novo metastatic (60.2% HER2-low, 33.0% HER2-zero, and 6.8% undetailed HER2-) and 66.7% were a relapse of a previous early-stage BC (62.9% HER2-low, 36.0% HER2-zero, and 1.1% undetailed HER2-). Of the latter, 78.5% of patients were rebiopsied at relapse, of which 8.1% were HER2-positive at the early stage.Amongst patients who underwent genomic testing, 16.1% carried a germline BRCA1 or BRCA2 mutation, while 50%, 4.2%, and 4.2% carried a somatic PIK3CA, AKT1 or ERBB2 mutation, respectively. Among 320 patients with known metastatic sites, 32.5% had bone-only and 67.5% visceral metastases. Conclusions This federated network enables real-world analysis of phenotypic, genotypic, and care variables for patients with HR+ HER2- mBC. Improvement of data capture and curation, as well as addition of treatment patterns to the analysis, is ongoing. Notably, 8.1% of HER2- mBC are a relapse of HER2+ early BC, highlighting the need for rebiopsy. More than half of patients could benefit from therapy targeting an actionable gene mutation. Citation Format: S. Theophanous, L. Revie, O. Bouissou, F. Duhoux, P. Galgane Banduge, A. Choudhury, A. Collard, W. Hai Deng, G. Hall, R. Foppen, V. Gouthamchand, I. Kaczmarczyk, E. Krasniqi, L. Licata, A. Lobo Gomes, L. Sanchez Gomez, A. van Maanen, G. Podevijn, E. Ross, J. Thonnard, A. Thomas, C. Twelves, X. Fernandez, C. Van Marcke. Disease natural history and care quality assessment of hormone receptor positive / human epidermal growth factor receptor 2 negative metastatic breast cancer (HR+/HER2- mBC) - an international multicentric study [abstract]. In: Proceedings of the San Antonio Breast Cancer Symposium 2025; 2025 Dec 9-12; San Antonio, TX. Philadelphia (PA): AACR; Clin Cancer Res 2026;32(4 Suppl):Abstract nr PS1-12-19.",
+   "abstract": "Background Despite early detection and treatment, ∼30% of early-stage HR+ HER2− breast cancer (BC) patients relapse. Rebiopsy at recurrence is recommended by international guidelines when feasible, as it informs optimal treatment selection. Molecular profiling of metastatic sites is essential to reassess HER2 status and detect actionable genomic alterations such as BRCA1/2, PIK3CA, and AKT1, guiding sequencing of therapies in the metastatic setting. The DIGICORE consortium enables detailed cancer phenotyping and quality of care assessment through automated near real-time data extraction. Here, we report real-world data from HR+ HER2- mBC patients treated at five European DIGICORE centres. Methods Cohorts of HR+ (ER ≥ 10%) HER2- mBC diagnosed between 2018 and 2023 were identified at each centre. Clinical data structured to the OMOP common data model and aligned to key oncological variables in the Minimal Essential Description of Cancer framework (DIGICORE) were automatically extracted. Data were analysed using the Vantage6 federation platform (IKNL, Netherlands) via Medical Data Works (Netherlands). Subcohorts were defined by disease history (de novo vs recurrent mBC) and HER2 status (HER2-low vs HER2-zero). Only anonymous, aggregate results were shared across centres, preserving privacy. Results A total of 1175 HR+HER2- mBC patients were identified. Due to ongoing curation, analyses focus on 529 patients with deep phenotypic data. Of these patients, 33.3% were de novo metastatic (60.2% HER2-low, 33.0% HER2-zero, and 6.8% undetailed HER2-) and 66.7% were a relapse of a previous early-stage BC (62.9% HER2-low, 36.0% HER2-zero, and 1.1% undetailed HER2-). Of the latter, 78.5% of patients were rebiopsied at relapse, of which 8.1% were HER2-positive at the early stage. Amongst patients who underwent genomic testing, 16.1% carried a germline BRCA1 or BRCA2 mutation, while 50%, 4.2%, and 4.2% carried a somatic PIK3CA, AKT1 or ERBB2 mutation, respectively. Among 320 patients with known metastatic sites, 32.5% had bone-only and 67.5% visceral metastases. Conclusions This federated network enables real-world analysis of phenotypic, genotypic, and care variables for patients with HR+ HER2- mBC. Improvement of data capture and curation, as well as addition of treatment patterns to the analysis, is ongoing. Notably, 8.1% of HER2- mBC are a relapse of HER2+ early BC, highlighting the need for rebiopsy. More than half of patients could benefit from therapy targeting an actionable gene mutation. Citation Format: S. Theophanous, L. Revie, O. Bouissou, F. Duhoux, P. Galgane Banduge, A. Choudhury, A. Collard, W. Hai Deng, G. Hall, R. Foppen, V. Gouthamchand, I. Kaczmarczyk, E. Krasniqi, L. Licata, A. Lobo Gomes, L. Sanchez Gomez, A. van Maanen, G. Podevijn, E. Ross, J. Thonnard, A. Thomas, C. Twelves, X. Fernandez, C. Van Marcke. Disease natural history and care quality assessment of hormone receptor positive / human epidermal growth factor receptor 2 negative metastatic breast cancer (HR+/HER2- mBC) - an international multicentric study [abstract]. In: Proceedings of the San Antonio Breast Cancer Symposium 2025; 2025 Dec 9-12; San Antonio, TX. Philadelphia (PA): AACR; Clin Cancer Res 2026;32(4 Suppl):Abstract nr PS1-12-19.",
    "verified": true,
    "counted_members": [
     "ananya-choudhury",
@@ -17113,7 +17385,7 @@
     "Department of Radiation Oncology, Maastricht University Medical Centre+, Maastro Clinic, Dr. Tanslaan 12, Maastricht 6229 ET, Maastricht, 6202 AZ, NETHERLANDS"
    ],
    "cited_by_count": 3,
-   "abstract": "Objective.Artificial intelligence (AI) can enable automation, improve treatment accuracy, allow for a more efficient workflow, and improve the cost-effectiveness of radiotherapy (RT). To implement AI in RT, clinicians have expressed a desire to understand the AI outputs. Explainable AI (XAI) methods have been put forward as a solution, but the multidisciplinary nature of RT complicates the application of trustworthy and understandable XAI methods. The objective of this review is to analyze XAI in the RT landscape and understand how XAI can best support the diverse user groups in RT by exploring challenges and opportunities with a critical lens.Approach. We performed a review of XAI in RT, evaluating how explanations are built, validated, and embedded across the RT workflow, with attention to XAI purposes, evaluation and validation, interpretability trade-offs, and RT's multidisciplinary context.Main results. XAI in RT serves five purposes: (1) knowledge discovery, (2) model verification, (3) model improvement, (4) clinical verification, and (5) clinical justification/actionability. Many studies favor interpretability but neglect fidelity and seldom include user-specific evaluation. Key challenges include stakeholder diversity, evaluation of XAI, cognitive bias, and causality; we also outline opportunities.Significance. By linking XAI purposes to RT tasks and highlighting challenges and opportunities, we provide actionable recommendations and a user-centric framework to guide the development, validation, and deployment of XAI in RT.",
+   "abstract": "Objective. Artificial intelligence (AI) can enable automation, improve treatment accuracy, allow for a more efficient workflow, and improve the cost-effectiveness of radiotherapy (RT). To implement AI in RT, clinicians have expressed a desire to understand the AI outputs. Explainable AI (XAI) methods have been put forward as a solution, but the multidisciplinary nature of RT complicates the application of trustworthy and understandable XAI methods. The objective of this review is to analyze XAI in the RT landscape and understand how XAI can best support the diverse user groups in RT by exploring challenges and opportunities with a critical lens. Approach. We performed a review of XAI in RT, evaluating how explanations are built, validated, and embedded across the RT workflow, with attention to XAI purposes, evaluation and validation, interpretability trade-offs, and RT's multidisciplinary context. Main results. XAI in RT serves five purposes: (1) knowledge discovery, (2) model verification, (3) model improvement, (4) clinical verification, and (5) clinical justification/actionability. Many studies favor interpretability but neglect fidelity and seldom include user-specific evaluation. Key challenges include stakeholder diversity, evaluation of XAI, cognitive bias, and causality; we also outline opportunities. Significance. By linking XAI purposes to RT tasks and highlighting challenges and opportunities, we provide actionable recommendations and a user-centric framework to guide the development, validation, and deployment of XAI in RT.",
    "verified": false,
    "counted_members": [],
    "counted": false,
@@ -17215,7 +17487,7 @@
     "Sophie M. van der Landen",
     "Joost Heuvelink",
     "Mahlet A. Birhanu",
-    "Alexander Harms",
+    "Alexander G.J. Harms",
     "Esther E. Bron",
     "Frank J. Wolters",
     "Davy Cats",
@@ -17841,7 +18113,7 @@
    "license": "cc-by",
    "pdf_url": null,
    "authors": [
-    "Van den Bosch A",
+    "Anouk A. S. van den Bosch",
     "Loes F. S. Kooreman",
     "Tineke van de Weijer",
     "Andrea Romano",
@@ -17966,9 +18238,9 @@
      "affiliations": []
     },
     "madeline-therrien": {
-     "openalex_id": "A5134896436",
-     "orcid": null,
-     "match": "name",
+     "openalex_id": "A5119867254",
+     "orcid": "0009-0001-0466-0722",
+     "match": "openalex",
      "affiliations": []
     }
    },
@@ -20064,7 +20336,7 @@
     "Department of Radiation Oncology (Maastro), GROW Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
    "cited_by_count": 2,
-   "abstract": "Childhood vaccination is a cornerstone of public health, significantly reducing morbidity and mortality from vaccine-preventable diseases. However, immunization coverage remains suboptimal in many low-resource settings, including Ethiopia. Mobile health (mHealth) interventions, such as SMS reminders, have shown promise in improving healthcare service utilization, yet their effectiveness in enhancing childhood vaccination uptake remains underexplored in Ethiopia. This study assesses the impact of an mHealth intervention on childhood vaccination coverage and associated factors among mothers in the Gamo and Gofa zones of South Ethiopia. A cluster randomized controlled trial (cRCT) was conducted among 680 pregnant mothers recruited from 20 randomly selected health institutions in the Gamo and Gofa zones. Participants were assigned to either the intervention group (n = 340), which received SMS reminders and health education messages, or the control group (n = 340), which received standard care. Eligible participants were pregnant women (≥ 18 years old) with a gestational age of 16-28 weeks, literate, and able to use mobile phones. The primary outcome was childhood vaccination completion, while secondary outcomes included timely Bacillus Calmette-Guérin (BCG) vaccination at birth. Data were collected through structured interviews and analyzed using multilevel logistic regression and generalized linear mixed models. The intervention group demonstrated a significantly higher childhood vaccination completion rate (AOR = 4.80, 95% CI: 1.75-13.01, p < 0.01). Timely BCG vaccination at birth was also significantly improved in the intervention group (Log Odds = 2.19, 95% CI: 0.69-3.70, p < 0.01). Sociodemographic factors, such as maternal age, colostrum feeding, provider, and family planning, were significantly associated with vaccination uptake. The study suggests that mHealth interventions, such as SMS health information and reminders, might significantly enhance childhood vaccination coverage. Implementing mobile-based strategies could help bridge immunization gaps and support national vaccination programs. Future studies should explore the scalability of mHealth interventions in diverse settings.Clinical Trial Registration number: PACTR202211547107725; Date 22/11/2022.",
+   "abstract": "Childhood vaccination is a cornerstone of public health, significantly reducing morbidity and mortality from vaccine-preventable diseases. However, immunization coverage remains suboptimal in many low-resource settings, including Ethiopia. Mobile health (mHealth) interventions, such as SMS reminders, have shown promise in improving healthcare service utilization, yet their effectiveness in enhancing childhood vaccination uptake remains underexplored in Ethiopia. This study assesses the impact of an mHealth intervention on childhood vaccination coverage and associated factors among mothers in the Gamo and Gofa zones of South Ethiopia. A cluster randomized controlled trial (cRCT) was conducted among 680 pregnant mothers recruited from 20 randomly selected health institutions in the Gamo and Gofa zones. Participants were assigned to either the intervention group (n = 340), which received SMS reminders and health education messages, or the control group (n = 340), which received standard care. Eligible participants were pregnant women (≥ 18 years old) with a gestational age of 16-28 weeks, literate, and able to use mobile phones. The primary outcome was childhood vaccination completion, while secondary outcomes included timely Bacillus Calmette-Guérin (BCG) vaccination at birth. Data were collected through structured interviews and analyzed using multilevel logistic regression and generalized linear mixed models. The intervention group demonstrated a significantly higher childhood vaccination completion rate (AOR = 4.80, 95% CI: 1.75-13.01, p < 0.01). Timely BCG vaccination at birth was also significantly improved in the intervention group (Log Odds = 2.19, 95% CI: 0.69-3.70, p < 0.01). Sociodemographic factors, such as maternal age, colostrum feeding, provider, and family planning, were significantly associated with vaccination uptake. The study suggests that mHealth interventions, such as SMS health information and reminders, might significantly enhance childhood vaccination coverage. Implementing mobile-based strategies could help bridge immunization gaps and support national vaccination programs. Future studies should explore the scalability of mHealth interventions in diverse settings. Clinical Trial Registration number: PACTR202211547107725; Date 22/11/2022.",
    "verified": true,
    "counted_members": [
     "girma-gilano",
@@ -23957,7 +24229,7 @@
     "Jerome Sunny",
     "Anjana Joel",
     "Annie Jacob",
-    "Vidya Konduru",
+    "V. Konduru",
     "Mansi Agarwal",
     "Aparna Irodi",
     "Jeyashanth Riju",
@@ -24149,7 +24421,7 @@
     "Kaiqi Hou",
     "Rongxin Zhang",
     "Jie Hou",
-    "Z. Fang",
+    "Zhen Fang",
     "Zhenning Wang",
     "Yun Jie Mao",
     "Leonard Wee",
@@ -25148,7 +25420,7 @@
     "Mass General Brigham",
     "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women's Hospital, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA, USA; Department of Radiology and Nuclear Medicine, CARIM & GROW, Maastricht University, Maastricht, Netherlands; Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA. Electronic address: haerts@bwh.harvard.edu"
    ],
-   "cited_by_count": 64,
+   "cited_by_count": 65,
    "abstract": "BACKGROUND: As humans age at different rates, physical appearance can yield insights into biological age and physiological health more reliably than chronological age. In medicine, however, appearance is incorporated into medical judgements in a subjective and non-standardised way. In this study, we aimed to develop and validate FaceAge, a deep learning system to estimate biological age from easily obtainable and low-cost face photographs. METHODS: FaceAge was trained on data from 58 851 presumed healthy individuals aged 60 years or older: 56 304 individuals from the IMDb-Wiki dataset (training) and 2547 from the UTKFace dataset (initial validation). Clinical utility was evaluated on data from 6196 patients with cancer diagnoses from two institutions in the Netherlands and the USA: the MAASTRO, Harvard Thoracic, and Harvard Palliative cohorts FaceAge estimates in these cancer cohorts were compared with a non-cancerous reference cohort of 535 individuals. To assess the prognostic relevance of FaceAge, we performed Kaplan-Meier survival analysis and Cox modelling, adjusting for several clinical covariates. We also assessed the performance of FaceAge in patients with metastatic cancer receiving palliative treatment at the end of life by incorporating FaceAge into clinical prediction models. To evaluate whether FaceAge has the potential to be a biomarker for molecular ageing, we performed a gene-based analysis to assess its association with senescence genes. FINDINGS: FaceAge showed significant independent prognostic performance in various cancer types and stages. Looking older was correlated with worse overall survival (after adjusting for covariates per-decade hazard ratio [HR] 1·151, p=0·013 in a pan-cancer cohort of n=4906; 1·148, p=0·011 in a thoracic cohort of n=573; and 1·117, p=0·021 in a palliative cohort of n=717). We found that, on average, patients with cancer looked older than their chronological age (mean increase of 4·79 years with respect to non-cancerous reference cohort, p<0·0001). We found that FaceAge can improve physicians' survival predictions in patients with incurable cancer receiving palliative treatments (from area under the curve 0·74 [95% CI 0·70-0·78] to 0·8 [0·76-0·83]; p<0·0001), highlighting the clinical use of the algorithm to support end-of-life decision making. FaceAge was also significantly associated with molecular mechanisms of senescence through gene analysis, whereas age was not. INTERPRETATION: Our results suggest that a deep learning model can estimate biological age from face photographs and thereby enhance survival prediction in patients with cancer. Further research, including validation in larger cohorts, is needed to verify these findings in patients with cancer and to establish whether the findings extend to patients with other diseases. Subject to further testing and validation, approaches such as FaceAge could be used to translate a patient's visual appearance into objective, quantitative, and clinically valuable measures. FUNDING: US National Institutes of Health and EU European Research Council.",
    "verified": true,
    "counted_members": [
@@ -25205,7 +25477,7 @@
     "varsha-gouthamchand",
     null,
     null,
-    null,
+    "umesh-kumar-baburao-sherkhane",
     "joshi-hogenboom",
     null,
     "ashish-jha",
@@ -25230,6 +25502,12 @@
      "match": "name",
      "affiliations": []
     },
+    "umesh-kumar-baburao-sherkhane": {
+     "openalex_id": "A5036827029",
+     "orcid": "0000-0002-3953-2392",
+     "match": "openalex",
+     "affiliations": []
+    },
     "joshi-hogenboom": {
      "openalex_id": "A5159207284",
      "orcid": null,
@@ -25237,8 +25515,8 @@
      "affiliations": []
     },
     "ashish-jha": {
-     "openalex_id": "A5112657267",
-     "orcid": null,
+     "openalex_id": "A5101907197",
+     "orcid": "0000-0001-5998-3206",
      "match": "name",
      "affiliations": []
     },
@@ -25285,18 +25563,21 @@
    ],
    "author_count": 20,
    "group_members": [
+    "umesh-kumar-baburao-sherkhane",
     "joshi-hogenboom",
     "andre-dekker",
     "johan-van-soest",
     "leonard-wee"
    ],
    "member_affiliations": {
+    "umesh-kumar-baburao-sherkhane": [],
     "joshi-hogenboom": [],
     "andre-dekker": [],
     "johan-van-soest": [],
     "leonard-wee": []
    },
    "affiliation_status": {
+    "umesh-kumar-baburao-sherkhane": "unknown",
     "joshi-hogenboom": "unknown",
     "andre-dekker": "unknown",
     "johan-van-soest": "unknown",
@@ -25307,6 +25588,7 @@
    "abstract": null,
    "verified": false,
    "counted_members": [
+    "umesh-kumar-baburao-sherkhane",
     "joshi-hogenboom",
     "andre-dekker",
     "johan-van-soest",
@@ -26158,9 +26440,9 @@
      "affiliations": []
     },
     "simone-mingels": {
-     "openalex_id": null,
-     "orcid": null,
-     "match": "name",
+     "openalex_id": "A5119867252",
+     "orcid": "0009-0000-9848-2391",
+     "match": "openalex",
      "affiliations": []
     },
     "rianne-fijten": {
@@ -27125,8 +27407,8 @@
     "Frits van Merode",
     "Maria Jacobs",
     "Filippo Alongi",
-    "José Belderbos",
-    "Indrani S. Bhattacharya",
+    "José S.A. Belderbos",
+    "Indrani Subarna Bhattacharya",
     "Jeroen Buijsen",
     "E.B. van Dieren",
     "Maarten L.P. Dirkx",
@@ -27275,7 +27557,7 @@
     "Erasmus MC",
     "Erasmus MC, Rotterdam, The Netherlands"
    ],
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "abstract": "BACKGROUND AND PURPOSE: Radiotherapy (RT) is rapidly advancing, yet only 50 % of innovations are implemented promptly. Despite the availability of Implementation Science (ImpSci) theories, models, and frameworks (TMFs), a theory-practice gap persists in effectively applying these insights in RT clinical practice. This study aims to develop a consensus-based implementation protocol for RT innovations using validated ImpSci knowledge. MATERIAL AND METHODS: A literature review of TMFs (May-August 2023) and 20 semi-structured interviews with Dutch RT professionals (August-December 2023) identified key RT components for implementation. These insights informed a draft RT implementation protocol, which was refined through a three-round international Delphi study (March-September 2024) involving 11 RT and 5 ImpSci experts. Consensus was determined using a 5-point Likert scale, analysing medians, interquartile ranges (IQRs), and percentage scoring. RESULTS: The Knowledge-to-Action (KTA) Framework and input from expert interviews were used to draft the protocol. Delphi response rates were 100 %, 93.8 %, and 88.9 % across rounds. In round 1, 88.9 % of elements achieved consensus (median = 4.0, IQR = 0.0-1.3); only the application of a prediction model for timely implementation (step 3c) needed revision after rounds 1 and 2. In round 3, also for step 3c consensus was reached (median = 4.0, IQR = 0.3). The protocol includes defining innovation types, stakeholder analysis, tailored implementation strategies, and a phased evaluation plan to ensure sustainability. CONCLUSION: This is the first consensus-based RT innovation implementation protocol, addressing the theory-practice gap with a structured clinical approach. Future research should validate the protocol and assess the impact of preparation on implementation success.",
    "verified": false,
    "counted_members": [],
@@ -27609,7 +27891,7 @@
     "Faculty of Business Information, Shanghai Business School, 123 Fengpu Blvd, Shanghai, 201499, CHINA"
    ],
    "cited_by_count": 55,
-   "abstract": "Objective.Radiotherapy planning requires significant expertise to balance tumor control and organ-at-risk (OAR) sparing. Automated planning can improve both efficiency and quality. This study introduces GPT-Plan, a novel multi-agent system powered by the GPT-4 family of large language models (LLMs), for automating the iterative radiotherapy plan optimization.Approach.GPT-Plan uses LLM-driven agents, mimicking the collaborative clinical workflow of a dosimetrist and physicist, to iteratively generate and evaluate text-based radiotherapy plans based on predefined criteria. Supporting tools assist the agents by leveraging historical plans, mitigating LLM hallucinations, and balancing exploration and exploitation. Performance was evaluated on 12 lung (IMRT) and 5 cervical (VMAT) cancer cases, benchmarked against the ECHO auto-planning method and manual plans. The impact of historical plan retrieval on efficiency was also assessed.Results.For IMRT lung cancer cases, GPT-Plan generated high-quality plans, demonstrating superior target coverage and homogeneity compared to ECHO while maintaining comparable or better OAR sparing. For VMAT cervical cancer cases, plan quality was comparable to a senior physicist and consistently superior to a junior physicist, particularly for OAR sparing. Retrieving historical plans significantly reduced the number of required optimization iterations for lung cases (p < 0.01) and yielded iteration counts comparable to those of the senior physicist for cervical cases (p = 0.313). Occasional LLM hallucinations have been mitigated by self-reflection mechanisms. One limitation was the inaccuracy of vision-based LLMs in interpreting dose images.Significance.This pioneering study demonstrates the feasibility of automating radiotherapy planning using LLM-powered agents for complex treatment decision-making tasks. While challenges remain in addressing LLM limitations, ongoing advancements hold potential for further refining and expanding GPT-Plan's capabilities.",
+   "abstract": "Objective. Radiotherapy planning requires significant expertise to balance tumor control and organ-at-risk (OAR) sparing. Automated planning can improve both efficiency and quality. This study introduces GPT-Plan, a novel multi-agent system powered by the GPT-4 family of large language models (LLMs), for automating the iterative radiotherapy plan optimization.Approach.GPT-Plan uses LLM-driven agents, mimicking the collaborative clinical workflow of a dosimetrist and physicist, to iteratively generate and evaluate text-based radiotherapy plans based on predefined criteria. Supporting tools assist the agents by leveraging historical plans, mitigating LLM hallucinations, and balancing exploration and exploitation. Performance was evaluated on 12 lung (IMRT) and 5 cervical (VMAT) cancer cases, benchmarked against the ECHO auto-planning method and manual plans. The impact of historical plan retrieval on efficiency was also assessed. Results. For IMRT lung cancer cases, GPT-Plan generated high-quality plans, demonstrating superior target coverage and homogeneity compared to ECHO while maintaining comparable or better OAR sparing. For VMAT cervical cancer cases, plan quality was comparable to a senior physicist and consistently superior to a junior physicist, particularly for OAR sparing. Retrieving historical plans significantly reduced the number of required optimization iterations for lung cases (p < 0.01) and yielded iteration counts comparable to those of the senior physicist for cervical cases (p = 0.313). Occasional LLM hallucinations have been mitigated by self-reflection mechanisms. One limitation was the inaccuracy of vision-based LLMs in interpreting dose images.Significance.This pioneering study demonstrates the feasibility of automating radiotherapy planning using LLM-powered agents for complex treatment decision-making tasks. While challenges remain in addressing LLM limitations, ongoing advancements hold potential for further refining and expanding GPT-Plan's capabilities.",
    "verified": true,
    "counted_members": [
     "minghua-li",
@@ -28027,7 +28309,7 @@
     "Zhejiang Key Laboratory of Prevention Diagnosis and Therapy for Gastrointestinal Cancer, Hangzhou, Zhejiang, China",
     "Zhejiang Cancer Hospital,Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, China jiyl@zjcc.org.cn jiangyh@zjcc.org.cn"
    ],
-   "cited_by_count": 77,
+   "cited_by_count": 78,
    "abstract": "BACKGROUND: Accurate prediction of pathologic complete response (pCR) following neoadjuvant immunotherapy combined with chemotherapy (nICT) is crucial for tailoring patient care in esophageal squamous cell carcinoma (ESCC). This study aimed to develop and validate a deep learning model using a novel voxel-level radiomics approach to predict pCR based on preoperative CT images. METHODS: In this multicenter, retrospective study, 741 patients with ESCC who underwent nICT followed by radical esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (469 patients) and an internal validation set (118 patients) while the data from the other two centers was used as external validation sets (120 and 34 patients, respectively). The deep learning model, Vision-Mamba, integrated voxel-level radiomics feature maps and CT images for pCR prediction. Additionally, other commonly used deep learning models, including 3D-ResNet and Vision Transformer, as well as traditional radiomics methods, were developed for comparison. Model performance was evaluated using accuracy, area under the curve (AUC), sensitivity, specificity, and prognostic stratification capabilities. The SHapley Additive exPlanations analysis was employed to interpret the model's predictions. RESULTS: The Vision-Mamba model demonstrated robust predictive performance in the training set (accuracy: 0.89, AUC: 0.91, sensitivity: 0.82, specificity: 0.92) and validation sets (accuracy: 0.83-0.91, AUC: 0.83-0.92, sensitivity: 0.73-0.94, specificity: 0.84-1.0). The model outperformed other deep learning models and traditional radiomics methods. The model's ability to stratify patients into high and low-risk groups was validated, showing superior prognostic stratification compared with traditional methods. SHAP provided quantitative and visual model interpretation. CONCLUSIONS: We present a voxel-level radiomics-based deep learning model to predict pCR to neoadjuvant immunotherapy combined with chemotherapy based on pretreatment diagnostic CT images with high accuracy and robustness. This model could provide a promising tool for individualized management of patients with ESCC.",
    "verified": true,
    "counted_members": [
@@ -29982,7 +30264,7 @@
     "Maastricht University"
    ],
    "cited_by_count": 1,
-   "abstract": "SHARING 1.3.1 Technical Interoperability 1.3.1.1Data Integration Integration platforms provide a comprehensive approach to establishing connections across various applications, services, and sources of data.Data integration platforms serve as intermediaries that enable the smooth transfer of patient information, medical records, imaging data, laboratory results, and other relevant data between different systems, including Electronic Health Records (EHRs), Radiology Information Systems (RIS), and Laboratory Information Management Systems (LIMS).These platforms integrate data from several sources to offer a full overview of patients' medical information.Integration systems facilitate the aggregation of patient data from many sources, empowering physicians to make well-informed judgments, hence mitigating diagnostic errors and augmenting treatment planning.Additionally, this promotes efficient communication among healthcare teams, guaranteeing synchronized and prompt interventions for patients.The utilization of aggregated data in research activities facilitates the examination of extensive datasets, hence allowing for the identification of trends, patterns, and insights that can inform evidence-based practices.The achievement of successful implementation necessitates the adoption of a collaborative approach involving several stakeholders, including healthcare providers, IT teams, vendors, and regulatory agencies.The implementation of scalable and adaptable architecture is crucial to facilitate the accommodation of changing data requirements on the platform. Data StandardizationData standardization refers to the process of creating and implementing uniform forms, standards, and protocols for the collection, storage, and interchange of data.Data standardization efforts essentially encompass defining data elements, establishing data interchange formats, developing terminologies and finally knowledge representation in a meaningful manner [15].Several efforts have been undertaken over the years in developing medical terminology standards as well as data representation and interchange standards.Some of the most widely used data representation standards are the Health Level 7 (HL7) Version 2.x, 3.x and HL7 Fast Healthcare Interoperability Resources (FHIR) for data exchange, Digital Imaging and Communications in Medicine (DICOM) for image representation and exchange, OpenEHR for organizing information in EHRs, Cross Enterprise Document Sharing (XDS) for as a communication protocol for HL7 or DICOM data, Clinical Data Interchange Consortium (CDISC)s' Operational Data Model (ODM) for organizing clinical trial data [35][36][37][38][39][40].These standards, among many others, serve as a framework for describing information in a consistent manner and enable the exchange of information between different systems.However, the proliferation of numerous standards also presents the challenge of making implementation decisions and poses as a bottleneck for increasing interoperability.Semantic interoperability problems on the other hand have led to the formation of several terminology standards.Terminology standards provide a structured vocabulary and coding system that enables seamless communication and meaningful exchange of information.SNOMED-CT and International Classification of Diseases (ICD-10 and ICD-11) are one of the earliest established terminology standards that provide unambiguous definition of healthcare concepts and diseases, linking each concept to a unique code or identifier [41,42].Logical Observation Identifiers Names and Codes (LOINC) standardizes laboratory and clinical observations [43].The data representation standards along with the terminology standards collectively provide a uniform way for making healthcare more interoperable and consistent and promotes data sharing purposes.Despite the longstanding presence of data standardization initiatives, the implementation of solutions to improve research endeavors in the healthcare domain has not garnered adequate attention.In recent years, the collection of guiding principles known as the Findable, Accessible, Interoperable, and Reusable (FAIR) principles has acquired significant popularity due to their potential to promote data sharing, enhance data reusability, and facilitate reproducible research.The FAIR data principles provide a framework for facilitating privacy-preserving data sharing across diverse autonomous data sources [44].The subsequent section presents a concise overview of the FAIR data principles.The final section, including chapter 9, concludes with a single chapter that summarizes the lessons learned from the research conducted in the preceding chapters.This chapter discusses the difficulties associated with organizing and coordinating research involving cross-cultural organizations with a wide variety of national-level healthcare policies and treatment approaches.In addition, it provides suggestions and opportunities for future research in this field.The over-arching aim for the thesis has been to try finding answers to the following questions:-Does federated data analysis work in a real-world setup?-What kind of data can contribute towards powering complex federated analytics?-What standard practices of traditional data analytics can we use in federated data analytics?-Is federated learning more complex to implement than traditional centralized machine learning?",
+   "abstract": "SHARING 1.3.1 Technical Interoperability 1.3.1.1Data Integration Integration platforms provide a comprehensive approach to establishing connections across various applications, services, and sources of data. Data integration platforms serve as intermediaries that enable the smooth transfer of patient information, medical records, imaging data, laboratory results, and other relevant data between different systems, including Electronic Health Records (EHRs), Radiology Information Systems (RIS), and Laboratory Information Management Systems (LIMS). These platforms integrate data from several sources to offer a full overview of patients' medical information. Integration systems facilitate the aggregation of patient data from many sources, empowering physicians to make well-informed judgments, hence mitigating diagnostic errors and augmenting treatment planning. Additionally, this promotes efficient communication among healthcare teams, guaranteeing synchronized and prompt interventions for patients. The utilization of aggregated data in research activities facilitates the examination of extensive datasets, hence allowing for the identification of trends, patterns, and insights that can inform evidence-based practices. The achievement of successful implementation necessitates the adoption of a collaborative approach involving several stakeholders, including healthcare providers, IT teams, vendors, and regulatory agencies. The implementation of scalable and adaptable architecture is crucial to facilitate the accommodation of changing data requirements on the platform. Data StandardizationData standardization refers to the process of creating and implementing uniform forms, standards, and protocols for the collection, storage, and interchange of data. Data standardization efforts essentially encompass defining data elements, establishing data interchange formats, developing terminologies and finally knowledge representation in a meaningful manner [15]. Several efforts have been undertaken over the years in developing medical terminology standards as well as data representation and interchange standards. Some of the most widely used data representation standards are the Health Level 7 (HL7) Version 2.x, 3.x and HL7 Fast Healthcare Interoperability Resources (FHIR) for data exchange, Digital Imaging and Communications in Medicine (DICOM) for image representation and exchange, OpenEHR for organizing information in EHRs, Cross Enterprise Document Sharing (XDS) for as a communication protocol for HL7 or DICOM data, Clinical Data Interchange Consortium (CDISC)s' Operational Data Model (ODM) for organizing clinical trial data [35][36][37][38][39][40]. These standards, among many others, serve as a framework for describing information in a consistent manner and enable the exchange of information between different systems. However, the proliferation of numerous standards also presents the challenge of making implementation decisions and poses as a bottleneck for increasing interoperability. Semantic interoperability problems on the other hand have led to the formation of several terminology standards. Terminology standards provide a structured vocabulary and coding system that enables seamless communication and meaningful exchange of information.SNOMED-CT and International Classification of Diseases (ICD-10 and ICD-11) are one of the earliest established terminology standards that provide unambiguous definition of healthcare concepts and diseases, linking each concept to a unique code or identifier [41,42]. Logical Observation Identifiers Names and Codes (LOINC) standardizes laboratory and clinical observations [43]. The data representation standards along with the terminology standards collectively provide a uniform way for making healthcare more interoperable and consistent and promotes data sharing purposes. Despite the longstanding presence of data standardization initiatives, the implementation of solutions to improve research endeavors in the healthcare domain has not garnered adequate attention. In recent years, the collection of guiding principles known as the Findable, Accessible, Interoperable, and Reusable (FAIR) principles has acquired significant popularity due to their potential to promote data sharing, enhance data reusability, and facilitate reproducible research. The FAIR data principles provide a framework for facilitating privacy-preserving data sharing across diverse autonomous data sources [44]. The subsequent section presents a concise overview of the FAIR data principles. The final section, including chapter 9, concludes with a single chapter that summarizes the lessons learned from the research conducted in the preceding chapters. This chapter discusses the difficulties associated with organizing and coordinating research involving cross-cultural organizations with a wide variety of national-level healthcare policies and treatment approaches. In addition, it provides suggestions and opportunities for future research in this field. The over-arching aim for the thesis has been to try finding answers to the following questions:-Does federated data analysis work in a real-world setup?-What kind of data can contribute towards powering complex federated analytics?-What standard practices of traditional data analytics can we use in federated data analytics?-Is federated learning more complex to implement than traditional centralized machine learning?",
    "verified": true,
    "counted_members": [
     "ananya-choudhury"
@@ -30593,7 +30875,7 @@
     "Maastricht University Medical Centre+, Department of Gastroenterology and Hepatology , Maastricht, The Netherlands"
    ],
    "cited_by_count": 0,
-   "abstract": "Background Patients with inflammatory bowel disease (IBD) in the Netherlands included in a remote monitoring care path can use the myIBDcoach app to communicate with their healthcare providers1. Currently, IBD physicians and nurses respond to the messages without triage, leading to limited communication efficiency and increased workload. We aim to identify common topics in Dutch IBD patient messages with natural language processing (NLP) topic models to enable automated triage. Methods We analyzed 13,199 text messages from 856 Dutch IBD patients sent via myIBDcoach between September 23, 2014, and October 19, 2022. After anonymization and cleaning, the messages were split into 42,537 sentences and processed using two Dutch text-embedding models: multilingual Sentence-Transformer and BERTje.2,3 Model-generated topics were manually merged and mapped to 16 predefined labels (medical or administrative) developed with expert input (Table 1). Messages were categorized as medical if they contained at least one sentence-level medical topic; otherwise, they were categorized as administrative. To evaluate model performance, we also manually annotated a random sample of 328 sentences from 100 messages. Model performance was assessed using label-matching accuracy, defined as the percentage of matches between computer-generated labels and manual annotations. Descriptive statistics were used to analyze topic distribution and message categories. Results The model with multilingual Sentence-Transformer embeddings (average label-matching accuracy = 50%) outperformed BERTje (average label-matching accuracy = 43%) and was chosen. Excluding irrelevant information (n = 8,722) such as greetings, the five most frequently identified sentence-level topics were Test Procedure & Results (n = 5,968), Appointment/Contact (n = 5,784), Symptoms (n = 4,690), Medication (n = 4,361), and General Health Update (n = 3,472). The two most common topics were administrative. The distribution of all identified sentence-level topics can be found in Figure 1. After aggregating the sentence-level topics back to the original 13,199 messages, we found that a significant proportion (41%, n = 5,412) contained exclusively administrative topics. In contrast, 59% of the messages (n = 7,787) concerned at least one medical topic requiring specialist responses. Conclusion Using NLP, we identified the common topics in text messages from Dutch IBD patients and evaluated the performance of general Dutch topic models in this specialized context. The findings of our research provide a strong basis for developing automated triage systems to increase response efficiency and reduce provider workload in the future for digital monitoring of IBD. References 1.de Jong MJ, van der Meulen-de Jong AE, Romberg-Camps MJ, Becx MC, Maljaars JP, Cilissen M, et al. Telemedicine for management of inflammatory bowel disease (myIBDcoach): a pragmatic, multicentre, randomised controlled trial. Lancet. 2017;390(10098):959-68. doi: 10.1016/S0140-6736(17)31327-2 2.Reimers N, Gurevych I. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. arXiv. Published online August 27, 2019. doi:10.48550/arXiv.1908.10084 3.de Vries W, van Cranenburgh A, Bisazza A, Caselli T, van Noord G, Nissim M. BERTje: A Dutch BERT Model. arXiv. Published online December 19, 2019. doi:10.48550/arXiv.1912.09582",
+   "abstract": "Background Patients with inflammatory bowel disease (IBD) in the Netherlands included in a remote monitoring care path can use the myIBDcoach app to communicate with their healthcare providers1. Currently, IBD physicians and nurses respond to the messages without triage, leading to limited communication efficiency and increased workload. We aim to identify common topics in Dutch IBD patient messages with natural language processing (NLP) topic models to enable automated triage. Methods We analyzed 13,199 text messages from 856 Dutch IBD patients sent via myIBDcoach between September 23, 2014, and October 19, 2022. After anonymization and cleaning, the messages were split into 42,537 sentences and processed using two Dutch text-embedding models: multilingual Sentence-Transformer and BERTje.2,3 Model-generated topics were manually merged and mapped to 16 predefined labels (medical or administrative) developed with expert input (Table 1). Messages were categorized as medical if they contained at least one sentence-level medical topic; otherwise, they were categorized as administrative. To evaluate model performance, we also manually annotated a random sample of 328 sentences from 100 messages. Model performance was assessed using label-matching accuracy, defined as the percentage of matches between computer-generated labels and manual annotations. Descriptive statistics were used to analyze topic distribution and message categories. Results The model with multilingual Sentence-Transformer embeddings (average label-matching accuracy = 50%) outperformed BERTje (average label-matching accuracy = 43%) and was chosen. Excluding irrelevant information (n = 8,722) such as greetings, the five most frequently identified sentence-level topics were Test Procedure & Results (n = 5,968), Appointment/Contact (n = 5,784), Symptoms (n = 4,690), Medication (n = 4,361), and General Health Update (n = 3,472). The two most common topics were administrative. The distribution of all identified sentence-level topics can be found in Figure 1. After aggregating the sentence-level topics back to the original 13,199 messages, we found that a significant proportion (41%, n = 5,412) contained exclusively administrative topics. In contrast, 59% of the messages (n = 7,787) concerned at least one medical topic requiring specialist responses. Conclusion Using NLP, we identified the common topics in text messages from Dutch IBD patients and evaluated the performance of general Dutch topic models in this specialized context. The findings of our research provide a strong basis for developing automated triage systems to increase response efficiency and reduce provider workload in the future for digital monitoring of IBD. References 1.de Jong MJ, van der Meulen-de Jong AE, Romberg-Camps MJ, Becx MC, Maljaars JP, Cilissen M, et al. Telemedicine for management of inflammatory bowel disease (myIBDcoach): a pragmatic, multicentre, randomised controlled trial. Lancet. 2017;390(10098):959-68. doi: 10.1016/S0140-6736(17)31327-2 2. Reimers N, Gurevych I. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. arXiv. Published online August 27, 2019. doi:10.48550/arXiv.1908.10084 3.de Vries W, van Cranenburgh A, Bisazza A, Caselli T, van Noord G, Nissim M. BERTje: A Dutch BERT Model. arXiv. Published online December 19, 2019. doi:10.48550/arXiv.1912.09582",
    "verified": true,
    "counted_members": [
     "jiaxu-zhang",
@@ -30942,8 +31224,8 @@
     "Institute for Imaging, Data and Communications, School of Engineering, University of Edinburgh, Edinburgh, United Kingdom",
     "Muir Maxwell Epilepsy Centre, University of Edinburgh, Edinburgh, United Kingdom"
    ],
-   "cited_by_count": 20,
-   "abstract": "Objective. Accurate seizure prediction could prove critical for improving patient safety and quality of life in drug-resistant epilepsy. While deep learning-based approaches have shown promising performance using scalp electroencephalogram (EEG) signals, the incomplete understanding and variability of the preictal state imposes challenges in identifying the optimal preictal period (OPP) for labeling the EEG segments. This study introduces novel measures to capture model behavior under different preictal definitions and proposes a data-centric deep learning methodology to identify the OPP.Approach. We trained a competent subject-specific CNN-Transformer model to detect preictal EEG segments using the open-access CHB-MIT dataset. To capture the temporal dynamics of the model's predictions, we fitted a sigmoidal curve to the model outputs obtained from uninterrupted multi-hour EEG recordings prior to seizure onset. From this fitted curve, we derived key performance measures reflecting the timing of predictions, including classifier convergence, average error, output stability, and the transition between interictal and preictal states. These measures were then combined to compute the Continuous Input-Output Performance Ratio, a novel metric designed to comprehensively compare model behavior across different preictal definitions (60, 45, 30, and 15 min) and suggest the OPP for each patient.Main results.The CNN-Transformer model achieved state-of-the-art performance (area under the curve of 99.35% andF1-score of 97.46%) using minimally pre-processed EEG signals. The 60-minute preictal definition was associated with earlier seizure prediction, lower error in the preictal state, and reduced output fluctuations, leading to significantly higher CIOPR scores (p< 0.001). Conventional accuracy-related metrics (sensitivity, specificity, F1-score) were less sensitive to varying preictal definitions and often discordant with CIOPR findings. Cross- and intra-patient heterogeneities in the prediction times were also observed, complicating the establishment of a global preictal interval.Significance. The newly developed metrics demonstrate that varying the preictal period significantly impacts the timing of predictions in ways not captured by conventional accuracy-related metrics. Understanding this impact and the inter-seizure heterogeneities is essential for developing intelligent systems tailored to individual patient needs and for underlining practical limitations in detecting the preictal period in real-world clinical applications.",
+   "cited_by_count": 21,
+   "abstract": "Objective. Accurate seizure prediction could prove critical for improving patient safety and quality of life in drug-resistant epilepsy. While deep learning-based approaches have shown promising performance using scalp electroencephalogram (EEG) signals, the incomplete understanding and variability of the preictal state imposes challenges in identifying the optimal preictal period (OPP) for labeling the EEG segments. This study introduces novel measures to capture model behavior under different preictal definitions and proposes a data-centric deep learning methodology to identify the OPP.Approach. We trained a competent subject-specific CNN-Transformer model to detect preictal EEG segments using the open-access CHB-MIT dataset. To capture the temporal dynamics of the model's predictions, we fitted a sigmoidal curve to the model outputs obtained from uninterrupted multi-hour EEG recordings prior to seizure onset. From this fitted curve, we derived key performance measures reflecting the timing of predictions, including classifier convergence, average error, output stability, and the transition between interictal and preictal states. These measures were then combined to compute the Continuous Input-Output Performance Ratio, a novel metric designed to comprehensively compare model behavior across different preictal definitions (60, 45, 30, and 15 min) and suggest the OPP for each patient. Main results. The CNN-Transformer model achieved state-of-the-art performance (area under the curve of 99.35% andF1-score of 97.46%) using minimally pre-processed EEG signals. The 60-minute preictal definition was associated with earlier seizure prediction, lower error in the preictal state, and reduced output fluctuations, leading to significantly higher CIOPR scores (p< 0.001). Conventional accuracy-related metrics (sensitivity, specificity, F1-score) were less sensitive to varying preictal definitions and often discordant with CIOPR findings. Cross- and intra-patient heterogeneities in the prediction times were also observed, complicating the establishment of a global preictal interval. Significance. The newly developed metrics demonstrate that varying the preictal period significantly impacts the timing of predictions in ways not captured by conventional accuracy-related metrics. Understanding this impact and the inter-seizure heterogeneities is essential for developing intelligent systems tailored to individual patient needs and for underlining practical limitations in detecting the preictal period in real-world clinical applications.",
    "verified": true,
    "counted_members": [
     "petros-koutsouvelis"
@@ -31860,7 +32142,7 @@
     "University of Arkansas , Little Rock , AR , USA"
    ],
    "cited_by_count": 0,
-   "abstract": "This poster reports on our ongoing work to develop a Radiation Therapy Ontology (RTO) designed according to OBO Foundry principles.This work aims to produce an ontology describing the domain of radiation therapy concerned primarily with the processes and equipment used to deliver therapeutic radiation in a clinical setting.Currently in radiation oncology, around 3% of patients are enrolled in clinical trials.Major hurdles to involving more patients include the work required to identify potential enrollees, collecting the data, and transforming data to meet protocol requirements.Axiomatically rich ontologies are uniquely positioned to serve as a bridge between the precision needed in clinical trials and the reality of electronic health records.This work is also motivated by the recent push for standardization in radiation oncology, and the realization that progress in clinical practice requires better access to clinical data.RTO aims to be useful in bridging institutional and clinical practice differences.The proliferation of standard terminologies can be at odds with each other and with existing data labels.Currently, nearly all patient data are in relational databases with no overall uniformity with respect to schemas, tables, column names and value sets.The structure of these databases is most often controlled by the vendors, and in those cases where institutions tailor the names and variables, there are no fixed standards.The upshot is that one must expect that for nearly every application, some transformation of the data will be needed.",
+   "abstract": "This poster reports on our ongoing work to develop a Radiation Therapy Ontology (RTO) designed according to OBO Foundry principles. This work aims to produce an ontology describing the domain of radiation therapy concerned primarily with the processes and equipment used to deliver therapeutic radiation in a clinical setting. Currently in radiation oncology, around 3% of patients are enrolled in clinical trials. Major hurdles to involving more patients include the work required to identify potential enrollees, collecting the data, and transforming data to meet protocol requirements. Axiomatically rich ontologies are uniquely positioned to serve as a bridge between the precision needed in clinical trials and the reality of electronic health records. This work is also motivated by the recent push for standardization in radiation oncology, and the realization that progress in clinical practice requires better access to clinical data.RTO aims to be useful in bridging institutional and clinical practice differences. The proliferation of standard terminologies can be at odds with each other and with existing data labels. Currently, nearly all patient data are in relational databases with no overall uniformity with respect to schemas, tables, column names and value sets. The structure of these databases is most often controlled by the vendors, and in those cases where institutions tailor the names and variables, there are no fixed standards. The upshot is that one must expect that for nearly every application, some transformation of the data will be needed.",
    "verified": false,
    "counted_members": [
     "andre-dekker"
@@ -31973,7 +32255,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 12,
+   "cited_by_count": 13,
    "abstract": "INTRODUCTION: Mobile health (mHealth) interventions have shown potential to improve maternal and child health outcomes in Africa, but their effectiveness depends on specific interventions, context, and implementation quality. Challenges such as limited infrastructure, low digital literacy, and sustainability need to be addressed. Further evaluation studies are essential to summarize the impact of mHealth interventions. Thus, this synthesis focuses on qualitative evidence of the impact of mHealth on maternal and child health in Africa to summarize such evidence to help policy decisions. METHODS: A qualitative systematic review guided by the concepts of Intervention, Context, Mechanism, and Outcome (ICAMO) was employed in this study. The GRADE CERQual assessment and methodological constraints tools were utilized in the review to ascertain the level of confidence in the evidence and to examine the methodological limitations. The JBI checklist for qualitative research appraisal was also consulted during the review. RESULTS: The current review contains 32 eligible studies from databases such as CINAHL, EMBASE, MEDLINE, Scopus, Web of Science, HINARI, and Cochrane Library. The review demonstrated substantial improvements in the HCP-woman relationship, communication system, maternal and child healthcare uptake, health-seeking behavior, and HCP skills. Economic capacities, maternal education, and the low quality of existing services challenged participants. CONCLUSION: mHealth significantly improves maternal and child health outcomes in Africa. This review showed it can improve healthcare access, empower women, and contribute to the region's goal of universal health coverage. However, the challenges such as low partner support, high costs for services, and poor quality of current care as narrated by women need commitment from health authorities in the continent. The evidence from this review suggests that mHealth can be implemented to improve maternal and child health in Africa. TRIAL REGISTRATION: PROSPERO: CRD42023461425.",
    "verified": true,
    "counted_members": [
@@ -32329,7 +32611,7 @@
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University, Dr Tanslaan 12, Maastricht, Limburg, 6200 MD, NETHERLANDS"
    ],
    "cited_by_count": 8,
-   "abstract": "Objective.Cachexia is a devastating condition, characterized by involuntary loss of muscle mass with or without loss of adipose tissue mass. It affects more than half of patients with lung cancer, diminishing treatment effects and increasing mortality. Cone-beam computed tomography (CBCT) images, routinely acquired during radiotherapy treatment, might contain valuable anatomical information for monitoring body composition changes associated with cachexia. For this purpose, we propose an automatic artificial intelligence (AI)-based workflow, consisting of CBCT to CT conversion, followed by segmentation of pectoralis muscles.Approach.Data from 140 stage III non-small cell lung cancer patients was used. Two deep learning models, cycle-consistent generative adversarial network (CycleGAN) and contrastive unpaired translation (CUT), were used for unpaired training of CBCT to CT conversion, to generate synthetic CT (sCT) images. The no-new U-Net (nnU-Net) model was used for automatic pectoralis muscle segmentation. To evaluate tissue segmentation performance in the absence of ground truth labels, an uncertainty metric (UM) based on Monte Carlo dropout was developed and validated.Main results.Both CycleGAN and CUT restored the Hounsfield unit fidelity of the CBCT images compared to the planning CT (pCT) images and visually reduced streaking artefacts. The nnU-Net model achieved a Dice similarity coefficient (DSC) of 0.93, 0.94, 0.92 for the CT, sCT and CBCT images, respectively, on an independent test set. The UM showed a high correlation with DSC with a correlation coefficient of -0.84 for the pCT dataset and -0.89 for the sCT dataset.Significance.This paper shows a proof-of-concept for automatic AI-based monitoring of the pectoralis muscle area of lung cancer patients during radiotherapy treatment based on CBCT images, which provides an unprecedented time resolution of muscle mass loss during cachexia progression. Ultimately, the proposed workflow could provide valuable information for early intervention of cachexia, ideally resulting in improved cancer treatment outcome.",
+   "abstract": "Objective. Cachexia is a devastating condition, characterized by involuntary loss of muscle mass with or without loss of adipose tissue mass. It affects more than half of patients with lung cancer, diminishing treatment effects and increasing mortality. Cone-beam computed tomography (CBCT) images, routinely acquired during radiotherapy treatment, might contain valuable anatomical information for monitoring body composition changes associated with cachexia. For this purpose, we propose an automatic artificial intelligence (AI)-based workflow, consisting of CBCT to CT conversion, followed by segmentation of pectoralis muscles.Approach.Data from 140 stage III non-small cell lung cancer patients was used. Two deep learning models, cycle-consistent generative adversarial network (CycleGAN) and contrastive unpaired translation (CUT), were used for unpaired training of CBCT to CT conversion, to generate synthetic CT (sCT) images. The no-new U-Net (nnU-Net) model was used for automatic pectoralis muscle segmentation. To evaluate tissue segmentation performance in the absence of ground truth labels, an uncertainty metric (UM) based on Monte Carlo dropout was developed and validated. Main results. Both CycleGAN and CUT restored the Hounsfield unit fidelity of the CBCT images compared to the planning CT (pCT) images and visually reduced streaking artefacts. The nnU-Net model achieved a Dice similarity coefficient (DSC) of 0.93, 0.94, 0.92 for the CT, sCT and CBCT images, respectively, on an independent test set. The UM showed a high correlation with DSC with a correlation coefficient of -0.84 for the pCT dataset and -0.89 for the sCT dataset.Significance.This paper shows a proof-of-concept for automatic AI-based monitoring of the pectoralis muscle area of lung cancer patients during radiotherapy treatment based on CBCT images, which provides an unprecedented time resolution of muscle mass loss during cachexia progression. Ultimately, the proposed workflow could provide valuable information for early intervention of cachexia, ideally resulting in improved cancer treatment outcome.",
    "verified": false,
    "counted_members": [],
    "counted": false,
@@ -32471,7 +32753,7 @@
    "title": "Physicians’ Views on Explainable Artificial Intelligence Models to Predict the Risk of Toxicity Following Breast Radiotherapy",
    "publication_date": "2024-09-27",
    "year": 2024,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
    "biblio": {
@@ -33447,10 +33729,10 @@
     "Pooja Jain",
     "Lizza E.L. Hendriks",
     "F.R. Ogliari",
-    "F. Acker",
+    "Fabian Acker",
     "Edward Bolton",
     "O. Bouissou",
-    "J. Brash",
+    "James T. Brash",
     "Anne-Lore Bynens",
     "Sue Cheeseman",
     "Hayley M. Fenton",
@@ -33458,7 +33740,7 @@
     "T. Goering",
     "Aiara Lobo Gomes",
     "Rosie McDonald",
-    "E. Ross",
+    "Elisabeth Ross",
     "L. Sanchez Gomez",
     "Stelios Theophanous",
     "Ivan Zhovannik",
@@ -33887,7 +34169,7 @@
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
    "cited_by_count": 1,
-   "abstract": "Objective.The aim of this work was to develop a novel artificial intelligence-assistedin vivodosimetry method using time-resolved (TR) dose verification data to improve quality of external beam radiotherapy.Approach. Although threshold classification methods are commonly used in error classification, they may lead to missing errors due to the loss of information resulting from the compression of multi-dimensional electronic portal imaging device (EPID) data into one or a few numbers. Recent research has investigated the classification of errors on time-integrated (TI)in vivoEPID images, with convolutional neural networks showing promise. However, it has been observed previously that TI approaches may cancel out the error presence onγ-maps during dynamic treatments. To address this limitation, simulated TRγ-maps for each volumetric modulated arc radiotherapy angle were used to detect treatment errors caused by complex patient geometries and beam arrangements. Typically, such images can be interpreted as a set of segments where only set class labels are provided. Inspired by recent weakly supervised approaches on histopathology images, we implemented a transformer based multiple instance learning approach and utilized transfer learning from TI to TRγ-maps.Main results. The proposed algorithm performed well on classification of error type and error magnitude. The accuracy in the test set was up to 0.94 and 0.81 for 11 (error type) and 22 (error magnitude) classes of treatment errors, respectively.Significance. TR dose distributions can enhance treatment delivery decision-making, however manual data analysis is nearly impossible due to the complexity and quantity of this data. Our proposed model efficiently handles data complexity, substantially improving treatment error classification compared to models that leverage TI data.",
+   "abstract": "Objective. The aim of this work was to develop a novel artificial intelligence-assistedin vivodosimetry method using time-resolved (TR) dose verification data to improve quality of external beam radiotherapy. Approach. Although threshold classification methods are commonly used in error classification, they may lead to missing errors due to the loss of information resulting from the compression of multi-dimensional electronic portal imaging device (EPID) data into one or a few numbers. Recent research has investigated the classification of errors on time-integrated (TI)in vivoEPID images, with convolutional neural networks showing promise. However, it has been observed previously that TI approaches may cancel out the error presence onγ-maps during dynamic treatments. To address this limitation, simulated TRγ-maps for each volumetric modulated arc radiotherapy angle were used to detect treatment errors caused by complex patient geometries and beam arrangements. Typically, such images can be interpreted as a set of segments where only set class labels are provided. Inspired by recent weakly supervised approaches on histopathology images, we implemented a transformer based multiple instance learning approach and utilized transfer learning from TI to TRγ-maps. Main results. The proposed algorithm performed well on classification of error type and error magnitude. The accuracy in the test set was up to 0.94 and 0.81 for 11 (error type) and 22 (error magnitude) classes of treatment errors, respectively. Significance. TR dose distributions can enhance treatment delivery decision-making, however manual data analysis is nearly impossible due to the complexity and quantity of this data. Our proposed model efficiently handles data complexity, substantially improving treatment error classification compared to models that leverage TI data.",
    "verified": false,
    "counted_members": [],
    "counted": false,
@@ -34951,7 +35233,7 @@
     "Department of Radiation, Beijing Jishuitan Hospital,Capital Medical University, Beijing 100035, China"
    ],
    "cited_by_count": 4,
-   "abstract": "Objective: To develop a model combining clinical and radiomics features from CT scans for a preoperative noninvasive evaluation of Huvos grading of neoadjuvant chemotherapy in patients with HOS. Methods: 183 patients from center A and 42 from center B were categorized into training and validation sets. Features derived from radiomics were obtained from unenhanced CT scans.Following dimensionality reduction, the most optimal features were selected and utilized in creating a radiomics model through logistic regression analysis. Integrating clinical features, a composite clinical radiomics model was developed, and a nomogram was constructed. Predictive performance of the model was evaluated using ROC curves and calibration curves. Additionally, decision curve analysis was conducted to assess practical utility of nomogram in clinical settings. Results: LASSO LR analysis was performed, and finally, three selected image omics features were obtained.Radiomics model yielded AUC values with a good diagnostic effect for both patient sets (AUCs: 0.69 and 0.68, respectively). Clinical models (including sex, age, pre-chemotherapy ALP and LDH levels, new lung metastases within 1 year after surgery, and incidence) performed well in terms of Huvos grade prediction, with an AUC of 0.74 for training set. The AUC for independent validation set stood at 0.70. Notably, the amalgamation of radiomics and clinical features exhibited commendable predictive prowess in training set, registering an AUC of 0.78. This robust performance was subsequently validated in the independent validation set, where the AUC remained high at 0.75. Calibration curves of nomogram showed that the predictions were in good agreement with actual observations. Conclusion: Combined model can be used for Huvos grading in patients with HOS after preoperative chemotherapy, which is helpful for adjuvant treatment decisions.",
+   "abstract": "Objective: To develop a model combining clinical and radiomics features from CT scans for a preoperative noninvasive evaluation of Huvos grading of neoadjuvant chemotherapy in patients with HOS. Methods: 183 patients from center A and 42 from center B were categorized into training and validation sets. Features derived from radiomics were obtained from unenhanced CT scans. Following dimensionality reduction, the most optimal features were selected and utilized in creating a radiomics model through logistic regression analysis. Integrating clinical features, a composite clinical radiomics model was developed, and a nomogram was constructed. Predictive performance of the model was evaluated using ROC curves and calibration curves. Additionally, decision curve analysis was conducted to assess practical utility of nomogram in clinical settings. Results: LASSO LR analysis was performed, and finally, three selected image omics features were obtained. Radiomics model yielded AUC values with a good diagnostic effect for both patient sets (AUCs: 0.69 and 0.68, respectively). Clinical models (including sex, age, pre-chemotherapy ALP and LDH levels, new lung metastases within 1 year after surgery, and incidence) performed well in terms of Huvos grade prediction, with an AUC of 0.74 for training set. The AUC for independent validation set stood at 0.70. Notably, the amalgamation of radiomics and clinical features exhibited commendable predictive prowess in training set, registering an AUC of 0.78. This robust performance was subsequently validated in the independent validation set, where the AUC remained high at 0.75. Calibration curves of nomogram showed that the predictions were in good agreement with actual observations. Conclusion: Combined model can be used for Huvos grading in patients with HOS after preoperative chemotherapy, which is helpful for adjuvant treatment decisions.",
    "verified": true,
    "counted_members": [
     "alberto-traverso",
@@ -37205,7 +37487,7 @@
     "Damien Charles Weber",
     "Johannes Albertus Langendijk",
     "Vincent Grégoire",
-    "Ester M. Orlandi",
+    "Ester Maria Orlandi",
     "Juliette Thariat",
     "Neige Journy",
     "Abdulhamid Chaikh",
@@ -38048,9 +38330,9 @@
    },
    "landing_url": "https://doi.org/10.1016/j.ejca.2024.113624",
    "is_oa": true,
-   "oa_url": "http://www.ejcancer.com/article/S0959804924002168/pdf",
+   "oa_url": "https://www.ejcancer.com/article/S0959804924002168/pdf",
    "license": null,
-   "pdf_url": "http://www.ejcancer.com/article/S0959804924002168/pdf",
+   "pdf_url": "https://www.ejcancer.com/article/S0959804924002168/pdf",
    "authors": [
     "Tim Rattay",
     "Guido Bologna",
@@ -38426,7 +38708,7 @@
    "title": "Models to predict response to hormonal therapy in patients with recurrent or advanced endometrial cancer",
    "publication_date": "2024-03-01",
    "year": 2024,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "International Journal of Gynecological Cancer",
    "source_id": "S41026820",
    "biblio": {
@@ -39576,7 +39858,7 @@
     "Beijing Friendship Hospital",
     "Department of Ultrasound, Beijing Friendship Hospital, Capital Medical University, Beijing, China"
    ],
-   "cited_by_count": 57,
+   "cited_by_count": 58,
    "abstract": "Background: As artificial intelligence (AI) becomes increasingly prevalent in the medical field, the effectiveness of AI-generated medical reports in disease diagnosis remains to be evaluated. ChatGPT is a large language model developed by open AI with a notable capacity for text abstraction and comprehension. This study aimed to explore the capabilities, limitations, and potential of Generative Pre-trained Transformer (GPT)-4 in analyzing thyroid cancer ultrasound reports, providing diagnoses, and recommending treatment plans. Methods: Using 109 diverse thyroid cancer cases, we evaluated GPT-4's performance by comparing its generated reports to those from doctors with various levels of experience. We also conducted a Turing Test and a consistency analysis. To enhance the interpretability of the model, we applied the Chain of Thought (CoT) method to deconstruct the decision-making chain of the GPT model. Results: GPT-4 demonstrated proficiency in report structuring, professional terminology, and clarity of expression, but showed limitations in diagnostic accuracy. In addition, our consistency analysis highlighted certain discrepancies in the AI's performance. The CoT method effectively enhanced the interpretability of the AI's decision-making process. Conclusions: GPT-4 exhibits potential as a supplementary tool in healthcare, especially for generating thyroid gland diagnostic reports. Our proposed online platform, \"ThyroAIGuide\", alongside the CoT method, underscores the potential of AI to augment diagnostic processes, elevate healthcare accessibility, and advance patient education. However, the journey towards fully integrating AI into healthcare is ongoing, requiring continuous research, development, and careful monitoring by medical professionals to ensure patient safety and quality of care.",
    "verified": true,
    "counted_members": [
@@ -39928,7 +40210,7 @@
     "Department of Radiation Oncology, Maastricht University Medical Centre+, Maastro Clinic, Dr. Tanslaan 12, Maastricht 6229 ET, Maastricht, 6202 AZ, NETHERLANDS"
    ],
    "cited_by_count": 4,
-   "abstract": "Objective. Deep learning models, such as convolutional neural networks (CNNs), can take full dose comparison images as input and have shown promising results for error identification during treatment. Clinically, complex scenarios should be considered, with the risk of multiple anatomical and/or mechanical errors occurring simultaneously during treatment. The purpose of this study was to evaluate the capability of CNN-based error identification in this more complex scenario.Approach. For 40 lung cancer patients, clinically realistic ranges of combinations of various treatment errors within treatment plans and/or computed tomography (CT) images were simulated. Modified CT images and treatment plans were used to predict 2580 3D dose distributions, which were compared to dose distributions without errors using various gamma analysis criteria and relative dose difference as dose comparison methods. A 3D CNN capable of multilabel classification was trained to identify treatment errors at two classification levels, using dose comparison volumes as input: Level 1 (main error type, e.g. anatomical change, mechanical error) and Level 2 (error subtype, e.g. tumor regression, patient rotation). For training the CNNs, a transfer learning approach was employed. An ensemble model was also evaluated, which consisted of three separate CNNs each taking a region of interest of the dose comparison volume as input. Model performance was evaluated by calculating sample F1-scores for training and validation sets.Main results. The model had high F1-scores for Level 1 classification, but performance for Level 2 was lower, and overfitting became more apparent. Using relative dose difference instead of gamma volumes as input improved performance for Level 2 classification, whereas using an ensemble model additionally reduced overfitting. The models obtained F1-scores of 0.86 and 0.62 on an independent test set for Level 1 and Level 2, respectively.Significance. This study shows that it is possible to identify multiple errors occurring simultaneously in 3D dose verification data.",
+   "abstract": "Objective. Deep learning models, such as convolutional neural networks (CNNs), can take full dose comparison images as input and have shown promising results for error identification during treatment. Clinically, complex scenarios should be considered, with the risk of multiple anatomical and/or mechanical errors occurring simultaneously during treatment. The purpose of this study was to evaluate the capability of CNN-based error identification in this more complex scenario. Approach. For 40 lung cancer patients, clinically realistic ranges of combinations of various treatment errors within treatment plans and/or computed tomography (CT) images were simulated. Modified CT images and treatment plans were used to predict 2580 3D dose distributions, which were compared to dose distributions without errors using various gamma analysis criteria and relative dose difference as dose comparison methods. A 3D CNN capable of multilabel classification was trained to identify treatment errors at two classification levels, using dose comparison volumes as input: Level 1 (main error type, e.g. anatomical change, mechanical error) and Level 2 (error subtype, e.g. tumor regression, patient rotation). For training the CNNs, a transfer learning approach was employed. An ensemble model was also evaluated, which consisted of three separate CNNs each taking a region of interest of the dose comparison volume as input. Model performance was evaluated by calculating sample F1-scores for training and validation sets. Main results. The model had high F1-scores for Level 1 classification, but performance for Level 2 was lower, and overfitting became more apparent. Using relative dose difference instead of gamma volumes as input improved performance for Level 2 classification, whereas using an ensemble model additionally reduced overfitting. The models obtained F1-scores of 0.86 and 0.62 on an independent test set for Level 1 and Level 2, respectively. Significance. This study shows that it is possible to identify multiple errors occurring simultaneously in 3D dose verification data.",
    "verified": false,
    "counted_members": [],
    "counted": false,
