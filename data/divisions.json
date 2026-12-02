@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:48:59+00:00",
+ "generated": "2026-12-02T00:49:47+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -296,6 +296,15 @@
    }
   },
   {
+   "name": "Hugo J.W.L. Aerts",
+   "papers": 2,
+   "unidentified": 0,
+   "divisions": {
+    "Clinical Data Science": 2,
+    "Clinical Research": 1
+   }
+  },
+  {
    "name": "Kasper M. A. Rouschop",
    "papers": 2,
    "unidentified": 2,
@@ -360,6 +369,33 @@
    "led_by": "Fijten R"
   },
   {
+   "id": "W7239366106",
+   "doi": "https://doi.org/10.1016/j.pec.2026.110421",
+   "title": "Comparing patient experiences with SDM-Q-9, CollaboRATE, and iSHAREpatient in routine oncology care: A patient-centred evaluation",
+   "publication_date": "2026-11-24",
+   "year": 2026,
+   "type": "article",
+   "journal": "Patient Education and Counseling",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 9,
+   "first_author": "Claudia J.W. Offermann-Wulms",
+   "last_author": "Rianne Fijten",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science",
+    "Innovation Implementation Research"
+   ],
+   "leaders": {
+    "Innovation Implementation Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   },
+   "led_by": "Rianne Fijten"
+  },
+  {
    "id": "W7239408277",
    "doi": "https://doi.org/10.1016/j.pec.2026.110046",
    "title": "Making sense of AI in breast cancer decision making: A qualitative study among patients before and after AI’s cultural mainstreaming",
@@ -416,33 +452,6 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Fijten R"
-  },
-  {
-   "id": "W7239366106",
-   "doi": "https://doi.org/10.1016/j.pec.2026.110421",
-   "title": "Comparing patient experiences with SDM-Q-9, CollaboRATE, and iSHAREpatient in routine oncology care: A patient-centred evaluation",
-   "publication_date": "2026-11-24",
-   "year": 2026,
-   "type": "article",
-   "journal": "Patient Education and Counseling",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 9,
-   "first_author": "Claudia J.W. Offermann-Wulms",
-   "last_author": "Rianne Fijten",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science",
-    "Innovation Implementation Research"
-   ],
-   "leaders": {
-    "Innovation Implementation Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   },
-   "led_by": "Rianne Fijten"
   },
   {
    "id": "W7239443109",
@@ -1246,6 +1255,24 @@
    "leaders": {}
   },
   {
+   "id": "W7240528804",
+   "doi": "https://doi.org/10.1016/j.radonc.2026.111878",
+   "title": "Radiotherapy quality control and the impact on locoregional recurrences in patients with rectal cancer treated with TNT or chemoradiotherapy in the RAPIDO trial",
+   "publication_date": "2026-11-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 16,
+   "first_author": "Max D. Tanaka",
+   "last_author": "Alice M. Couwenberg",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7225242925",
    "doi": "https://doi.org/10.1016/j.jgo.2026.104405",
    "title": "Impact of age on acute and late toxicity after adjuvant radiotherapy or chemoradiation for high-risk endometrial cancer",
@@ -1557,7 +1584,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Frontiers in Applied Mathematics and Statistics",
-   "cited_by_count": 1,
+   "cited_by_count": 2,
    "is_oa": true,
    "author_count": 6,
    "first_author": "Varsha Gouthamchand",
@@ -2434,25 +2461,6 @@
    "led_by": "Ilaria Rinaldi"
   },
   {
-   "id": "W7213365774",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101775",
-   "title": "EVALUATING VOLUMETRIC REPAINTING IN LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED WITH PROTON THERAPY: IS IT WORTH THE EXTRA TIME?",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 15,
-   "first_author": "Giorgio Cartechini",
-   "last_author": "Mirko Unipan",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Mirko Unipan"
-  },
-  {
    "id": "W7213332266",
    "doi": "https://doi.org/10.1016/j.ijpt.2026.101361",
    "title": "CLINICAL EVALUATION OF SYNTHETIC CTS AS AN ALTERNATIVE TO REPEATED CT IMAGING IN PROTON BREAST CANCER TREATMENTS",
@@ -2489,6 +2497,25 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Sebastiaan M. J. J. G. Nijsten"
+  },
+  {
+   "id": "W7213365774",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101775",
+   "title": "EVALUATING VOLUMETRIC REPAINTING IN LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED WITH PROTON THERAPY: IS IT WORTH THE EXTRA TIME?",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 15,
+   "first_author": "Giorgio Cartechini",
+   "last_author": "Mirko Unipan",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Mirko Unipan"
   },
   {
    "id": "W7214307268",
@@ -2777,7 +2804,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Neuro-Oncology",
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "is_oa": true,
    "author_count": 49,
    "first_author": "Lieselotte Lauwens",
@@ -3403,7 +3430,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Journal of Clinical Oncology",
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "is_oa": false,
    "author_count": 35,
    "first_author": "Brigitta G. Baumert",
@@ -4856,7 +4883,7 @@
    "year": 2026,
    "type": "preprint",
    "journal": "arXiv",
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "is_oa": true,
    "author_count": 84,
    "first_author": "Asbjørn Munk",
@@ -5295,6 +5322,27 @@
    },
    "led_by": "Frank Verhaegen",
    "led_by_division": "Physics Research"
+  },
+  {
+   "id": "W7140991564",
+   "doi": "https://doi.org/10.48550/arxiv.2603.24633",
+   "title": "Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2)",
+   "publication_date": "2026-03-25",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "arXiv",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Leonard Nürnberg",
+   "last_author": "Hugo J.W.L. Aerts",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {},
+   "led_by": "Hugo J.W.L. Aerts"
   },
   {
    "id": "W7140165076",
@@ -6211,7 +6259,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": true,
    "author_count": 53,
    "first_author": "KS. Saini",
@@ -6672,7 +6720,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 11,
+   "cited_by_count": 12,
    "is_oa": true,
    "author_count": 10,
    "first_author": "Eduardo Pooch",
@@ -7309,7 +7357,7 @@
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 89,
+   "cited_by_count": 90,
    "is_oa": true,
    "author_count": 30,
    "first_author": "Anne Sophie V M van den Heerik",
@@ -9272,7 +9320,7 @@
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 67,
+   "cited_by_count": 68,
    "is_oa": true,
    "author_count": 29,
    "first_author": "Cathalijne Post",
@@ -9631,7 +9679,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 12,
-   "first_author": "D. Bosch",
+   "first_author": "Dianne van den Bosch",
    "last_author": "I.M. van Oort",
    "last_author_home": false,
    "maastro": true,
@@ -9693,14 +9741,14 @@
    "leaders": {}
   },
   {
-   "id": "W4413939355",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
-   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "id": "W4414035571",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
+   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 22,
+   "cited_by_count": 25,
    "is_oa": true,
    "author_count": 51,
    "first_author": "Ling‐Long Tang",
@@ -9711,14 +9759,14 @@
    "leaders": {}
   },
   {
-   "id": "W4414035571",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
-   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "id": "W4413939355",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
+   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 25,
+   "cited_by_count": 22,
    "is_oa": true,
    "author_count": 51,
    "first_author": "Ling‐Long Tang",
@@ -9786,7 +9834,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 258,
+   "cited_by_count": 260,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Alona Zer",
@@ -9908,6 +9956,32 @@
    }
   },
   {
+   "id": "W4413055112",
+   "doi": "https://doi.org/10.1002/mp.18037",
+   "title": "Dose accumulation over the treatment course including setup and range uncertainty for proton therapy of esophageal and lung cancer patients",
+   "publication_date": "2025-08-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Medical Physics",
+   "cited_by_count": 5,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Vicki Trier Taasti",
+   "last_author": "Richard A. M. Canters",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   },
+   "led_by": "Richard A. M. Canters"
+  },
+  {
    "id": "W4413055266",
    "doi": "https://doi.org/10.1002/mp.18034",
    "title": "Predicting near‐complete pathological response to (chemo)radiotherapy in patients with rectal cancer: A federated learning study",
@@ -9961,32 +10035,6 @@
    "led_by_division": "Clinical Research"
   },
   {
-   "id": "W4413055112",
-   "doi": "https://doi.org/10.1002/mp.18037",
-   "title": "Dose accumulation over the treatment course including setup and range uncertainty for proton therapy of esophageal and lung cancer patients",
-   "publication_date": "2025-08-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Medical Physics",
-   "cited_by_count": 5,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Vicki Trier Taasti",
-   "last_author": "Richard A. M. Canters",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   },
-   "led_by": "Richard A. M. Canters"
-  },
-  {
    "id": "W4413404545",
    "doi": "https://doi.org/10.21037/tlcr-2025-460",
    "title": "Advancements in 3D lung models for minimally invasive lung cancer surgery: from static to real-time dynamic modeling",
@@ -10037,7 +10085,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Journal of Healthcare Informatics Research",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 22,
    "first_author": "Pedro Mateus",
@@ -10348,7 +10396,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Extracellular Vesicles and Circulating Nucleic Acids",
-   "cited_by_count": 30,
+   "cited_by_count": 31,
    "is_oa": true,
    "author_count": 5,
    "first_author": "Jinzhe Ju",
@@ -10724,7 +10772,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 12,
+   "cited_by_count": 14,
    "is_oa": true,
    "author_count": 23,
    "first_author": "Rachel M.A. ter Bekke",
@@ -10829,7 +10877,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 37,
+   "cited_by_count": 38,
    "is_oa": true,
    "author_count": 6,
    "first_author": "Lizza E.L. Hendriks",
@@ -11089,7 +11137,7 @@
    "year": 2025,
    "type": "review",
    "journal": "CA A Cancer Journal for Clinicians",
-   "cited_by_count": 54,
+   "cited_by_count": 55,
    "is_oa": true,
    "author_count": 22,
    "first_author": "Arnaud Beddok",
@@ -11338,7 +11386,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 13,
+   "cited_by_count": 14,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Lieselotte Lauwens",
@@ -11414,7 +11462,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "led_by": "Hugo J.W.L. Aerts"
   },
   {
    "id": "W4410206206",
@@ -11919,7 +11968,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 74,
+   "cited_by_count": 75,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Dirk De Ruysscher",
@@ -12125,7 +12174,7 @@
    "year": 2025,
    "type": "review",
    "journal": "British Journal of Radiology",
-   "cited_by_count": 13,
+   "cited_by_count": 14,
    "is_oa": true,
    "author_count": 16,
    "first_author": "Sajjad Rostami",
@@ -12880,7 +12929,7 @@
    "year": 2025,
    "type": "preprint",
    "journal": "medRxiv",
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Varsha Gouthamchand",
@@ -13060,7 +13109,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Philosophy & Technology",
-   "cited_by_count": 21,
+   "cited_by_count": 23,
    "is_oa": true,
    "author_count": 3,
    "first_author": "Eva Schmidt",
@@ -13259,7 +13308,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Fatemeh Nosrat",
@@ -13578,7 +13627,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 34,
+   "cited_by_count": 35,
    "is_oa": true,
    "author_count": 11,
    "first_author": "Armin Lühr",
@@ -13908,6 +13957,26 @@
    "led_by": "Stefano Trebeschi"
   },
   {
+   "id": "W4405046242",
+   "doi": "https://doi.org/10.1088/1741-2552/ad9ad0",
+   "title": "Preictal period optimization for deep learning-based epileptic seizure prediction",
+   "publication_date": "2024-12-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Journal of Neural Engineering",
+   "cited_by_count": 21,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Petros Koutsouvelis",
+   "last_author": "Javier Escudero",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {}
+  },
+  {
    "id": "W4405623126",
    "doi": "https://doi.org/10.1200/cci.24.00101",
    "title": "Implementation Strategy for Artificial Intelligence in Radiotherapy: Can Implementation Science Help?",
@@ -13960,26 +14029,6 @@
     }
    },
    "led_by": "Leonard Wee"
-  },
-  {
-   "id": "W4405046242",
-   "doi": "https://doi.org/10.1088/1741-2552/ad9ad0",
-   "title": "Preictal period optimization for deep learning-based epileptic seizure prediction",
-   "publication_date": "2024-12-01",
-   "year": 2024,
-   "type": "article",
-   "journal": "Journal of Neural Engineering",
-   "cited_by_count": 21,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Petros Koutsouvelis",
-   "last_author": "Javier Escudero",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {}
   },
   {
    "id": "W4405952609",
@@ -14062,7 +14111,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 17,
+   "cited_by_count": 18,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Dirk Wagenaar",
@@ -14756,7 +14805,7 @@
    "year": 2024,
    "type": "conference-paper",
    "journal": "Lecture notes in computer science",
-   "cited_by_count": 16,
+   "cited_by_count": 17,
    "is_oa": true,
    "author_count": 12,
    "first_author": "Xin Wang",
@@ -14900,7 +14949,7 @@
    "year": 2024,
    "type": "article",
    "journal": "European Heart Journal - Case Reports",
-   "cited_by_count": 5,
+   "cited_by_count": 7,
    "is_oa": true,
    "author_count": 8,
    "first_author": "Y S Kaya",
@@ -15445,7 +15494,7 @@
    "year": 2024,
    "type": "article",
    "journal": "European Radiology Experimental",
-   "cited_by_count": 26,
+   "cited_by_count": 27,
    "is_oa": true,
    "author_count": 13,
    "first_author": "Zuhir Bodalal",
@@ -15739,7 +15788,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 9,
+   "cited_by_count": 10,
    "is_oa": true,
    "author_count": 8,
    "first_author": "Jesús Rojo-Santiago",
@@ -16308,7 +16357,7 @@
    "year": 2024,
    "type": "article",
    "journal": "New England Journal of Medicine",
-   "cited_by_count": 603,
+   "cited_by_count": 605,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Myriam Chalabi",
@@ -16333,7 +16382,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 133,
+   "cited_by_count": 135,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Coen Hurkmans",
@@ -17311,7 +17360,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Clinical Oncology",
-   "cited_by_count": 20,
+   "cited_by_count": 21,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Matthew Field",
@@ -18168,7 +18217,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Insights into Imaging",
-   "cited_by_count": 375,
+   "cited_by_count": 376,
    "is_oa": true,
    "author_count": 60,
    "first_author": "Burak Koçak",
@@ -18422,7 +18471,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 47,
+   "cited_by_count": 48,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Marta Bogowicz",
