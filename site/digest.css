@@ -94,6 +94,26 @@
     sans-serif;
   letter-spacing: -1.1px;
 }
+.issue-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 650px;
+  margin: 0 0 22px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.issue-nav a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.issue-nav a:hover {
+  text-decoration: underline;
+}
+.issue-nav a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
 .edition-switch {
   display: inline-flex;
   gap: 2px;

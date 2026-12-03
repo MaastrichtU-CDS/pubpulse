@@ -311,3 +311,23 @@ def test_monthly_campaign_goes_out_once_on_the_first_monday(tmp_path, monkeypatc
     assert json.loads((digests / "monthly" / "2026-12-07.json").read_text()) == {"ids": ["W1", "W2"]}
     brevo.run_monthly(client, {}, today="2026-12-07")
     assert len(client.sent) == 1  # once
+
+
+def test_newsletter_pages_link_to_the_previous_and_next_issue(tmp_path):
+    from pubpulse.build import archive_digest, write_digest_pages
+    digests = tmp_path / "digests"
+    for day in ("2026-11-16", "2026-11-23", "2026-11-30"):
+        archive_digest(f"<p>issue {day}</p>", day, digests, ids=[])
+    dist = tmp_path / "dist"; dist.mkdir()
+    write_digest_pages(_pubs(3), CFG, ["W1"], dist, digests)  # something queued
+    current = (dist / "digest.html").read_text()
+    assert '<a class="issue-prev" href="digests/2026-11-30.html" rel="prev"><span aria-hidden="true">←</span> Week 49 · 30 November</a>' in current
+    assert "issue-next" not in current
+    middle = (dist / "digests" / "2026-11-23.html").read_text()
+    assert 'href="2026-11-16.html" rel="prev"' in middle and 'href="2026-11-30.html" rel="next">Week 49 · 30 November' in middle
+    newest = (dist / "digests" / "2026-11-30.html").read_text()
+    assert 'href="../digest.html" rel="next">Next issue, in preparation' in newest
+    assert '<span></span><a class="issue-next"' in (dist / "digests" / "2026-11-16.html").read_text()  # oldest: no previous
+    write_digest_pages(_pubs(3), CFG, [], dist, digests)  # nothing queued: the current page is the last sent issue
+    assert 'href="digests/2026-11-23.html" rel="prev"' in (dist / "digest.html").read_text()
+    assert "issue-next" not in (dist / "digests" / "2026-11-30.html").read_text()

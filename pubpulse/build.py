@@ -548,8 +548,25 @@ EDITIONS = {
 }
 
 
+def _issue_label(day: str, edition: str) -> str:
+    from datetime import date
+    d = date.fromisoformat(day)
+    return covered_month(day) if edition == "monthly" else f"Week {d.isocalendar()[1]} · {d.strftime('%-d %B')}"
+
+
+def _issue_nav(older: tuple[str, str] | None, newer: tuple[str, str] | None) -> str:
+    """Previous / next issue links at the top of a newsletter page: (href, label) or None."""
+    if not older and not newer:
+        return ""
+    prev = (f'<a class="issue-prev" href="{older[0]}" rel="prev"><span aria-hidden="true">←</span> {html.escape(older[1])}</a>'
+            if older else "<span></span>")
+    nxt = (f'<a class="issue-next" href="{newer[0]}" rel="next">{html.escape(newer[1])} <span aria-hidden="true">→</span></a>'
+           if newer else "<span></span>")
+    return f'<nav class="issue-nav" aria-label="Previous and next issue">{prev}{nxt}</nav>'
+
+
 def digest_page(heading: str, status: str, body: str, archive: list[str], site: str, prefix: str = "", version: str = "",
-                edition: str = "weekly") -> str:
+                edition: str = "weekly", nav: str = "") -> str:
     import hashlib
 
     def asset(name: str) -> str:
@@ -584,7 +601,7 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
 <nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <section class="digest-hero"><div class="wrap digest-hero-inner"><div>
-<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
+{nav}<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
 <div class="digest-actions"><a class="button button-dark" href="{prefix}./#subscribe-{edition}">{ed["cta"]} <span aria-hidden="true">→</span></a><a href="{prefix}./#publications">Browse all publications</a></div>
 </div></section>
 <main class="digest-content" id="newsletter">
@@ -617,12 +634,20 @@ def write_digest_pages(pubs: dict, cfg: dict, pending: list[str], dist: Path, di
         status = (f"Sent <b>{html.escape(_long_date(archive[0]))}</b>. Nothing new queued yet for {html.escape(_long_date(monday))}; "
                   "new papers appear here as they are found (every weekday).")
         body = (folder / f"{archive[0]}.html").read_text(encoding="utf-8")
-    (dist / "digest.html").write_text(digest_page(heading, status, body, archive, site, version=version), encoding="utf-8")
+    # The current page shows the queued issue, or (nothing queued) the last one sent: the previous link skips that one.
+    shows_queued = bool(queued["new_count"] or not archive)
+    older = (archive[0] if archive else None) if shows_queued else (archive[1] if len(archive) > 1 else None)
+    nav = _issue_nav((f"digests/{older}.html", _issue_label(older, "weekly")) if older else None, None)
+    (dist / "digest.html").write_text(digest_page(heading, status, body, archive, site, version=version, nav=nav), encoding="utf-8")
     if archive:
         (dist / "digests").mkdir(exist_ok=True)
-        for day in archive:
+        for i, day in enumerate(archive):
+            newer = ((f"{archive[i - 1]}.html", _issue_label(archive[i - 1], "weekly")) if i else
+                     ("../digest.html", "Next issue, in preparation") if queued["new_count"] else None)
+            older = (f"{archive[i + 1]}.html", _issue_label(archive[i + 1], "weekly")) if i + 1 < len(archive) else None
             page = digest_page(f"Weekly issue of {_long_date(day)}", f"Sent {html.escape(_long_date(day))}.",
-                               (folder / f"{day}.html").read_text(encoding="utf-8"), [d for d in archive if d != day], site, prefix="../", version=version)
+                               (folder / f"{day}.html").read_text(encoding="utf-8"), [d for d in archive if d != day], site, prefix="../", version=version,
+                               nav=_issue_nav(older, newer))
             (dist / "digests" / f"{day}.html").write_text(page.replace('href="../digests/', 'href="'), encoding="utf-8")
     write_monthly_pages(pubs, cfg, dist, folder, version)
 
@@ -650,13 +675,19 @@ def write_monthly_pages(pubs: dict, cfg: dict, dist: Path, digests_dir: Path, ve
         status = (f"Sent <b>{html.escape(_long_date(archive[0]))}</b>. The next issue, on {html.escape(_long_date(day))}, collects the weekly "
                   f"newsletters of {html.escape(month)}.")
         body = (folder / f"{archive[0]}.html").read_text(encoding="utf-8")
-    (dist / "digest-monthly.html").write_text(digest_page(heading, status, body, archive, site, version=version, edition="monthly"), encoding="utf-8")
+    shows_queued = bool(queued["new_count"] or not archive)
+    older = (archive[0] if archive else None) if shows_queued else (archive[1] if len(archive) > 1 else None)
+    nav = _issue_nav((f"digests/monthly/{older}.html", _issue_label(older, "monthly")) if older else None, None)
+    (dist / "digest-monthly.html").write_text(digest_page(heading, status, body, archive, site, version=version, edition="monthly", nav=nav), encoding="utf-8")
     if archive:
         (dist / "digests" / "monthly").mkdir(parents=True, exist_ok=True)
-        for d in archive:
+        for i, d in enumerate(archive):
+            newer = ((f"{archive[i - 1]}.html", _issue_label(archive[i - 1], "monthly")) if i else
+                     ("../../digest-monthly.html", "Next issue, in preparation") if queued["new_count"] else None)
+            older = (f"{archive[i + 1]}.html", _issue_label(archive[i + 1], "monthly")) if i + 1 < len(archive) else None
             page = digest_page(f"Monthly issue of {_long_date(d)}", f"Sent {html.escape(_long_date(d))}: the weekly newsletters of {html.escape(covered_month(d))}.",
                                (folder / f"{d}.html").read_text(encoding="utf-8"), [x for x in archive if x != d], site,
-                               prefix="../../", version=version, edition="monthly")
+                               prefix="../../", version=version, edition="monthly", nav=_issue_nav(older, newer))
             (dist / "digests" / "monthly" / f"{d}.html").write_text(page.replace('href="../../digests/monthly/', 'href="'), encoding="utf-8")
 
 
