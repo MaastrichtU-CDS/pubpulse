@@ -114,6 +114,24 @@ OpenAlex merged into the same author record. A missing affiliation, or a bare "M
 Maastricht" / MUMC+, is not another affiliation: those papers stay. Left-out papers are listed per run under
 `other_affiliation_only` in `data/runs.json`; a maintainer brings one back with `confirm:` in `overrides.yml`.
 
+**After that, a name alone is not enough for that person (identity check).**
+Once a paper lists someone only outside Maastricht, their OpenAlex record evidently also holds work from elsewhere: a
+namesake (Ananya Choudhury at The Christie) or their own job elsewhere (IKNL, KU Leuven). From then on, pubpulse adds
+`identity_check` to that person in `people.yml`, and takes their papers that carry no affiliation at all only with
+evidence that the paper is theirs: a group affiliation (a bare Maastricht University or MUMC+ is enough), another group
+member among the authors, the paper on their own ORCID record (read at every run), or on their Google Scholar profile
+(read by the monthly Scholar check). A maintainer can also set `identity_check: true` by hand after a namesake is
+reported. The cost: a new paper of such a person without affiliation or group co-author appears only once it is on
+their ORCID record or Scholar profile (then as new in the next digest), or once a maintainer confirms it. Held papers
+are listed per run under `identity_held` in `data/runs.json`.
+For everyone else nothing is dropped, but the export (and the review sheet) has a column *Group authors linked by name
+only*: papers where nothing but the name links the group author to the paper. That is where a new namesake shows up
+first.
+
+**ESTRO abstracts are abstracts.** OpenAlex calls the abstracts in the Radiotherapy & Oncology supplement "article";
+pubpulse types an article starting on a supplement page (S2857) as a conference abstract, like abstracts with a
+number in the title ("41P …").
+
 **A paper is not mine (same name, different person).**
 A maintainer puts its OpenAlex id (the `W…` shown under the paper) in [`overrides.yml`](overrides.yml) under `reject:`. If it keeps happening, ask a maintainer to set your `openalex_id` in
 `people.yml`, or add your ORCID to the staff profile.
@@ -330,7 +348,9 @@ pubpulse is a first setup. Everything it shows is produced by simple rules, not 
   people without one, from a name match with a group affiliation.
 - **What counts** follows the team-window rule: current members' papers count with a verified group affiliation or
   with no affiliation listed (papers listing them with another institution only are left out), former members' papers only with a verified
-  group affiliation, plus a short list of named exceptions whose papers always need a verified affiliation.
+  group affiliation. People whose OpenAlex record also holds papers from another institution (a namesake, or another
+  job) are under an identity check: their papers without any affiliation need a group co-author or a place on their own
+  ORCID record or Scholar profile.
 
 Known limits of this logic, discussed internally:
 

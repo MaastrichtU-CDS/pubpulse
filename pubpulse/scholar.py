@@ -11,13 +11,12 @@ import difflib
 import json
 import logging
 import os
-import re
 from datetime import date
 
 import requests
 
 from .staff import is_tracked
-from .sync import DATA_DIR, load_config, load_people, load_publications, save_people, today_utc
+from .sync import DATA_DIR, load_config, load_people, load_publications, norm_title, save_people, today_utc
 
 log = logging.getLogger(__name__)
 CHECK_PATH = DATA_DIR / "scholar_check.json"
@@ -28,8 +27,7 @@ def api_key() -> str | None:
     return os.environ.get("SERPAPI_KEY") or os.environ.get("SHERP_API_KEY") or None
 
 
-def norm(title: str) -> str:
-    return re.sub(r"[^a-z0-9 ]", "", (title or "").lower()).strip()
+norm = norm_title
 
 
 def fetch_profile_articles(scholar_id: str, key: str, max_pages: int = 3, session: requests.Session | None = None) -> tuple[list[dict], int]:

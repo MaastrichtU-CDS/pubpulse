@@ -11,6 +11,7 @@ PAPER_COLUMNS = [
     ("publication_date", "Publication date"), ("year", "Year"), ("type", "Type (OpenAlex)"), ("is_preprint", "Preprint"),
     ("counted_team_window", "Counted (team-window rule)"), ("verified_affiliation", "Verified group affiliation"),
     ("manual_decision", "Manual decision (overrides.yml)"),
+    ("identity_unconfirmed", "Group authors linked by name only (no group affiliation, group co-author, ORCID or Scholar entry)"),
     ("group_author_count", "Number of group authors"), ("group_authors", "Group authors"),
     ("group_author_positions", "Group author positions (pos/total)"), ("first_author_group", "First author is group member"),
     ("last_author_group", "Last author is group member"), ("group_affiliation_status", "Affiliation status per group author"),
@@ -36,6 +37,7 @@ def paper_rows(pubs: dict) -> list[dict]:
             "is_preprint": w.get("type") == "preprint",
             "counted_team_window": bool(w.get("counted", w.get("verified"))), "verified_affiliation": bool(w.get("verified")),
             "manual_decision": w.get("manual") or "",
+            "identity_unconfirmed": "; ".join(names.get(s, s) for s in w.get("identity_unconfirmed") or []),
             "group_author_count": len(members), "group_authors": "; ".join(names.get(s, s) for s in members),
             "group_author_positions": "; ".join(f"{names.get(s, s)} {pos.get(s, '?')}/{total}" for s in members),
             "first_author_group": bool(am) and am[0] is not None,
@@ -135,6 +137,10 @@ def write_xlsx(pubs: dict, cfg: dict, path: Path) -> Path:
         "Verified group affiliation: the authorship carries Maastro, GROW, Clinical Data Science or Medical Data Works (GROW only without another department named).",
         "Affiliation status per author: verified / unspecific (only a bare Maastricht University, MUMC+ or Radiation Oncology) / mismatch (another department or institution recorded) / unknown (OpenAlex has no affiliation for this authorship).",
         "Manual decisions (overrides.yml): confirmed = counted by hand; rejected papers are not in this file.",
+        "Identity check: for a person whose OpenAlex record also holds papers listing them only outside Maastricht (a namesake, or their own job "
+        "elsewhere; or marked by hand after a reported namesake), a paper is only collected with a group affiliation, a group co-author, or a place "
+        "on their own ORCID record or Google Scholar profile. Column 'Group authors linked by name only' lists, for everyone, the group authors on a "
+        "paper for whom none of these holds: worth a look.",
         "Preprints are flagged in 'Preprint' and hidden on the website by default; they are included here.",
         "Sheet 'Group authorships' has one row per (paper, group author) for fractional or per-person counting; 'Fractional credit' = 1 / total authors.",
         "",

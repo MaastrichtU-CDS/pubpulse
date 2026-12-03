@@ -1,6 +1,8 @@
 # People tracked by pubpulse. Refreshed automatically from the staff page on every run.
 # Fields you may edit by hand (never overwritten): openalex_id (forces one OpenAlex author record),
-# orcid (only if the staff page has none), exclude: true, notes.
+# orcid (only if the staff page has none), exclude: true, notes, identity_check: true (e.g. a namesake was
+# reported: their papers then need a group affiliation, a group co-author, or a place on their own ORCID record or
+# Scholar profile; set automatically once a paper lists them only outside Maastricht).
 # To track someone who is not on the staff page, add an entry with source: manual.
 # openalex_ids is filled automatically from the ORCID and refreshed every run.
 people:
@@ -128,6 +130,7 @@ people:
   publication_author_ids:
   - A5024986698
   resolved_at: '2026-11-23'
+  identity_check: '2026-12-03: W7237143246 lists them only outside Maastricht'
 - slug: andre-dekker
   name: Andre Dekker
   profile_url: https://www.clinicaldatascience.nl/andre-dekker
@@ -1348,6 +1351,7 @@ people:
   publication_author_ids:
   - A5022129356
   resolved_at: '2026-11-23'
+  identity_check: '2026-12-03: W4401820505 lists them only outside Maastricht'
 - slug: meltem-isik
   name: Meltem Isik
   profile_url: https://www.clinicaldatascience.nl/meltem-isik
@@ -1831,6 +1835,7 @@ people:
   - A5087194448
   publication_author_ids:
   - A5087194448
+  identity_check: '2026-12-03: W4399730398 lists them only outside Maastricht'
 - slug: tim-hendriks
   name: Tim Hendriks
   profile_url: https://www.clinicaldatascience.nl/Staff/tim-hendriks
@@ -1909,6 +1914,7 @@ people:
   publication_author_ids:
   - A5036827029
   resolved_at: '2026-11-23'
+  identity_check: '2026-12-03: W7207779766 lists them only outside Maastricht'
 - slug: varnita-mathur
   name: Varnita Mathur
   profile_url: https://www.clinicaldatascience.nl/varnita-mathur
@@ -1980,6 +1986,7 @@ people:
   openalex_ids:
   - A5086908934
   resolved_at: '2026-11-23'
+  identity_check: '2026-12-03: W7128700455 lists them only outside Maastricht'
 - slug: xuanhe-hou
   name: Xuanhe Hou
   profile_url: https://www.clinicaldatascience.nl/xuanhe-hou

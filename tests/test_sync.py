@@ -472,6 +472,10 @@ def test_supplement_abstracts_typed_as_articles_become_conference_abstracts():
     # Records OpenAlex already types as something specific are left alone.
     assert conference_abstract_type({"type": "conference-paper", "title": "276 Mind the gap"}) is None
     assert conference_abstract_type({"type": "preprint", "title": "4666 Abstract"}) is None
+    # ESTRO abstracts in the Radiotherapy & Oncology supplement: no number in the title, but a supplement page.
+    assert conference_abstract_type({"type": "article", "title": "Trust in AI", "biblio": {"first_page": "S2857"}}) == "conference-abstract"
+    assert conference_abstract_type({"type": "article", "title": "Trust in AI", "biblio": {"first_page": "1450"}}) is None
+    assert conference_abstract_type({"type": "review", "title": "A review", "biblio": {"first_page": "S12"}}) is None
 
 
 def test_papers_listing_every_group_member_with_another_affiliation_are_left_out():
@@ -498,3 +502,86 @@ def test_papers_listing_every_group_member_with_another_affiliation_are_left_out
     assert [e["work"] for e in elsewhere] == ["W1", "W2"]
     assert elsewhere[0] == {"work": "W1", "title": "T", "affiliations": {"a": christie}}
     assert works["W3"]["counted"] is True and works["W4"]["counted"] is True
+
+
+def _auth(aid, affs, name=None):
+    return {"author": {"id": f"https://openalex.org/{aid}", "display_name": name or aid},
+            "institutions": [{"display_name": x} for x in affs]}
+
+
+def test_identity_evidence():
+    from pubpulse.sync import identity_evidence
+    own = {"dois": {"10.1/mine"}, "titles": {"listed on orcid by title"}, "scholar": ["trust in artificial intelligence in radiotherapy a survey"]}
+    base = {"title": "Something", "doi": None, "author_members": ["a", None], "affiliation_status": {"a": "unknown"}}
+    assert identity_evidence(base, "a", own) == []
+    assert identity_evidence({**base, "affiliation_status": {"a": "verified"}}, "a", own) == ["affiliation"]
+    assert identity_evidence({**base, "affiliation_status": {"a": "unspecific"}}, "a", own) == ["affiliation"]
+    assert identity_evidence({**base, "affiliation_status": {"a": "mismatch"}}, "a", own) == []
+    assert identity_evidence({**base, "author_members": ["a", "b"]}, "a", own) == ["co-author"]
+    assert identity_evidence({**base, "doi": "https://doi.org/10.1/MINE"}, "a", own) == ["orcid"]
+    assert identity_evidence({**base, "title": "Listed on ORCID, by title"}, "a", own) == ["orcid"]
+    assert identity_evidence({**base, "title": "Trust in Artificial Intelligence in Radiotherapy: a survey."}, "a", own) == ["scholar"]
+    assert identity_evidence(base, "a", {}) == []
+
+
+def test_people_under_identity_check_need_evidence_beyond_their_name():
+    from pubpulse.sync import fetch_works
+    people = [{"slug": "a", "name": "A", "orcid": "0000-0001-0000-0001", "openalex_ids": ["A1"], "identity_check": True},
+              {"slug": "b", "name": "B", "orcid": "0000-0001-0000-0002", "openalex_ids": ["A2"]}]
+    client = _FakeClient({"authorships.author.id:A1": [
+        _raw("W1", [_auth("A1", [])]),  # name only: a namesake's abstract without affiliations
+        _raw("W2", [_auth("A1", ["Maastricht University"])]),  # bare Maastricht University
+        _raw("W3", [_auth("A1", []), _auth("A2", [])]),  # with a group co-author
+        _raw("W4", [_auth("A1", [])]),  # on her Scholar profile
+        _raw("W5", [_auth("A1", [])]),  # confirmed by hand
+    ], "authorships.author.id:A2": [_raw("W3", [_auth("A1", []), _auth("A2", [])])]})
+    titles = {"W1": "Hypoxia in bladder cancer", "W4": "Trust in artificial intelligence in radiotherapy"}
+    for w in client.works_by_filter["authorships.author.id:A1"]:
+        w["title"] = titles.get(w["id"].rsplit("/", 1)[1], "T")
+    held = []
+    works, _ = fetch_works(people, client, 2024, date(2026, 12, 3), keywords=["maastro"], confirmed={"W5"},
+                           identity={"a": {"dois": set(), "titles": set(), "scholar": ["trust in artificial intelligence in radiotherapy"]}}, held=held)
+    assert set(works) == {"W2", "W3", "W4", "W5"}
+    assert held == [{"work": "W1", "member": "a", "title": "Hypoxia in bladder cancer"}]
+    # Without the identity check nothing is held.
+    works, _ = fetch_works(people, client, 2024, date(2026, 12, 3), keywords=["maastro"])
+    assert "W1" in works
+
+
+def test_listed_only_outside_maastricht_turns_on_the_identity_check():
+    from pubpulse.sync import mark_identity_checks, needs_identity_check
+    people = [{"slug": "a"}, {"slug": "b"}, {"slug": "c", "identity_check": True}]
+    left_out = [
+        {"work": "W1", "affiliations": {"a": ["The Christie NHS Foundation Trust", "University of Manchester"]}},
+        {"work": "W2", "affiliations": {"b": ["Department of Precision Medicine, GROW, Maastricht University"]}},
+        {"work": "W3", "affiliations": {"c": ["Elsewhere"]}},
+    ]
+    assert mark_identity_checks(people, left_out, ["maastricht", "maastro", "mumc"], date(2026, 12, 3)) == ["a"]
+    assert people[0]["identity_check"] == "2026-12-03: W1 lists them only outside Maastricht"
+    assert [needs_identity_check(p) for p in people] == [True, False, True]
+
+
+def test_own_publication_lists_read_orcid_and_the_scholar_check(tmp_path):
+    import json
+    from pubpulse.sync import fetch_orcid_works, own_publication_lists
+
+    class Resp:
+        def raise_for_status(self): pass
+        def json(self):
+            return {"group": [{"external-ids": {"external-id": [{"external-id-type": "doi", "external-id-value": "https://doi.org/10.1/ABC"}]},
+                               "work-summary": [{"title": {"title": {"value": "Trust in AI: a survey"}}}]}]}
+
+    class Session:
+        def get(self, url, **kw):
+            assert url == "https://pub.orcid.org/v3.0/0000-0001-0000-0001/works"
+            return Resp()
+    assert fetch_orcid_works("0000-0001-0000-0001", Session()) == {"dois": {"10.1/abc"}, "titles": {"trust in ai a survey"}}
+
+    path = tmp_path / "scholar_check.json"
+    path.write_text(json.dumps({"people": {"a": {"articles": [{"title": "On Scholar!"}]}}}))
+    people = [{"slug": "a", "orcid": "0000-0001-0000-0001", "active_from": "2020-01-01"},
+              {"slug": "b", "orcid": "0000-0001-0000-0002", "active_from": "2020-01-01"}]
+    lists = own_publication_lists(people, date(2026, 12, 3), scholar_path=path,
+                                  fetch_orcid=lambda o: {"dois": {"10.1/x"}, "titles": set()} if o.endswith("1") else None)
+    assert lists["a"] == {"dois": {"10.1/x"}, "titles": set(), "scholar": ["on scholar"]}
+    assert lists["b"] == {"dois": set(), "titles": set(), "scholar": []}  # ORCID unreadable: no ORCID evidence

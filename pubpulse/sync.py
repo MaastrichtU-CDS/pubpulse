@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import difflib
 import json
 import logging
 import re
@@ -27,6 +28,8 @@ PUBLICATIONS_PATH = DATA_DIR / "publications.json"
 RUNS_PATH = DATA_DIR / "runs.json"
 OVERRIDES_PATH = ROOT / "overrides.yml"
 NOTIFIED_PATH = DATA_DIR / "pending.json"
+SCHOLAR_CHECK_PATH = DATA_DIR / "scholar_check.json"
+ORCID_WORKS_URL = "https://pub.orcid.org/v3.0/{}/works"
 
 DEFAULT_EXCLUDE_TYPES = ["supplementary-materials", "erratum", "paratext"]
 
@@ -51,7 +54,9 @@ def save_people(people: list[dict], path: Path = PEOPLE_PATH) -> None:
     header = (
         "# People tracked by pubpulse. Refreshed automatically from the staff page on every run.\n"
         "# Fields you may edit by hand (never overwritten): openalex_id (forces one OpenAlex author record),\n"
-        "# orcid (only if the staff page has none), exclude: true, notes.\n"
+        "# orcid (only if the staff page has none), exclude: true, notes, identity_check: true (e.g. a namesake was\n"
+        "# reported: their papers then need a group affiliation, a group co-author, or a place on their own ORCID record or\n"
+        "# Scholar profile; set automatically once a paper lists them only outside Maastricht).\n"
         "# To track someone who is not on the staff page, add an entry with source: manual.\n"
         "# openalex_ids is filled automatically from the ORCID and refreshed every run.\n"
     )
@@ -188,10 +193,17 @@ NUMBER_WORDS = {"year", "years", "month", "months", "week", "weeks", "day", "day
 RETYPABLE = {"article", "review", "other"}
 
 
+SUPPLEMENT_PAGE = re.compile(r"^S\d+$", re.I)
+
+
 def conference_abstract_type(w: dict) -> str | None:
-    """'conference-abstract' for a supplement entry that OpenAlex calls an article, else None."""
+    """'conference-abstract' for a supplement entry that OpenAlex calls an article, else None: an abstract number in
+    the title ("41P …"), or an article starting on a supplement page (S4485, the ESTRO abstracts in Radiotherapy &
+    Oncology)."""
     if w.get("type") not in RETYPABLE:
         return None
+    if w.get("type") != "review" and SUPPLEMENT_PAGE.match(str((w.get("biblio") or {}).get("first_page") or "")):
+        return "conference-abstract"
     m = ABSTRACT_CODE.match(w.get("title") or "")
     if not m or m.group(1).lower().strip(",.:") in NUMBER_WORDS:
         return None
@@ -604,10 +616,97 @@ def normalise_work(raw: dict, people: list[dict], keywords: list[str] | None = N
     }
 
 
+def norm_title(title: str | None) -> str:
+    return re.sub(r"[^a-z0-9 ]", "", (title or "").lower()).strip()
+
+
+def norm_doi(doi: str | None) -> str:
+    return re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", (doi or "").strip().lower())
+
+
+def fetch_orcid_works(orcid: str, session=None) -> dict | None:
+    """DOIs and normalised titles of the works on a public ORCID record; None when the record cannot be read."""
+    try:
+        r = (session or requests).get(ORCID_WORKS_URL.format(orcid), headers={"Accept": "application/json", "User-Agent": "pubpulse"}, timeout=30)
+        r.raise_for_status()
+        groups = r.json().get("group") or []
+    except (requests.RequestException, ValueError) as exc:
+        log.warning("ORCID works of %s could not be read: %s", orcid, exc)
+        return None
+    dois, titles = set(), set()
+    for g in groups:
+        for ext in (g.get("external-ids") or {}).get("external-id") or []:
+            if (ext.get("external-id-type") or "").lower() == "doi" and ext.get("external-id-value"):
+                dois.add(norm_doi(ext["external-id-value"]))
+        for summary in g.get("work-summary") or []:
+            if (t := norm_title((((summary.get("title") or {}).get("title")) or {}).get("value"))):
+                titles.add(t)
+    return {"dois": dois, "titles": titles}
+
+
+def own_publication_lists(people: list[dict], today: date, grace_months: int = 0, scholar_path: Path = SCHOLAR_CHECK_PATH,
+                          fetch_orcid=fetch_orcid_works) -> dict[str, dict]:
+    """Per tracked person, what they list as their own work: the DOIs and titles on their ORCID record (read now) and
+    the titles on their Google Scholar profile (from the monthly Scholar check)."""
+    scholar = {}
+    if scholar_path.exists():
+        with open(scholar_path, encoding="utf-8") as f:
+            scholar = json.load(f).get("people") or {}
+    out = {}
+    for p in people:
+        if not is_tracked(p, today, grace_months) or p.get("exclude"):
+            continue
+        orcid = p.get("orcid") or p.get("orcid_discovered")
+        own = (fetch_orcid(orcid) if orcid else None) or {"dois": set(), "titles": set()}
+        own["scholar"] = sorted({norm_title(a.get("title")) for a in (scholar.get(p["slug"]) or {}).get("articles") or []} - {""})
+        out[p["slug"]] = own
+    return out
+
+
+def identity_evidence(w: dict, slug: str, own: dict) -> list[str]:
+    """Why the paper is this person's and not a namesake's: a group affiliation (also a bare Maastricht University or
+    MUMC+), another tracked person among the authors, or the paper on their own ORCID record or Scholar profile."""
+    evidence = []
+    if (w.get("affiliation_status") or {}).get(slug) in ("verified", "unspecific"):
+        evidence.append("affiliation")
+    if any(m and m != slug for m in w.get("author_members") or []):
+        evidence.append("co-author")
+    title = norm_title(w.get("title"))
+    if (norm_doi(w.get("doi")) or None) in own.get("dois", ()) or title in own.get("titles", ()):
+        evidence.append("orcid")
+    scholar = own.get("scholar") or []
+    if title and (title in scholar or difflib.get_close_matches(title, scholar, n=1, cutoff=0.85)):
+        evidence.append("scholar")
+    return evidence
+
+
+def needs_identity_check(person: dict) -> bool:
+    """Papers listing this person by name only are not taken on trust: set by hand (identity_check: true, e.g. after a
+    namesake was reported) or automatically, once a paper listed them only at an institution outside Maastricht (a
+    namesake merged into their OpenAlex record, or their own job elsewhere)."""
+    return bool(person.get("identity_check"))
+
+
+def mark_identity_checks(people: list[dict], elsewhere_only: list[dict], local_keywords: list, today: date) -> list[str]:
+    """Set identity_check for people whose left-out papers list them only outside Maastricht (no word from
+    local_keywords in any of their affiliations). Returns the newly marked slugs."""
+    by_slug = {p["slug"]: p for p in people}
+    marked = []
+    for item in elsewhere_only:
+        for slug, affiliations in (item.get("affiliations") or {}).items():
+            p = by_slug.get(slug)
+            if not p or needs_identity_check(p) or not affiliations or affiliation_matches(affiliations, local_keywords):
+                continue
+            p["identity_check"] = f"{today.isoformat()}: {item['work']} lists them only outside Maastricht"
+            marked.append(slug)
+    return marked
+
+
 def fetch_works(
     people: list[dict], client: OpenAlex, since_year: int, today: date,
     keywords: list[str] | None = None, policy: str = "flag", exclude_types: list[str] | None = None,
     grace_months: int = 0, confirmed=frozenset(), elsewhere_only: list | None = None,
+    identity: dict | None = None, held: list | None = None,
 ) -> tuple[dict[str, dict], list[str]]:
     """Return {work_id: normalised work} for all tracked people, plus a list of per-person errors.
 
@@ -620,6 +719,8 @@ def fetch_works(
     - a paper on which every group member is clearly listed with another affiliation ('mismatch': another department
       or institution, none of ours) is dropped, unless confirmed; it is not group work, or a namesake's paper in a
       merged OpenAlex record. Dropped papers are appended to elsewhere_only
+    - identity: {slug: own ORCID/Scholar works} for people under identity check (needs_identity_check). Their papers need
+      evidence that the paper is theirs (identity_evidence), unless confirmed; the others are appended to held
     """
     works: dict[str, dict] = {}
     errors: list[str] = []
@@ -674,6 +775,18 @@ def fetch_works(
             errors.append(f"{p['name']}: {exc}")
             continue
         log.info("%-40s %4d works since %d", p["name"], n, since_year)
+
+    for wid, w in list(works.items()):
+        if wid in confirmed:
+            continue
+        for m in [m for m in w["group_members"] if m in (identity or {}) and not identity_evidence(w, m, identity[m])]:
+            w["group_members"].remove(m)
+            w["affiliation_status"].pop(m, None)
+            w["member_affiliations"].pop(m, None)
+            if held is not None:
+                held.append({"work": wid, "member": m, "title": w.get("title")})
+        if not w["group_members"]:
+            works.pop(wid)
 
     dropped_name, dropped_policy = 0, 0
     for wid in list(works):
@@ -855,11 +968,19 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
     import os
     overrides = merge_review_decisions(load_overrides(), fetch_review_decisions(os.environ.get("REVIEW_SHEET_URL"), os.environ.get("REVIEW_SHEET_KEY")))
     elsewhere_only: list[dict] = []
+    own_lists = own_publication_lists(people, today, grace)
+    held: list[dict] = []
     fetched, errors = fetch_works(
         people, client, int(cfg.get("since_year", 2024)), today,
         keywords=keywords, policy=cfg.get("affiliation_policy", "flag"), exclude_types=cfg.get("exclude_types"),
         grace_months=grace, confirmed=overrides["confirm"], elsewhere_only=elsewhere_only,
+        identity={p["slug"]: own_lists[p["slug"]] for p in people if needs_identity_check(p) and p["slug"] in own_lists}, held=held,
     )
+    if held:
+        log.info("held %d papers of people under identity check: no group affiliation, co-author, ORCID or Scholar entry", len(held))
+    newly_marked = mark_identity_checks(people, elsewhere_only, cfg.get("author_match_keywords") or keywords, today)
+    if newly_marked:
+        log.info("identity check from now on (listed only outside Maastricht on a left-out paper): %s", ", ".join(newly_marked))
 
     enrich_people_from_works(people, fetched.values(), cfg.get("author_match_keywords") or keywords)
     unresolved = [p["slug"] for p in people if p.get("needs_review") and is_tracked(p, today, grace)]
@@ -871,6 +992,12 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
     add_journal_metrics(works, client, today, path=(OUT_DIR / "sources.json") if dry_run else SOURCES_PATH)
     former_report = review_former(people, works, today, review_months)
     new_ids = [i for i in new_ids if i not in overrides["reject"]]
+    for w in works:
+        # For review: group authors on whom nothing but the name links the paper to them.
+        unconfirmed = [m for m in w.get("group_members") or [] if m in own_lists and not identity_evidence(w, m, own_lists[m])]
+        w.pop("identity_unconfirmed", None)
+        if unconfirmed and w.get("manual") != "confirmed":
+            w["identity_unconfirmed"] = unconfirmed
 
     run_record = {
         "date": today.isoformat(),
@@ -885,6 +1012,9 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
         "new_ids": [] if baseline else new_ids,
         "needs_review": unresolved,
         "other_affiliation_only": elsewhere_only,
+        "identity_held": held,
+        "identity_check_added": newly_marked,
+        "identity_unconfirmed": sum(1 for w in works if w.get("identity_unconfirmed")),
         "people_changes": people_changes,
         "errors": errors,
     }
