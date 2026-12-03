@@ -4171,7 +4171,7 @@ people:
   active_from: null
   active_until: null
   former_observed_at: '2026-10-21'
-  needs_review: true
+  needs_review: false
   former_collaboration:
     checked_at: '2026-12-03'
     window_start: '2024-12-03'
@@ -4187,6 +4187,10 @@ people:
     - yomi-okegunna
   publication_name_aliases:
   - M Utriainen
+  resolved_at: '2026-12-03'
+  openalex_ids:
+  - A5009740275
+  orcid_openalex: null
 - section: previous
   slug: maike-imkamp
   name: Maike Imkamp

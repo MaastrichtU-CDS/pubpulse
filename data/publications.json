@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:05:57+00:00",
+ "generated": "2026-12-03T16:33:08+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -8,7 +8,7 @@
  "list": {
   "subscribe_endpoint": "",
   "subscribe_form_url": "https://bf388829.sibforms.com/serve/MUIFACpHZkx1wz7dAJd7w1LIKPLAjv_A1kiQTQY2997pNnpAxxYOa0B-tgCYX3uBWA_tcFPgrxDQB-CxzMhnsIATbZ65gqCH43N3ZveJ9tW42HQi7TSskIFMPBBSjHUFUX4KQ5vfN6wygRGBT0qQrFfSJAV72KjlicSrTX1Z_1i57zcpQoCUz-bR4JjF9kpAU3PdRY17Xw7gocKZfA==",
-  "subscribe_form_url_monthly": "",
+  "subscribe_form_url_monthly": "https://bf388829.sibforms.com/serve/MUIFAFQC7ZOWDME-KJSxz2PD9QoHE4WE7ORKMt5UC6FZw3lUR00swDsBbsCR_vKIw2kE5jqV-72Pqn2AzmYYyOLwEefKoQjOFOLIGXgOevVsmPqkH4EwSc1ailrOx0rnv0YeTssUhMj0apt2eUnKe8TbP4X66Y8wZZfJagay3p8VlK7x6EEWB8NlKgiFMsodIeKPLUIDma8YRtDt2Q==",
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
@@ -2807,7 +2807,9 @@
    "orcid_discovered": null,
    "orcid_openalex": null,
    "scholar_id": null,
-   "openalex_ids": [],
+   "openalex_ids": [
+    "A5009740275"
+   ],
    "match": "name",
    "active": false,
    "former": true,
@@ -2828,7 +2830,7 @@
    },
    "tracked": true,
    "tracked_until": "2027-01-01",
-   "needs_review": true
+   "needs_review": false
   },
   {
    "slug": "maike-imkamp",
