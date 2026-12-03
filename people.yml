@@ -2145,6 +2145,7 @@ people:
     - joshi-hogenboom
     - leonard-wee
     - petros-kalendralis
+    - prabash-darshanapriya-galgane-banduge
     - rianne-fijten
     - rutger-van-mierlo
     - simone-mingels
@@ -4143,6 +4144,7 @@ people:
     - johan-van-soest
     - joshi-hogenboom
     - leonard-wee
+    - prabash-darshanapriya-galgane-banduge
   publication_identity_sources:
   - work: W4410447842
     openalex_id: null
@@ -4174,11 +4176,17 @@ people:
     checked_at: '2026-12-03'
     window_start: '2024-12-03'
     recent_months: 24
-    shared_papers: 0
-    recent_shared_papers: 0
-    last_collaboration_date: null
-    followup_until: null
-    current_coauthors: []
+    shared_papers: 1
+    recent_shared_papers: 1
+    last_collaboration_date: '2025-01-01'
+    followup_until: '2027-01-01'
+    current_coauthors:
+    - andre-dekker
+    - jiaxu-zhang
+    - rianne-fijten
+    - yomi-okegunna
+  publication_name_aliases:
+  - M Utriainen
 - section: previous
   slug: maike-imkamp
   name: Maike Imkamp
@@ -5116,6 +5124,7 @@ people:
     - johan-van-soest
     - joshi-hogenboom
     - leonard-wee
+    - prabash-darshanapriya-galgane-banduge
     - rianne-fijten
     - tim-hendriks
     - umesh-kumar-baburao-sherkhane

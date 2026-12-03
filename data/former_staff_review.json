@@ -46,6 +46,7 @@
     "joshi-hogenboom",
     "leonard-wee",
     "petros-kalendralis",
+    "prabash-darshanapriya-galgane-banduge",
     "rianne-fijten",
     "rutger-van-mierlo",
     "simone-mingels",
@@ -170,7 +171,8 @@
      "date": "2026-02-17",
      "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps1-12-19",
      "current_coauthors": [
-      "ananya-choudhury"
+      "ananya-choudhury",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "Aiara Lobo Gomes",
      "author_position": 15,
@@ -284,7 +286,8 @@
      "url": "https://doi.org/10.1101/2025.02.22.25321981",
      "current_coauthors": [
       "anne-lore-bynens",
-      "ivan-zhovannik"
+      "ivan-zhovannik",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "Aiara Lobo Gomes",
      "author_position": 13,
@@ -311,7 +314,8 @@
      "url": "https://doi.org/10.1016/j.annonc.2024.08.1419",
      "current_coauthors": [
       "anne-lore-bynens",
-      "ivan-zhovannik"
+      "ivan-zhovannik",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "Aiara Lobo Gomes",
      "author_position": 14,
@@ -2441,7 +2445,8 @@
     "ivan-zhovannik",
     "johan-van-soest",
     "joshi-hogenboom",
-    "leonard-wee"
+    "leonard-wee",
+    "prabash-darshanapriya-galgane-banduge"
    ],
    "status": "recent_collaboration",
    "orcid": null,
@@ -2467,7 +2472,8 @@
      "date": "2026-02-17",
      "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps1-12-19",
      "current_coauthors": [
-      "ananya-choudhury"
+      "ananya-choudhury",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "L. Sanchez Gomez",
      "author_position": 16,
@@ -2507,7 +2513,8 @@
      "url": "https://doi.org/10.1101/2025.02.22.25321981",
      "current_coauthors": [
       "anne-lore-bynens",
-      "ivan-zhovannik"
+      "ivan-zhovannik",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "L. Sanchez Gomez",
      "author_position": 17,
@@ -2520,7 +2527,8 @@
      "url": "https://doi.org/10.1016/j.annonc.2024.08.1419",
      "current_coauthors": [
       "anne-lore-bynens",
-      "ivan-zhovannik"
+      "ivan-zhovannik",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "L. Sanchez Gomez",
      "author_position": 17,
@@ -2534,17 +2542,38 @@
    "checked_at": "2026-12-03",
    "window_start": "2024-12-03",
    "recent_months": 24,
-   "shared_papers": 0,
-   "recent_shared_papers": 0,
-   "last_collaboration_date": null,
-   "followup_until": null,
-   "current_coauthors": [],
-   "status": "no_collaboration_found_in_collection",
+   "shared_papers": 1,
+   "recent_shared_papers": 1,
+   "last_collaboration_date": "2025-01-01",
+   "followup_until": "2027-01-01",
+   "current_coauthors": [
+    "andre-dekker",
+    "jiaxu-zhang",
+    "rianne-fijten",
+    "yomi-okegunna"
+   ],
+   "status": "recent_collaboration",
    "orcid": null,
    "orcid_verified": false,
    "scholar_id": null,
    "identifier_evidence": {},
-   "evidence": []
+   "evidence": [
+    {
+     "work": "W4406702439",
+     "title": "Predicting Clinical Remission in Crohn’s Disease: A Comparative Study of Expert-Generated and Computer-Generated Bayesian Networks",
+     "date": "2025-01-01",
+     "url": "https://doi.org/10.1093/ecco-jcc/jjae190.1130",
+     "current_coauthors": [
+      "andre-dekker",
+      "jiaxu-zhang",
+      "rianne-fijten",
+      "yomi-okegunna"
+     ],
+     "author_name": "M Utriainen",
+     "author_position": 2,
+     "recent": true
+    }
+   ]
   },
   "maike-imkamp": {
    "name": "Maike Imkamp",
@@ -2626,6 +2655,7 @@
      "url": "https://doi.org/10.1007/s10620-026-09750-8",
      "current_coauthors": [
       "andre-dekker",
+      "jiaxu-zhang",
       "rianne-fijten",
       "yomi-okegunna"
      ],
@@ -2684,6 +2714,7 @@
      "url": "https://doi.org/10.1093/ecco-jcc/jjae190.1130",
      "current_coauthors": [
       "andre-dekker",
+      "jiaxu-zhang",
       "rianne-fijten",
       "yomi-okegunna"
      ],
@@ -3525,6 +3556,7 @@
     "johan-van-soest",
     "joshi-hogenboom",
     "leonard-wee",
+    "prabash-darshanapriya-galgane-banduge",
     "rianne-fijten",
     "tim-hendriks",
     "umesh-kumar-baburao-sherkhane"
@@ -3634,7 +3666,8 @@
      "date": "2026-02-17",
      "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps1-12-19",
      "current_coauthors": [
-      "ananya-choudhury"
+      "ananya-choudhury",
+      "prabash-darshanapriya-galgane-banduge"
      ],
      "author_name": "Varsha Gouthamchand",
      "author_position": 11,
@@ -4595,6 +4628,6 @@
   }
  },
  "former_staff_reviewed": 89,
- "with_collaborations": 36,
- "with_recent_collaborations": 28
+ "with_collaborations": 37,
+ "with_recent_collaborations": 29
 }

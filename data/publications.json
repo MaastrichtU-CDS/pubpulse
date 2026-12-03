@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:39:55+00:00",
+ "generated": "2026-12-03T16:05:57+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -8,6 +8,7 @@
  "list": {
   "subscribe_endpoint": "",
   "subscribe_form_url": "https://bf388829.sibforms.com/serve/MUIFACpHZkx1wz7dAJd7w1LIKPLAjv_A1kiQTQY2997pNnpAxxYOa0B-tgCYX3uBWA_tcFPgrxDQB-CxzMhnsIATbZ65gqCH43N3ZveJ9tW42HQi7TSskIFMPBBSjHUFUX4KQ5vfN6wygRGBT0qQrFfSJAV72KjlicSrTX1Z_1i57zcpQoCUz-bR4JjF9kpAU3PdRY17Xw7gocKZfA==",
+  "subscribe_form_url_monthly": "",
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
@@ -1342,6 +1343,7 @@
      "joshi-hogenboom",
      "leonard-wee",
      "petros-kalendralis",
+     "prabash-darshanapriya-galgane-banduge",
      "rianne-fijten",
      "rutger-van-mierlo",
      "simone-mingels",
@@ -2787,7 +2789,8 @@
      "ivan-zhovannik",
      "johan-van-soest",
      "joshi-hogenboom",
-     "leonard-wee"
+     "leonard-wee",
+     "prabash-darshanapriya-galgane-banduge"
     ]
    },
    "tracked": true,
@@ -2812,15 +2815,20 @@
     "checked_at": "2026-12-03",
     "window_start": "2024-12-03",
     "recent_months": 24,
-    "shared_papers": 0,
-    "recent_shared_papers": 0,
-    "last_collaboration_date": null,
-    "followup_until": null,
-    "current_coauthors": []
+    "shared_papers": 1,
+    "recent_shared_papers": 1,
+    "last_collaboration_date": "2025-01-01",
+    "followup_until": "2027-01-01",
+    "current_coauthors": [
+     "andre-dekker",
+     "jiaxu-zhang",
+     "rianne-fijten",
+     "yomi-okegunna"
+    ]
    },
-   "tracked": false,
-   "tracked_until": null,
-   "needs_review": false
+   "tracked": true,
+   "tracked_until": "2027-01-01",
+   "needs_review": true
   },
   {
    "slug": "maike-imkamp",
@@ -3732,6 +3740,7 @@
      "johan-van-soest",
      "joshi-hogenboom",
      "leonard-wee",
+     "prabash-darshanapriya-galgane-banduge",
      "rianne-fijten",
      "tim-hendriks",
      "umesh-kumar-baburao-sherkhane"
@@ -3984,9 +3993,10 @@
    "title": "Processing Risk: How Narratives and Health Literacy Influence Reasoning in a Breast Cancer Decision-Aid",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "other",
+   "type": "conference-abstract",
    "journal": "Patient Education and Counseling",
    "source_id": "S39041608",
+   "source_type": "journal",
    "biblio": {
     "volume": "153",
     "first_page": "110045",
@@ -4005,17 +4015,37 @@
     "Boersma L"
    ],
    "author_members": [
-    null,
+    "madeline-therrien",
     "simone-mingels",
-    null,
+    "rianne-fijten",
     null,
     null
    ],
    "author_profiles": {
+    "madeline-therrien": {
+     "openalex_id": "A5164049482",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+     ]
+    },
     "simone-mingels": {
      "openalex_id": "A5119867252",
      "orcid": "0009-0000-9848-2391",
      "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+     ]
+    },
+    "rianne-fijten": {
+     "openalex_id": "A5164100236",
+     "orcid": null,
+     "match": "initials",
      "affiliations": [
       "Maastricht University Medical Centre",
       "Maastro Clinic",
@@ -4032,17 +4062,31 @@
    ],
    "author_count": 5,
    "group_members": [
-    "simone-mingels"
+    "madeline-therrien",
+    "simone-mingels",
+    "rianne-fijten"
    ],
    "member_affiliations": {
+    "madeline-therrien": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+    ],
     "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
+    ],
+    "rianne-fijten": [
      "Maastricht University Medical Centre",
      "Maastro Clinic",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +"
     ]
    },
    "affiliation_status": {
-    "simone-mingels": "verified"
+    "madeline-therrien": "verified",
+    "simone-mingels": "verified",
+    "rianne-fijten": "verified"
    },
    "senior_affiliations": [
     "Maastricht University Medical Centre",
@@ -4051,12 +4095,15 @@
    ],
    "cited_by_count": 0,
    "abstract": null,
-   "verified": false,
-   "counted_members": [],
-   "counted": false,
-   "listed_elsewhere": true,
+   "verified": true,
+   "counted_members": [
+    "madeline-therrien",
+    "simone-mingels",
+    "rianne-fijten"
+   ],
+   "counted": true,
+   "listed_elsewhere": false,
    "first_seen": "2026-11-30",
-   "other_group": "Boersma L",
    "journal_impact": 2.8,
    "journal_h_index": 247
   },
@@ -4067,9 +4114,10 @@
    "title": "Usability of Three Shared Decision-Making Questionnaires in Radiotherapy",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "other",
+   "type": "conference-abstract",
    "journal": "Patient Education and Counseling",
    "source_id": "S39041608",
+   "source_type": "journal",
    "biblio": {
     "volume": "153",
     "first_page": "110162",
@@ -4091,18 +4139,36 @@
    ],
    "author_members": [
     null,
-    null,
+    "anniek-van-hienen",
     "simone-mingels",
     null,
     null,
     null,
-    null
+    "rianne-fijten"
    ],
    "author_profiles": {
+    "anniek-van-hienen": {
+     "openalex_id": "A5164129896",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+     ]
+    },
     "simone-mingels": {
      "openalex_id": "A5119867252",
      "orcid": "0009-0000-9848-2391",
      "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+     ]
+    },
+    "rianne-fijten": {
+     "openalex_id": "A5164100236",
+     "orcid": null,
+     "match": "initials",
      "affiliations": [
       "Maastricht University Medical Centre",
       "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
@@ -4120,16 +4186,28 @@
    ],
    "author_count": 7,
    "group_members": [
-    "simone-mingels"
+    "anniek-van-hienen",
+    "simone-mingels",
+    "rianne-fijten"
    ],
    "member_affiliations": {
+    "anniek-van-hienen": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+    ],
     "simone-mingels": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+    ],
+    "rianne-fijten": [
      "Maastricht University Medical Centre",
      "Department of Radiation Oncology (MAASTRO), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
     ]
    },
    "affiliation_status": {
-    "simone-mingels": "verified"
+    "anniek-van-hienen": "verified",
+    "simone-mingels": "verified",
+    "rianne-fijten": "verified"
    },
    "senior_affiliations": [
     "Maastricht University Medical Centre",
@@ -4137,12 +4215,16 @@
    ],
    "cited_by_count": 0,
    "abstract": null,
-   "verified": false,
-   "counted_members": [],
-   "counted": false,
-   "listed_elsewhere": true,
+   "verified": true,
+   "counted_members": [
+    "anniek-van-hienen",
+    "simone-mingels",
+    "rianne-fijten"
+   ],
+   "counted": true,
+   "listed_elsewhere": false,
    "first_seen": "2026-11-30",
-   "other_group": "Fijten R",
+   "manual": "confirmed",
    "journal_impact": 2.8,
    "journal_h_index": 247
   },
@@ -4156,6 +4238,7 @@
    "type": "article",
    "journal": "Patient Education and Counseling",
    "source_id": "S39041608",
+   "source_type": "journal",
    "biblio": {
     "volume": "155",
     "first_page": "110421",
@@ -4297,9 +4380,10 @@
    "title": "Clinician as Translator: Patient Communication Needs in AI-Supported Shared Decision-Making",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "other",
+   "type": "conference-abstract",
    "journal": "Patient Education and Counseling",
    "source_id": "S39041608",
+   "source_type": "journal",
    "biblio": {
     "volume": "153",
     "first_page": "110040",
@@ -4318,15 +4402,35 @@
    ],
    "author_members": [
     "simone-mingels",
+    "madeline-therrien",
     null,
-    null,
-    null
+    "rianne-fijten"
    ],
    "author_profiles": {
     "simone-mingels": {
      "openalex_id": "A5119867252",
      "orcid": "0009-0000-9848-2391",
      "match": "openalex",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+     ]
+    },
+    "madeline-therrien": {
+     "openalex_id": "A5164049482",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+     ]
+    },
+    "rianne-fijten": {
+     "openalex_id": "A5164100236",
+     "orcid": null,
+     "match": "initials",
      "affiliations": [
       "Maastricht University Medical Centre",
       "Maastro Clinic",
@@ -4342,17 +4446,31 @@
    ],
    "author_count": 4,
    "group_members": [
-    "simone-mingels"
+    "simone-mingels",
+    "madeline-therrien",
+    "rianne-fijten"
    ],
    "member_affiliations": {
     "simone-mingels": [
      "Maastricht University Medical Centre",
      "Maastro Clinic",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+    ],
+    "madeline-therrien": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
+    ],
+    "rianne-fijten": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre +, Maastricht, The Netherlands"
     ]
    },
    "affiliation_status": {
-    "simone-mingels": "verified"
+    "simone-mingels": "verified",
+    "madeline-therrien": "verified",
+    "rianne-fijten": "verified"
    },
    "senior_affiliations": [
     "Maastricht University Medical Centre",
@@ -4363,7 +4481,9 @@
    "abstract": null,
    "verified": true,
    "counted_members": [
-    "simone-mingels"
+    "simone-mingels",
+    "madeline-therrien",
+    "rianne-fijten"
    ],
    "counted": true,
    "listed_elsewhere": false,
@@ -4381,6 +4501,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "37",
     "first_page": "S484",
@@ -4484,6 +4605,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "37",
     "first_page": "S503",
@@ -4581,6 +4703,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.24316750",
    "is_oa": true,
@@ -4687,6 +4810,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "37",
     "first_page": "S465",
@@ -4705,13 +4829,22 @@
     "Leonard Wee"
    ],
    "author_members": [
-    null,
+    "minghua-li",
     null,
     "andre-dekker",
     null,
     "leonard-wee"
    ],
    "author_profiles": {
+    "minghua-li": {
+     "openalex_id": "A5162590563",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastro Clinic",
+      "Department of Clinical Data Science, Maastro Clinic, Maastricht, Netherlands"
+     ]
+    },
     "andre-dekker": {
      "openalex_id": "A5013513157",
      "orcid": "0000-0002-0422-7996",
@@ -4740,10 +4873,15 @@
    ],
    "author_count": 5,
    "group_members": [
+    "minghua-li",
     "andre-dekker",
     "leonard-wee"
    ],
    "member_affiliations": {
+    "minghua-li": [
+     "Maastro Clinic",
+     "Department of Clinical Data Science, Maastro Clinic, Maastricht, Netherlands"
+    ],
     "andre-dekker": [
      "Maastricht University",
      "Clinical Data Science, University of Maastricht, Maastricht, Netherlands"
@@ -4754,6 +4892,7 @@
     ]
    },
    "affiliation_status": {
+    "minghua-li": "verified",
     "andre-dekker": "verified",
     "leonard-wee": "verified"
    },
@@ -4765,6 +4904,7 @@
    "abstract": null,
    "verified": true,
    "counted_members": [
+    "minghua-li",
     "andre-dekker",
     "leonard-wee"
    ],
@@ -4784,6 +4924,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "37",
     "first_page": "S464",
@@ -4806,7 +4947,7 @@
     "J.W. Zhu"
    ],
    "author_members": [
-    null,
+    "meng-zhou",
     null,
     null,
     null,
@@ -4817,6 +4958,15 @@
     null
    ],
    "author_profiles": {
+    "meng-zhou": {
+     "openalex_id": "A5162604593",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University",
+      "Department of Clinical Data Science, Maastricht University, Maastricht, Netherlands"
+     ]
+    },
     "andre-dekker": {
      "openalex_id": "A5013513157",
      "orcid": "0000-0002-0422-7996",
@@ -4849,10 +4999,15 @@
    ],
    "author_count": 9,
    "group_members": [
+    "meng-zhou",
     "andre-dekker",
     "leonard-wee"
    ],
    "member_affiliations": {
+    "meng-zhou": [
+     "Maastricht University",
+     "Department of Clinical Data Science, Maastricht University, Maastricht, Netherlands"
+    ],
     "andre-dekker": [
      "Maastro Clinic",
      "Clinical Data Science, Maastro Clinic, Maastricht, Netherlands"
@@ -4863,6 +5018,7 @@
     ]
    },
    "affiliation_status": {
+    "meng-zhou": "verified",
     "andre-dekker": "verified",
     "leonard-wee": "verified"
    },
@@ -4874,6 +5030,7 @@
    "abstract": null,
    "verified": true,
    "counted_members": [
+    "meng-zhou",
     "andre-dekker",
     "leonard-wee"
    ],
@@ -4893,6 +5050,7 @@
    "type": "article",
    "journal": "JMIR Human Factors",
    "source_id": "S4210199510",
+   "source_type": "journal",
    "biblio": {
     "volume": "13",
     "first_page": "e99117",
@@ -5013,6 +5171,7 @@
    "type": "article",
    "journal": "Supportive Care in Cancer",
    "source_id": "S50055314",
+   "source_type": "journal",
    "biblio": {
     "volume": "34",
     "issue": "12",
@@ -5135,6 +5294,7 @@
    "type": "article",
    "journal": "Frontiers in Applied Mathematics and Statistics",
    "source_id": "S2597085352",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "first_page": "1981705"
@@ -5314,6 +5474,7 @@
    "type": "article",
    "journal": "Journal of Cancer Policy",
    "source_id": "S2764631794",
+   "source_type": "journal",
    "biblio": {
     "volume": "50",
     "first_page": "100834",
@@ -5401,6 +5562,7 @@
    "type": "article",
    "journal": "Learning Health Systems",
    "source_id": "S4210230988",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "issue": "1",
@@ -5492,6 +5654,7 @@
    "type": "article",
    "journal": "European Heart Journal - Digital Health",
    "source_id": "S4210220198",
+   "source_type": "journal",
    "biblio": {
     "volume": "7",
     "issue": "10",
@@ -5796,6 +5959,7 @@
    "type": "article",
    "journal": "PLoS ONE",
    "source_id": "S202381698",
+   "source_type": "journal",
    "biblio": {
     "volume": "21",
     "issue": "11",
@@ -5883,6 +6047,7 @@
    "type": "conference-abstract",
    "journal": "ESMO Real World Data and Digital Oncology",
    "source_id": "S4389157630",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "first_page": "100965",
@@ -6017,6 +6182,7 @@
    "type": "preprint",
    "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
    "source_id": "S4306402567",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.64898/2026.10.24.761586",
    "is_oa": true,
@@ -6142,6 +6308,7 @@
    "type": "article",
    "journal": "Frontiers in Big Data",
    "source_id": "S4210201220",
+   "source_type": "journal",
    "biblio": {
     "volume": "9",
     "first_page": "1910002",
@@ -6217,6 +6384,7 @@
    "type": "article",
    "journal": "European Radiology",
    "source_id": "S4819472",
+   "source_type": "journal",
    "biblio": {},
    "landing_url": "https://doi.org/10.1007/s00330-026-12971-0",
    "is_oa": true,
@@ -6331,6 +6499,7 @@
    "type": "dataset",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.23629826",
    "is_oa": true,
@@ -6453,6 +6622,7 @@
    "type": "dataset",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.23629834",
    "is_oa": true,
@@ -6575,6 +6745,7 @@
    "type": "article",
    "journal": "npj Breast Cancer",
    "source_id": "S4210207747",
+   "source_type": "journal",
    "biblio": {},
    "landing_url": "https://doi.org/10.1038/s41523-026-01068-y",
    "is_oa": true,
@@ -6871,6 +7042,7 @@
    "type": "review",
    "journal": "JMIR AI",
    "source_id": "S4387286577",
+   "source_type": "journal",
    "biblio": {
     "volume": "5",
     "first_page": "e92329",
@@ -7054,6 +7226,7 @@
    "type": "article",
    "journal": "Frontiers in Applied Mathematics and Statistics",
    "source_id": "S2597085352",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "first_page": "1917462"
@@ -7198,6 +7371,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://doi.org/10.2196/preprints.113359",
    "is_oa": false,
@@ -7311,6 +7485,7 @@
    "type": "review",
    "journal": "Medical Oncology",
    "source_id": "S204953464",
+   "source_type": "journal",
    "biblio": {
     "volume": "43",
     "issue": "11",
@@ -7427,6 +7602,7 @@
    "type": "preprint",
    "journal": "medRxiv",
    "source_id": "S3005729997",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.64898/2026.10.01.26364470",
    "is_oa": true,
@@ -7567,6 +7743,7 @@
    "type": "conference-abstract",
    "journal": "Mediastinum",
    "source_id": "S4210216771",
+   "source_type": "journal",
    "biblio": {
     "volume": "10",
     "first_page": "AB025",
@@ -7675,6 +7852,7 @@
    "type": "conference-abstract",
    "journal": "Mediastinum",
    "source_id": "S4210216771",
+   "source_type": "journal",
    "biblio": {
     "volume": "10",
     "first_page": "AB024",
@@ -7783,6 +7961,7 @@
    "type": "article",
    "journal": "The Lancet Digital Health",
    "source_id": "S4210237014",
+   "source_type": "journal",
    "biblio": {
     "first_page": "101056",
     "last_page": "101056"
@@ -7972,6 +8151,7 @@
    "type": "article",
    "journal": "World Journal of Radiology",
    "source_id": "S175033026",
+   "source_type": "journal",
    "biblio": {
     "volume": "18",
     "issue": "9",
@@ -8086,6 +8266,7 @@
    "type": "preprint",
    "journal": "medRxiv",
    "source_id": "S3005729997",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.64898/2026.09.24.26363914",
    "is_oa": true,
@@ -8201,6 +8382,7 @@
    "type": "article",
    "journal": "ESMO Real World Data and Digital Oncology",
    "source_id": "S4389157630",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "first_page": "100764",
@@ -8413,6 +8595,7 @@
    "type": "review",
    "journal": "Clinical and Translational Radiation Oncology",
    "source_id": "S2898297225",
+   "source_type": "journal",
    "biblio": {
     "volume": "62",
     "first_page": "101282",
@@ -8596,6 +8779,7 @@
    "type": "conference-abstract",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
+   "source_type": "journal",
    "biblio": {
     "volume": "126",
     "issue": "1",
@@ -8742,6 +8926,7 @@
    "type": "article",
    "journal": "Physica Medica",
    "source_id": "S138998826",
+   "source_type": "journal",
    "biblio": {
     "volume": "149"
    },
@@ -8825,6 +9010,7 @@
    "type": "article",
    "journal": "Physica Medica",
    "source_id": "S138998826",
+   "source_type": "journal",
    "biblio": {
     "volume": "149"
    },
@@ -8919,6 +9105,7 @@
    "type": "conference-abstract",
    "journal": "International Journal of Particle Therapy",
    "source_id": "S4210219142",
+   "source_type": "journal",
    "biblio": {
     "volume": "21",
     "first_page": "101350",
@@ -9058,6 +9245,7 @@
    "type": "article",
    "journal": "Journal of the American Medical Informatics Association",
    "source_id": "S129839026",
+   "source_type": "journal",
    "biblio": {
     "volume": "33",
     "issue": "10",
@@ -9147,6 +9335,7 @@
    "type": "article",
    "journal": "Next research.",
    "source_id": "S4404663819",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "first_page": "102285",
@@ -9221,6 +9410,7 @@
    "type": "article",
    "journal": "Scientific Reports",
    "source_id": "S196734849",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "1",
@@ -9334,6 +9524,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://osf.io/3px7e",
    "is_oa": true,
@@ -9403,6 +9594,7 @@
    "type": "article",
    "journal": "European Journal of Cancer",
    "source_id": "S16731738",
+   "source_type": "journal",
    "biblio": {
     "volume": "245",
     "first_page": "116933",
@@ -9589,6 +9781,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.21220925",
    "is_oa": true,
@@ -9672,6 +9865,7 @@
    "type": "article",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
+   "source_type": "journal",
    "biblio": {},
    "landing_url": "https://doi.org/10.1016/j.ijrobp.2026.06.3083",
    "is_oa": true,
@@ -9836,6 +10030,7 @@
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "338",
     "first_page": "756",
@@ -9950,6 +10145,7 @@
    "type": "article",
    "journal": "Clinical Nutrition Open Science",
    "source_id": "S4210227373",
+   "source_type": "journal",
    "biblio": {
     "volume": "68",
     "first_page": "100691",
@@ -10042,6 +10238,7 @@
    "type": "article",
    "journal": "Journal of the American Academy of Dermatology",
    "source_id": "S58727509",
+   "source_type": "journal",
    "biblio": {
     "volume": "95",
     "issue": "4",
@@ -10229,6 +10426,7 @@
    "type": "article",
    "journal": "Information Systems Journal",
    "source_id": "S92260147",
+   "source_type": "journal",
    "biblio": {},
    "landing_url": "https://doi.org/10.1111/isj.70049",
    "is_oa": true,
@@ -10315,6 +10513,7 @@
    "type": "article",
    "journal": "Nutrients",
    "source_id": "S110785341",
+   "source_type": "journal",
    "biblio": {
     "volume": "18",
     "issue": "11",
@@ -10416,6 +10615,7 @@
    "type": "article",
    "journal": "iScience",
    "source_id": "S2898358376",
+   "source_type": "journal",
    "biblio": {
     "volume": "29",
     "issue": "6",
@@ -10544,6 +10744,7 @@
    "type": "article",
    "journal": "Frontiers in Rehabilitation Sciences",
    "source_id": "S4210195722",
+   "source_type": "journal",
    "biblio": {
     "volume": "7",
     "first_page": "1844025",
@@ -10664,6 +10865,7 @@
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "336",
     "first_page": "1060",
@@ -10824,6 +11026,7 @@
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "336",
     "first_page": "1277",
@@ -11026,6 +11229,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.20340069",
    "is_oa": true,
@@ -11106,6 +11310,7 @@
    "type": "preprint",
    "journal": "OSF Preprints (OSF Preprints)",
    "source_id": "S4306401127",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://osf.io/4x8q5",
    "is_oa": false,
@@ -11198,6 +11403,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S2310",
@@ -11283,6 +11489,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S2442",
@@ -11371,6 +11578,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S1619",
@@ -11446,6 +11654,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S2986",
@@ -11506,6 +11715,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S3002",
@@ -11602,6 +11812,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S1334",
@@ -11747,6 +11958,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S242",
@@ -11886,6 +12098,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S2451",
@@ -11974,6 +12187,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S655",
@@ -12095,6 +12309,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S2433",
@@ -12217,6 +12432,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "218",
     "first_page": "S1427",
@@ -12308,6 +12524,7 @@
    "type": "conference-paper",
    "journal": "Language Resources and Evaluation Conference (LREC)",
    "source_id": "S7407088301",
+   "source_type": "conference",
    "biblio": {
     "first_page": "82",
     "last_page": "95"
@@ -12389,6 +12606,7 @@
    "type": "article",
    "journal": "European Journal of Surgical Oncology",
    "source_id": "S158473028",
+   "source_type": "journal",
    "biblio": {
     "volume": "52",
     "first_page": "111688",
@@ -12540,6 +12758,7 @@
    "type": "preprint",
    "journal": "arXiv",
    "source_id": "S4306400194",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://arxiv.org/abs/2604.11679",
    "is_oa": true,
@@ -12881,6 +13100,7 @@
    "type": "preprint",
    "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
    "source_id": "S4306402567",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.64898/2026.04.06.716823",
    "is_oa": true,
@@ -12973,6 +13193,7 @@
    "type": "conference-paper",
    "journal": "IEEE International Symposium on Biomedical Imaging (ISBI)",
    "source_id": "S4363605129",
+   "source_type": "conference",
    "biblio": {
     "first_page": "1",
     "last_page": "4"
@@ -13078,6 +13299,7 @@
    "type": "article",
    "journal": "Frontiers in Immunology",
    "source_id": "S2595292759",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "first_page": "1793039",
@@ -13216,6 +13438,7 @@
    "type": "article",
    "journal": "ResearchEquals",
    "source_id": "S4363607032",
+   "source_type": "journal",
    "biblio": {},
    "landing_url": "https://doi.org/10.53962/tpjy-bs2a",
    "is_oa": false,
@@ -13281,6 +13504,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://doi.org/10.2196/preprints.96200",
    "is_oa": false,
@@ -13365,6 +13589,7 @@
    "type": "review",
    "journal": "AI & Society",
    "source_id": "S4210190517",
+   "source_type": "journal",
    "biblio": {
     "volume": "41",
     "issue": "7",
@@ -13460,6 +13685,7 @@
    "type": "preprint",
    "journal": "arXiv",
    "source_id": "S4306400194",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://arxiv.org/abs/2603.24633",
    "is_oa": true,
@@ -13581,6 +13807,7 @@
    "type": "other",
    "journal": "Research Publications (Maastricht University)",
    "source_id": "S4306402616",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://cris.maastrichtuniversity.nl/en/publications/602da7ee-4c28-4dab-abaf-463e243bdce2",
    "is_oa": true,
@@ -13656,6 +13883,7 @@
    "type": "article",
    "journal": "Journal of Medical Internet Research",
    "source_id": "S17147534",
+   "source_type": "journal",
    "biblio": {
     "volume": "28",
     "first_page": "e95090",
@@ -13719,6 +13947,7 @@
    "type": "conference-abstract",
    "journal": "ESMO Open",
    "source_id": "S4210217024",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "first_page": "106431",
@@ -13826,6 +14055,7 @@
    "type": "article",
    "journal": "Nature Communications",
    "source_id": "S64187185",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "issue": "1",
@@ -14135,6 +14365,7 @@
    "type": "article",
    "journal": "Digestive Diseases and Sciences",
    "source_id": "S194656152",
+   "source_type": "journal",
    "biblio": {
     "volume": "71",
     "issue": "8",
@@ -14166,7 +14397,7 @@
     null,
     null,
     "manon-cloots",
-    null,
+    "jiaxu-zhang",
     null,
     null,
     null,
@@ -14198,6 +14429,15 @@
       "Maastricht University",
       "Department of Gastroenterology-Hepatology, Maastricht University Medical Centre, Maastricht, The Netherlands",
       "Institute for Nutrition and Translational Research in Metabolism (NUTRIM), Maastricht University, Maastricht, The Netherlands"
+     ]
+    },
+    "jiaxu-zhang": {
+     "openalex_id": null,
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (MAASTRO), GROW-School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands"
      ]
     },
     "andre-dekker": {
@@ -14237,6 +14477,7 @@
    "author_count": 13,
    "group_members": [
     "yomi-okegunna",
+    "jiaxu-zhang",
     "andre-dekker",
     "rianne-fijten"
    ],
@@ -14247,6 +14488,10 @@
      "Department of Gastroenterology-Hepatology, Maastricht University Medical Centre, Maastricht, The Netherlands. yomi.okegunna@maastrichtuniversity.nl",
      "Department of Radiation Oncology (MAASTRO), GROW-School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands. yomi.okegunna@maastrichtuniversity.nl",
      "Maastricht University, Universiteitssingel 50 | UNS50, 6229 ER, Maastricht, The Netherlands. yomi.okegunna@maastrichtuniversity.nl"
+    ],
+    "jiaxu-zhang": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (MAASTRO), GROW-School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands"
     ],
     "andre-dekker": [
      "Maastricht University Medical Centre",
@@ -14259,6 +14504,7 @@
    },
    "affiliation_status": {
     "yomi-okegunna": "verified",
+    "jiaxu-zhang": "verified",
     "andre-dekker": "verified",
     "rianne-fijten": "verified"
    },
@@ -14271,6 +14517,7 @@
    "verified": true,
    "counted_members": [
     "yomi-okegunna",
+    "jiaxu-zhang",
     "andre-dekker",
     "rianne-fijten"
    ],
@@ -14290,6 +14537,7 @@
    "type": "article",
    "journal": "JMIR Medical Education",
    "source_id": "S4210212741",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "first_page": "e85228",
@@ -14517,6 +14765,7 @@
    "type": "review",
    "journal": "Seizure",
    "source_id": "S45493217",
+   "source_type": "journal",
    "biblio": {
     "volume": "137",
     "first_page": "121",
@@ -14662,6 +14911,7 @@
    "type": "article",
    "journal": "PEC Innovation",
    "source_id": "S4210173023",
+   "source_type": "journal",
    "biblio": {
     "volume": "8",
     "first_page": "100468",
@@ -14784,6 +15034,7 @@
    "type": "article",
    "journal": "Frontiers in Immunology",
    "source_id": "S2595292759",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "first_page": "1787518",
@@ -14925,6 +15176,7 @@
    "type": "article",
    "journal": "Diagnostics",
    "source_id": "S4210172076",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "5",
@@ -15081,6 +15333,7 @@
    "type": "article",
    "journal": "International Journal of Epidemiology",
    "source_id": "S13389975",
+   "source_type": "journal",
    "biblio": {
     "volume": "55",
     "issue": "2",
@@ -15434,6 +15687,7 @@
    "type": "conference-abstract",
    "journal": "Clinical Cancer Research",
    "source_id": "S183149254",
+   "source_type": "journal",
    "biblio": {
     "volume": "32",
     "issue": "4_Supplement",
@@ -15476,7 +15730,7 @@
     null,
     null,
     null,
-    null,
+    "prabash-darshanapriya-galgane-banduge",
     "ananya-choudhury",
     null,
     null,
@@ -15498,6 +15752,15 @@
     null
    ],
    "author_profiles": {
+    "prabash-darshanapriya-galgane-banduge": {
+     "openalex_id": "A5107264932",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University",
+      "5Clinical Data Science, Maastricht University, Maastricht, NETHERLANDS"
+     ]
+    },
     "ananya-choudhury": {
      "openalex_id": "A5024986698",
      "orcid": "0000-0001-9847-8165",
@@ -15563,11 +15826,16 @@
    ],
    "author_count": 24,
    "group_members": [
+    "prabash-darshanapriya-galgane-banduge",
     "ananya-choudhury",
     "varsha-gouthamchand",
     "luis-sanchez-gomez"
    ],
    "member_affiliations": {
+    "prabash-darshanapriya-galgane-banduge": [
+     "Maastricht University",
+     "5Clinical Data Science, Maastricht University, Maastricht, NETHERLANDS"
+    ],
     "ananya-choudhury": [
      "Maastricht University",
      "5Clinical Data Science, Maastricht University, Maastricht, NETHERLANDS"
@@ -15581,6 +15849,7 @@
     ]
    },
    "affiliation_status": {
+    "prabash-darshanapriya-galgane-banduge": "verified",
     "ananya-choudhury": "verified",
     "varsha-gouthamchand": "verified",
     "luis-sanchez-gomez": "verified"
@@ -15593,6 +15862,7 @@
    "abstract": "Background Despite early detection and treatment, ∼30% of early-stage HR+ HER2− breast cancer (BC) patients relapse. Rebiopsy at recurrence is recommended by international guidelines when feasible, as it informs optimal treatment selection. Molecular profiling of metastatic sites is essential to reassess HER2 status and detect actionable genomic alterations such as BRCA1/2, PIK3CA, and AKT1, guiding sequencing of therapies in the metastatic setting. The DIGICORE consortium enables detailed cancer phenotyping and quality of care assessment through automated near real-time data extraction. Here, we report real-world data from HR+ HER2- mBC patients treated at five European DIGICORE centres. Methods Cohorts of HR+ (ER ≥ 10%) HER2- mBC diagnosed between 2018 and 2023 were identified at each centre. Clinical data structured to the OMOP common data model and aligned to key oncological variables in the Minimal Essential Description of Cancer framework (DIGICORE) were automatically extracted. Data were analysed using the Vantage6 federation platform (IKNL, Netherlands) via Medical Data Works (Netherlands). Subcohorts were defined by disease history (de novo vs recurrent mBC) and HER2 status (HER2-low vs HER2-zero). Only anonymous, aggregate results were shared across centres, preserving privacy. Results A total of 1175 HR+HER2- mBC patients were identified. Due to ongoing curation, analyses focus on 529 patients with deep phenotypic data. Of these patients, 33.3% were de novo metastatic (60.2% HER2-low, 33.0% HER2-zero, and 6.8% undetailed HER2-) and 66.7% were a relapse of a previous early-stage BC (62.9% HER2-low, 36.0% HER2-zero, and 1.1% undetailed HER2-). Of the latter, 78.5% of patients were rebiopsied at relapse, of which 8.1% were HER2-positive at the early stage. Amongst patients who underwent genomic testing, 16.1% carried a germline BRCA1 or BRCA2 mutation, while 50%, 4.2%, and 4.2% carried a somatic PIK3CA, AKT1 or ERBB2 mutation, respectively. Among 320 patients with known metastatic sites, 32.5% had bone-only and 67.5% visceral metastases. Conclusions This federated network enables real-world analysis of phenotypic, genotypic, and care variables for patients with HR+ HER2- mBC. Improvement of data capture and curation, as well as addition of treatment patterns to the analysis, is ongoing. Notably, 8.1% of HER2- mBC are a relapse of HER2+ early BC, highlighting the need for rebiopsy. More than half of patients could benefit from therapy targeting an actionable gene mutation. Citation Format: S. Theophanous, L. Revie, O. Bouissou, F. Duhoux, P. Galgane Banduge, A. Choudhury, A. Collard, W. Hai Deng, G. Hall, R. Foppen, V. Gouthamchand, I. Kaczmarczyk, E. Krasniqi, L. Licata, A. Lobo Gomes, L. Sanchez Gomez, A. van Maanen, G. Podevijn, E. Ross, J. Thonnard, A. Thomas, C. Twelves, X. Fernandez, C. Van Marcke. Disease natural history and care quality assessment of hormone receptor positive / human epidermal growth factor receptor 2 negative metastatic breast cancer (HR+/HER2- mBC) - an international multicentric study [abstract]. In: Proceedings of the San Antonio Breast Cancer Symposium 2025; 2025 Dec 9-12; San Antonio, TX. Philadelphia (PA): AACR; Clin Cancer Res 2026;32(4 Suppl):Abstract nr PS1-12-19.",
    "verified": true,
    "counted_members": [
+    "prabash-darshanapriya-galgane-banduge",
     "ananya-choudhury",
     "varsha-gouthamchand",
     "luis-sanchez-gomez"
@@ -15613,6 +15883,7 @@
    "type": "review",
    "journal": "Physics in Medicine and Biology",
    "source_id": "S20241394",
+   "source_type": "journal",
    "biblio": {
     "volume": "71",
     "issue": "3",
@@ -15708,6 +15979,7 @@
    "type": "software",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.18431455",
    "is_oa": true,
@@ -15776,6 +16048,7 @@
    "type": "software",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://github.com/MaastrichtU-CDS/omop-converter/",
    "is_oa": true,
@@ -15906,6 +16179,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.18495622",
    "is_oa": true,
@@ -15990,6 +16264,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.18259274",
    "is_oa": true,
@@ -16058,6 +16333,7 @@
    "type": "article",
    "journal": "Journal of Imaging Informatics in Medicine",
    "source_id": "S62275304",
+   "source_type": "journal",
    "biblio": {
     "volume": "39",
     "issue": "5",
@@ -16252,6 +16528,7 @@
    "type": "article",
    "journal": "Cancer Letters",
    "source_id": "S106234763",
+   "source_type": "journal",
    "biblio": {
     "volume": "640",
     "first_page": "218229",
@@ -16405,6 +16682,7 @@
    "type": "article",
    "journal": "Cancer Treatment and Research Communications",
    "source_id": "S4210186504",
+   "source_type": "journal",
    "biblio": {
     "volume": "48",
     "first_page": "101273",
@@ -16501,6 +16779,7 @@
    "type": "article",
    "journal": "Open Science Framework",
    "source_id": "S7407050956",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.17605/osf.io/4x8q5",
    "is_oa": true,
@@ -16593,6 +16872,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://osf.io/e8whs",
    "is_oa": true,
@@ -16652,6 +16932,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://osf.io/5xmtd",
    "is_oa": true,
@@ -16711,6 +16992,7 @@
    "type": "article",
    "journal": "EJC Skin Cancer",
    "source_id": "S4387288999",
+   "source_type": "journal",
    "biblio": {
     "volume": "4",
     "first_page": "100845",
@@ -16801,6 +17083,7 @@
    "type": "conference-paper",
    "journal": "Hawaii International Conference on System Sciences (HICSS)",
    "source_id": "S4210195248",
+   "source_type": "conference",
    "biblio": {},
    "landing_url": "https://doi.org/10.24251/hicss.2026.413",
    "is_oa": true,
@@ -16880,6 +17163,7 @@
    "type": "preprint",
    "journal": "SSRN Electronic Journal",
    "source_id": "S4210172589",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.2139/ssrn.6221484",
    "is_oa": true,
@@ -16996,6 +17280,7 @@
    "type": "article",
    "journal": "BJR|Artificial Intelligence",
    "source_id": "S5407040186",
+   "source_type": "journal",
    "biblio": {
     "volume": "3",
     "issue": "1",
@@ -17109,6 +17394,7 @@
    "type": "article",
    "journal": "BMJ Open",
    "source_id": "S79054089",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "1",
@@ -17258,6 +17544,7 @@
    "type": "article",
    "journal": "JCO Clinical Cancer Informatics",
    "source_id": "S4210181501",
+   "source_type": "journal",
    "biblio": {
     "volume": "10",
     "issue": "1",
@@ -17464,6 +17751,7 @@
    "type": "article",
    "journal": "Computers in Biology and Medicine",
    "source_id": "S44278595",
+   "source_type": "journal",
    "biblio": {
     "volume": "201",
     "first_page": "111438",
@@ -17610,6 +17898,7 @@
    "type": "article",
    "journal": "Advances in Radiation Oncology",
    "source_id": "S2765008485",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "issue": "4",
@@ -17742,6 +18031,7 @@
    "type": "review",
    "journal": "The Lancet Oncology",
    "source_id": "S116900674",
+   "source_type": "journal",
    "biblio": {
     "volume": "27",
     "issue": "1",
@@ -18098,6 +18388,7 @@
    "type": "article",
    "journal": "Journal of Medical Internet Research",
    "source_id": "S17147534",
+   "source_type": "journal",
    "biblio": {
     "volume": "27",
     "first_page": "e89205",
@@ -18158,6 +18449,7 @@
    "type": "article",
    "journal": "Journal of Clinical Medicine",
    "source_id": "S2737969411",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "24",
@@ -18259,6 +18551,7 @@
    "type": "article",
    "journal": "Discover Oncology",
    "source_id": "S4210213696",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "issue": "1",
@@ -18411,6 +18704,7 @@
    "type": "article",
    "journal": "Journal for ImmunoTherapy of Cancer",
    "source_id": "S2754803477",
+   "source_type": "journal",
    "biblio": {
     "volume": "13",
     "issue": "12",
@@ -18586,6 +18880,7 @@
    "type": "article",
    "journal": "Scientific Reports",
    "source_id": "S196734849",
+   "source_type": "journal",
    "biblio": {
     "volume": "15",
     "issue": "1",
@@ -18705,6 +19000,7 @@
    "type": "article",
    "journal": "Computerized Medical Imaging and Graphics",
    "source_id": "S198823948",
+   "source_type": "journal",
    "biblio": {
     "volume": "126",
     "first_page": "102663",
@@ -18902,6 +19198,7 @@
    "type": "article",
    "journal": "Cancer Immunology Immunotherapy",
    "source_id": "S203303425",
+   "source_type": "journal",
    "biblio": {
     "volume": "74",
     "issue": "12",
@@ -19067,6 +19364,7 @@
    "type": "review",
    "journal": "Insights into Imaging",
    "source_id": "S44632665",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "1",
@@ -19235,6 +19533,7 @@
    "type": "article",
    "journal": "Nutrients",
    "source_id": "S110785341",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "issue": "21",
@@ -19347,6 +19646,7 @@
    "type": "article",
    "journal": "European Radiology",
    "source_id": "S4819472",
+   "source_type": "journal",
    "biblio": {
     "volume": "36",
     "issue": "4",
@@ -19545,6 +19845,7 @@
    "type": "article",
    "journal": "Frontiers in Digital Health",
    "source_id": "S4210170686",
+   "source_type": "journal",
    "biblio": {
     "volume": "7",
     "first_page": "1629413",
@@ -19730,6 +20031,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://doi.org/10.2196/preprints.85870",
    "is_oa": true,
@@ -19861,6 +20163,7 @@
    "type": "article",
    "journal": "EClinicalMedicine",
    "source_id": "S2898347799",
+   "source_type": "journal",
    "biblio": {
     "volume": "89",
     "first_page": "103551",
@@ -20025,6 +20328,7 @@
    "type": "conference-paper",
    "journal": "Research Publications (Maastricht University)",
    "source_id": "S4306402616",
+   "source_type": "repository",
    "biblio": {
     "volume": "52",
     "issue": "10"
@@ -20119,6 +20423,7 @@
    "type": "article",
    "journal": "Journal of Cachexia Sarcopenia and Muscle",
    "source_id": "S173726759",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "5",
@@ -20237,6 +20542,7 @@
    "type": "article",
    "journal": "Progress in Artificial Intelligence",
    "source_id": "S2480581173",
+   "source_type": "journal",
    "biblio": {
     "volume": "15",
     "issue": "2",
@@ -20382,6 +20688,7 @@
    "type": "article",
    "journal": "British Journal of Radiology",
    "source_id": "S142542876",
+   "source_type": "journal",
    "biblio": {
     "volume": "99",
     "issue": "1177",
@@ -20540,6 +20847,7 @@
    "type": "book-chapter",
    "journal": "CRC Press eBooks",
    "source_id": "S4306463075",
+   "source_type": "ebook platform",
    "biblio": {
     "first_page": "157",
     "last_page": "170"
@@ -20617,6 +20925,7 @@
    "type": "article",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "212",
     "first_page": "111134",
@@ -20759,6 +21068,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "36",
     "first_page": "S271",
@@ -20777,13 +21087,22 @@
     "Peiyu Qiu"
    ],
    "author_members": [
-    null,
+    "en-hu",
     "leonard-wee",
     "andre-dekker",
     null,
     null
    ],
    "author_profiles": {
+    "en-hu": {
+     "openalex_id": null,
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastro Clinic",
+      "Department of Radiotherapy, Maastro Clinic, Maastricht, Netherlands"
+     ]
+    },
     "leonard-wee": {
      "openalex_id": "A5004688031",
      "orcid": "0000-0003-1612-9055",
@@ -20812,10 +21131,15 @@
    ],
    "author_count": 5,
    "group_members": [
+    "en-hu",
     "leonard-wee",
     "andre-dekker"
    ],
    "member_affiliations": {
+    "en-hu": [
+     "Maastro Clinic",
+     "Department of Radiotherapy, Maastro Clinic, Maastricht, Netherlands"
+    ],
     "leonard-wee": [
      "Maastro Clinic",
      "Department of Radiotherapy, Maastro Clinic, Maastricht, Netherlands"
@@ -20826,6 +21150,7 @@
     ]
    },
    "affiliation_status": {
+    "en-hu": "verified",
     "leonard-wee": "verified",
     "andre-dekker": "verified"
    },
@@ -20837,6 +21162,7 @@
    "abstract": null,
    "verified": true,
    "counted_members": [
+    "en-hu",
     "leonard-wee",
     "andre-dekker"
    ],
@@ -20856,6 +21182,7 @@
    "type": "review",
    "journal": "Cancers",
    "source_id": "S168415115",
+   "source_type": "journal",
    "biblio": {
     "volume": "17",
     "issue": "16",
@@ -20981,6 +21308,7 @@
    "type": "article",
    "journal": "JMIR Research Protocols",
    "source_id": "S2739058702",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "first_page": "e66068",
@@ -21132,6 +21460,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://osf.io/z64qb",
    "is_oa": true,
@@ -21194,6 +21523,7 @@
    "type": "article",
    "journal": "Medical Physics",
    "source_id": "S95522064",
+   "source_type": "journal",
    "biblio": {
     "volume": "52",
     "issue": "8",
@@ -21335,6 +21665,7 @@
    "type": "article",
    "journal": "Journal of Healthcare Informatics Research",
    "source_id": "S4210196546",
+   "source_type": "journal",
    "biblio": {
     "volume": "9",
     "issue": "4",
@@ -21488,6 +21819,7 @@
    "type": "article",
    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.5281/zenodo.22206390",
    "is_oa": true,
@@ -21581,6 +21913,7 @@
    "type": "review",
    "journal": "BMC Health Services Research",
    "source_id": "S12898181",
+   "source_type": "journal",
    "biblio": {
     "volume": "25",
     "issue": "1",
@@ -21667,6 +22000,7 @@
    "type": "article",
    "journal": "Complex & Intelligent Systems",
    "source_id": "S3035462843",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "issue": "9",
@@ -21773,6 +22107,7 @@
    "type": "review",
    "journal": "The Breast",
    "source_id": "S181123643",
+   "source_type": "journal",
    "biblio": {
     "volume": "83",
     "first_page": "104537",
@@ -21878,6 +22213,7 @@
    "type": "article",
    "journal": "Frontiers in Nuclear Medicine",
    "source_id": "S4210199274",
+   "source_type": "journal",
    "biblio": {
     "volume": "5",
     "first_page": "1611823",
@@ -22013,6 +22349,7 @@
    "type": "article",
    "journal": "Diagnostic and Prognostic Research",
    "source_id": "S4210227620",
+   "source_type": "journal",
    "biblio": {
     "volume": "9",
     "issue": "1",
@@ -22116,6 +22453,7 @@
    "type": "article",
    "journal": "European Journal of Heart Failure",
    "source_id": "S87609158",
+   "source_type": "journal",
    "biblio": {
     "volume": "27",
     "issue": "8",
@@ -22222,6 +22560,7 @@
    "type": "article",
    "journal": "CardioVascular and Interventional Radiology",
    "source_id": "S170712534",
+   "source_type": "journal",
    "biblio": {
     "volume": "48",
     "issue": "8",
@@ -22408,6 +22747,7 @@
    "type": "article",
    "journal": "Ethics and Information Technology",
    "source_id": "S13096939",
+   "source_type": "journal",
    "biblio": {
     "volume": "27",
     "issue": "3",
@@ -22556,6 +22896,7 @@
    "type": "article",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
+   "source_type": "journal",
    "biblio": {
     "volume": "123",
     "issue": "5",
@@ -22741,6 +23082,7 @@
    "type": "article",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "36",
     "issue": "10",
@@ -22933,6 +23275,7 @@
    "type": "article",
    "journal": "Technical Innovations & Patient Support in Radiation Oncology",
    "source_id": "S2898444622",
+   "source_type": "journal",
    "biblio": {
     "volume": "34",
     "first_page": "100319",
@@ -23022,6 +23365,7 @@
    "type": "preprint",
    "journal": "arXiv",
    "source_id": "S4306400194",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://arxiv.org/abs/2505.12344",
    "is_oa": true,
@@ -23142,6 +23486,7 @@
    "type": "review",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "327",
     "first_page": "390",
@@ -23304,6 +23649,7 @@
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "327",
     "first_page": "258",
@@ -23450,6 +23796,7 @@
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
    "source_id": "S4210179765",
+   "source_type": "book series",
    "biblio": {
     "volume": "327",
     "first_page": "591",
@@ -23591,6 +23938,7 @@
    "type": "article",
    "journal": "The Lancet Digital Health",
    "source_id": "S4210237014",
+   "source_type": "journal",
    "biblio": {
     "volume": "7",
     "issue": "6",
@@ -23795,6 +24143,7 @@
    "type": "conference-paper",
    "journal": "Research Publications (Maastricht University)",
    "source_id": "S4306402616",
+   "source_type": "repository",
    "biblio": {
     "volume": "206"
    },
@@ -23962,6 +24311,7 @@
    "type": "conference-paper",
    "journal": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
    "source_id": "S4306400420",
+   "source_type": "repository",
    "biblio": {
     "volume": "206"
    },
@@ -24179,6 +24529,7 @@
    "type": "conference-abstract",
    "journal": "Gastroenterology",
    "source_id": "S143352558",
+   "source_type": "journal",
    "biblio": {
     "volume": "169",
     "issue": "1",
@@ -24321,6 +24672,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2354",
@@ -24395,6 +24747,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S1033",
@@ -24564,6 +24917,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2479",
@@ -24661,6 +25015,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2380",
@@ -24763,6 +25118,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S594",
@@ -24851,6 +25207,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2546",
@@ -25025,6 +25382,7 @@
    "type": "conference-abstract",
    "journal": "Clinical and Translational Radiation Oncology",
    "source_id": "S2898297225",
+   "source_type": "journal",
    "biblio": {
     "volume": "59",
     "first_page": "101163",
@@ -25147,6 +25505,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S131",
@@ -25210,6 +25569,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2528",
@@ -25302,6 +25662,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "206",
     "first_page": "S2393",
@@ -25425,6 +25786,7 @@
    "type": "preprint",
    "journal": "medRxiv",
    "source_id": "S3005729997",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.1101/2025.04.26.25326466",
    "is_oa": true,
@@ -25555,6 +25917,7 @@
    "type": "conference-abstract",
    "journal": "Cancer Research",
    "source_id": "S168522863",
+   "source_type": "journal",
    "biblio": {
     "volume": "85",
     "issue": "8_Supplement_1",
@@ -25652,6 +26015,7 @@
    "type": "article",
    "journal": "Journal of Medical Internet Research",
    "source_id": "S17147534",
+   "source_type": "journal",
    "biblio": {
     "volume": "27",
     "first_page": "e66616",
@@ -25746,6 +26110,7 @@
    "type": "article",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "207",
     "first_page": "110874",
@@ -25936,6 +26301,7 @@
    "type": "article",
    "journal": "Cancer Medicine",
    "source_id": "S2754843627",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "8",
@@ -26029,6 +26395,7 @@
    "type": "article",
    "journal": "Journal of Applied Clinical Medical Physics",
    "source_id": "S29972171",
+   "source_type": "journal",
    "biblio": {
     "volume": "26",
     "issue": "6",
@@ -26134,6 +26501,7 @@
    "type": "article",
    "journal": "Physics in Medicine and Biology",
    "source_id": "S20241394",
+   "source_type": "journal",
    "biblio": {
     "volume": "70",
     "issue": "7",
@@ -26271,6 +26639,7 @@
    "type": "article",
    "journal": "Biomedical Signal Processing and Control",
    "source_id": "S8427965",
+   "source_type": "journal",
    "biblio": {
     "volume": "107",
     "first_page": "107793",
@@ -26422,6 +26791,7 @@
    "type": "conference-abstract",
    "journal": "Journal of Thoracic Oncology",
    "source_id": "S90745127",
+   "source_type": "journal",
    "biblio": {
     "volume": "20",
     "issue": "3",
@@ -26532,6 +26902,7 @@
    "type": "article",
    "journal": "Journal for ImmunoTherapy of Cancer",
    "source_id": "S2754803477",
+   "source_type": "journal",
    "biblio": {
     "volume": "13",
     "issue": "3",
@@ -26691,6 +27062,7 @@
    "type": "article",
    "journal": "ESMO Open",
    "source_id": "S4210217024",
+   "source_type": "journal",
    "biblio": {
     "volume": "10",
     "issue": "3",
@@ -26796,6 +27168,7 @@
    "type": "preprint",
    "journal": "medRxiv",
    "source_id": "S3005729997",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.1101/2025.02.22.25321981",
    "is_oa": true,
@@ -26836,7 +27209,7 @@
     "anne-lore-bynens",
     null,
     null,
-    null,
+    "prabash-darshanapriya-galgane-banduge",
     "aiara-lobo-gomes",
     null,
     null,
@@ -26854,6 +27227,15 @@
      "affiliations": [
       "Maastricht University Medical Centre",
       "Clinical data science, Maastricht University Medical Center, Maastricht, Netherlands"
+     ]
+    },
+    "prabash-darshanapriya-galgane-banduge": {
+     "openalex_id": "A5107264932",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (Maastro), Maastricht University Medical Center, Maastricht, Netherlands"
      ]
     },
     "aiara-lobo-gomes": {
@@ -26906,6 +27288,7 @@
    "author_count": 20,
    "group_members": [
     "anne-lore-bynens",
+    "prabash-darshanapriya-galgane-banduge",
     "aiara-lobo-gomes",
     "luis-sanchez-gomez",
     "ivan-zhovannik"
@@ -26914,6 +27297,10 @@
     "anne-lore-bynens": [
      "Maastricht University Medical Centre",
      "Clinical data science, Maastricht University Medical Center, Maastricht, Netherlands"
+    ],
+    "prabash-darshanapriya-galgane-banduge": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (Maastro), Maastricht University Medical Center, Maastricht, Netherlands"
     ],
     "aiara-lobo-gomes": [
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht, Netherlands"
@@ -26927,6 +27314,7 @@
    },
    "affiliation_status": {
     "anne-lore-bynens": "verified",
+    "prabash-darshanapriya-galgane-banduge": "verified",
     "aiara-lobo-gomes": "verified",
     "luis-sanchez-gomez": "verified",
     "ivan-zhovannik": "verified"
@@ -26956,6 +27344,7 @@
    "type": "article",
    "journal": "BMC Neurology",
    "source_id": "S120289491",
+   "source_type": "journal",
    "biblio": {
     "volume": "25",
     "issue": "1",
@@ -27157,6 +27546,7 @@
    "type": "article",
    "journal": "JMIR Formative Research",
    "source_id": "S4210234749",
+   "source_type": "journal",
    "biblio": {
     "volume": "9",
     "first_page": "e60095",
@@ -27253,6 +27643,7 @@
    "type": "article",
    "journal": "JMIR AI",
    "source_id": "S4387286577",
+   "source_type": "journal",
    "biblio": {
     "volume": "4",
     "first_page": "e60847",
@@ -27451,6 +27842,7 @@
    "type": "conference-abstract",
    "journal": "The Breast",
    "source_id": "S181123643",
+   "source_type": "journal",
    "biblio": {
     "volume": "80",
     "first_page": "104247",
@@ -27575,6 +27967,7 @@
    "type": "conference-abstract",
    "journal": "International Journal of Gynecological Cancer",
    "source_id": "S41026820",
+   "source_type": "journal",
    "biblio": {
     "volume": "35",
     "issue": "2",
@@ -27668,6 +28061,7 @@
    "type": "article",
    "journal": "Cancer Medicine",
    "source_id": "S2754843627",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "3",
@@ -27777,6 +28171,7 @@
    "type": "preprint",
    "journal": "OSF Preprints (OSF Preprints)",
    "source_id": "S4306401127",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.31219/osf.io/7skmc_v2",
    "is_oa": true,
@@ -27853,6 +28248,7 @@
    "type": "preprint",
    "journal": "medRxiv",
    "source_id": "S3005729997",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.1101/2025.01.29.25321214",
    "is_oa": true,
@@ -28091,6 +28487,7 @@
    "type": "article",
    "journal": "Radiation Oncology",
    "source_id": "S42123126",
+   "source_type": "journal",
    "biblio": {
     "volume": "20",
     "issue": "1",
@@ -28234,6 +28631,7 @@
    "type": "article",
    "journal": "Philosophy & Technology",
    "source_id": "S23735784",
+   "source_type": "journal",
    "biblio": {
     "volume": "38",
     "issue": "1",
@@ -28312,6 +28710,7 @@
    "type": "article",
    "journal": "Expert Systems with Applications",
    "source_id": "S13144211",
+   "source_type": "journal",
    "biblio": {
     "volume": "269",
     "first_page": "126364",
@@ -28471,6 +28870,7 @@
    "type": "conference-paper",
    "journal": "CEUR Workshop Proceedings",
    "source_id": "S4210204615",
+   "source_type": "conference",
    "biblio": {
     "first_page": "204",
     "last_page": "206"
@@ -28588,6 +28988,7 @@
    "type": "dissertation",
    "journal": "Research Publications (Maastricht University)",
    "source_id": "S4306402616",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.26481/dis.20250915ac",
    "is_oa": true,
@@ -28656,6 +29057,7 @@
    "type": "review",
    "journal": "BJR|Artificial Intelligence",
    "source_id": "S5407040186",
+   "source_type": "journal",
    "biblio": {
     "volume": "2",
     "issue": "1",
@@ -28835,6 +29237,7 @@
    "type": "conference-abstract",
    "journal": "Journal of Crohn s and Colitis",
    "source_id": "S2735960814",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "Supplement_1",
@@ -29018,6 +29421,7 @@
    "type": "conference-abstract",
    "journal": "Journal of Crohn s and Colitis",
    "source_id": "S2735960814",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "Supplement_1",
@@ -29044,9 +29448,9 @@
    ],
    "author_members": [
     "yomi-okegunna",
-    null,
+    "maija-utriainen",
     "manon-cloots",
-    null,
+    "jiaxu-zhang",
     null,
     null,
     null,
@@ -29066,6 +29470,16 @@
       "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- Department of Gastroenterology-Hepatology- NUTRIM- Maastricht University Medical Centre , Maastricht, The Netherlands"
      ]
     },
+    "maija-utriainen": {
+     "openalex_id": "A5019337231",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands , Maastricht, The Netherlands"
+     ]
+    },
     "manon-cloots": {
      "openalex_id": "A5115984648",
      "orcid": "0000-0002-7224-7198",
@@ -29074,6 +29488,16 @@
       "Maastricht University Medical Centre",
       "Maastricht University",
       "Maastricht University, 1 Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands 2 Department of Gastroenterology-Hepatology- NUTRIM- Maastricht University Medical Ce , Maastricht, The Netherlands"
+     ]
+    },
+    "jiaxu-zhang": {
+     "openalex_id": null,
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands , Maastricht, The Netherlands"
      ]
     },
     "andre-dekker": {
@@ -29112,7 +29536,9 @@
    "author_count": 11,
    "group_members": [
     "yomi-okegunna",
+    "maija-utriainen",
     "manon-cloots",
+    "jiaxu-zhang",
     "andre-dekker",
     "rianne-fijten"
    ],
@@ -29122,10 +29548,20 @@
      "Maastricht University",
      "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- Department of Gastroenterology-Hepatology- NUTRIM- Maastricht University Medical Centre , Maastricht, The Netherlands"
     ],
+    "maija-utriainen": [
+     "Maastricht University Medical Centre",
+     "Maastricht University",
+     "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands , Maastricht, The Netherlands"
+    ],
     "manon-cloots": [
      "Maastricht University Medical Centre",
      "Maastricht University",
      "Maastricht University, 1 Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands 2 Department of Gastroenterology-Hepatology- NUTRIM- Maastricht University Medical Ce , Maastricht, The Netherlands"
+    ],
+    "jiaxu-zhang": [
+     "Maastricht University Medical Centre",
+     "Maastricht University",
+     "Maastricht University, Department of Radiation Oncology MAASTRO- GROW-School for Oncology and Developmental Biology- Maastricht University Medical Centre+- Maastricht- The Netherlands , Maastricht, The Netherlands"
     ],
     "andre-dekker": [
      "Maastricht University Medical Centre",
@@ -29139,7 +29575,9 @@
    },
    "affiliation_status": {
     "yomi-okegunna": "verified",
+    "maija-utriainen": "verified",
     "manon-cloots": "verified",
+    "jiaxu-zhang": "verified",
     "andre-dekker": "verified",
     "rianne-fijten": "verified"
    },
@@ -29152,7 +29590,9 @@
    "verified": true,
    "counted_members": [
     "yomi-okegunna",
+    "maija-utriainen",
     "manon-cloots",
+    "jiaxu-zhang",
     "andre-dekker",
     "rianne-fijten"
    ],
@@ -29172,6 +29612,7 @@
    "type": "conference-abstract",
    "journal": "Journal of Crohn s and Colitis",
    "source_id": "S2735960814",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "Supplement_1",
@@ -29308,6 +29749,7 @@
    "type": "conference-abstract",
    "journal": "Journal of Cancer Policy",
    "source_id": "S2764631794",
+   "source_type": "journal",
    "biblio": {
     "volume": "43",
     "first_page": "100537",
@@ -29463,6 +29905,7 @@
    "type": "article",
    "journal": "JCO Clinical Cancer Informatics",
    "source_id": "S4210181501",
+   "source_type": "journal",
    "biblio": {
     "volume": "8",
     "issue": "8",
@@ -29570,6 +30013,7 @@
    "type": "article",
    "journal": "Journal of Neural Engineering",
    "source_id": "S32898093",
+   "source_type": "journal",
    "biblio": {
     "volume": "21",
     "issue": "6",
@@ -29655,6 +30099,7 @@
    "type": "article",
    "journal": "JCO Clinical Cancer Informatics",
    "source_id": "S4210181501",
+   "source_type": "journal",
    "biblio": {
     "volume": "8",
     "issue": "8",
@@ -29809,6 +30254,7 @@
    "type": "article",
    "journal": "Cancers",
    "source_id": "S168415115",
+   "source_type": "journal",
    "biblio": {
     "volume": "16",
     "issue": "23",
@@ -29924,6 +30370,7 @@
    "type": "article",
    "journal": "Clinical and Translational Radiation Oncology",
    "source_id": "S2898297225",
+   "source_type": "journal",
    "biblio": {
     "volume": "50",
     "first_page": "100897",
@@ -30021,6 +30468,7 @@
    "type": "article",
    "journal": "Clinical Nutrition ESPEN",
    "source_id": "S2764915710",
+   "source_type": "journal",
    "biblio": {
     "volume": "65",
     "first_page": "134",
@@ -30163,6 +30611,7 @@
    "type": "article",
    "journal": "ESMO Real World Data and Digital Oncology",
    "source_id": "S4389157630",
+   "source_type": "journal",
    "biblio": {
     "volume": "6",
     "first_page": "100089",
@@ -30327,6 +30776,7 @@
    "type": "article",
    "journal": "La radiologia medica",
    "source_id": "S197311665",
+   "source_type": "journal",
    "biblio": {
     "volume": "130",
     "issue": "1",
@@ -30493,6 +30943,7 @@
    "type": "conference-paper",
    "journal": "CEUR Workshop Proceedings",
    "source_id": "S4210204615",
+   "source_type": "conference",
    "biblio": {},
    "landing_url": "https://ceur-ws.org/Vol-3805/ICBO-2022_paper_4077.pdf",
    "is_oa": true,
@@ -30569,6 +31020,7 @@
    "type": "review",
    "journal": "BMC Pregnancy and Childbirth",
    "source_id": "S123732490",
+   "source_type": "journal",
    "biblio": {
     "volume": "24",
     "issue": "1",
@@ -30684,6 +31136,7 @@
    "type": "review",
    "journal": "JTO Clinical and Research Reports",
    "source_id": "S4210220242",
+   "source_type": "journal",
    "biblio": {
     "volume": "5",
     "issue": "12",
@@ -30782,6 +31235,7 @@
    "type": "article",
    "journal": "Science Bulletin",
    "source_id": "S4306542128",
+   "source_type": "journal",
    "biblio": {
     "volume": "69",
     "issue": "23",
@@ -30928,6 +31382,7 @@
    "type": "article",
    "journal": "Physics in Medicine and Biology",
    "source_id": "S20241394",
+   "source_type": "journal",
    "biblio": {
     "volume": "69",
     "issue": "20",
@@ -31037,6 +31492,7 @@
    "type": "preprint",
    "journal": "OSF Preprints (OSF Preprints)",
    "source_id": "S4306401127",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://osf.io/ghjs6",
    "is_oa": true,
@@ -31165,6 +31621,7 @@
    "type": "conference-abstract",
    "journal": "International Journal of Radiation Oncology*Biology*Physics",
    "source_id": "S110533041",
+   "source_type": "journal",
    "biblio": {
     "volume": "120",
     "issue": "2",
@@ -31282,6 +31739,7 @@
    "type": "article",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "201",
     "first_page": "110544",
@@ -31482,6 +31940,7 @@
    "type": "preprint",
    "journal": "arXiv",
    "source_id": "S4306400194",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://arxiv.org/abs/2410.01828",
    "is_oa": true,
@@ -31555,6 +32014,7 @@
    "type": "preprint",
    "journal": "Research Square",
    "source_id": "S4306525896",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://dx.doi.org/10.21203/rs.3.rs-4938500/v1",
    "is_oa": true,
@@ -31692,6 +32152,7 @@
    "type": "preprint",
    "journal": "arXiv",
    "source_id": "S4306400194",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://arxiv.org/abs/2409.10057",
    "is_oa": true,
@@ -31763,6 +32224,7 @@
    "type": "article",
    "journal": "British Journal of Radiology",
    "source_id": "S142542876",
+   "source_type": "journal",
    "biblio": {
     "volume": "97",
     "issue": "1164",
@@ -31983,6 +32445,7 @@
    "type": "article",
    "journal": "Acta Radiologica",
    "source_id": "S160113820",
+   "source_type": "journal",
    "biblio": {
     "volume": "65",
     "issue": "10",
@@ -32123,6 +32586,7 @@
    "type": "conference-abstract",
    "journal": "Annals of Oncology",
    "source_id": "S41454044",
+   "source_type": "journal",
    "biblio": {
     "volume": "35",
     "first_page": "S859",
@@ -32167,7 +32631,7 @@
     "anne-lore-bynens",
     null,
     null,
-    null,
+    "prabash-darshanapriya-galgane-banduge",
     null,
     "aiara-lobo-gomes",
     null,
@@ -32185,6 +32649,15 @@
      "affiliations": [
       "Maastricht University Medical Centre",
       "Clinical Data Science, Maastricht University Medical Center, Maastricht, Netherlands"
+     ]
+    },
+    "prabash-darshanapriya-galgane-banduge": {
+     "openalex_id": "A5107264932",
+     "orcid": null,
+     "match": "initials",
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Department of Radiation Oncology (Maastro), Maastricht University Medical Center, Maastricht, Netherlands"
      ]
     },
     "aiara-lobo-gomes": {
@@ -32237,6 +32710,7 @@
    "author_count": 20,
    "group_members": [
     "anne-lore-bynens",
+    "prabash-darshanapriya-galgane-banduge",
     "aiara-lobo-gomes",
     "luis-sanchez-gomez",
     "ivan-zhovannik"
@@ -32245,6 +32719,10 @@
     "anne-lore-bynens": [
      "Maastricht University Medical Centre",
      "Clinical Data Science, Maastricht University Medical Center, Maastricht, Netherlands"
+    ],
+    "prabash-darshanapriya-galgane-banduge": [
+     "Maastricht University Medical Centre",
+     "Department of Radiation Oncology (Maastro), Maastricht University Medical Center, Maastricht, Netherlands"
     ],
     "aiara-lobo-gomes": [
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht, Netherlands"
@@ -32258,6 +32736,7 @@
    },
    "affiliation_status": {
     "anne-lore-bynens": "verified",
+    "prabash-darshanapriya-galgane-banduge": "verified",
     "aiara-lobo-gomes": "verified",
     "luis-sanchez-gomez": "verified",
     "ivan-zhovannik": "verified"
@@ -32287,6 +32766,7 @@
    "type": "article",
    "journal": "Journal for ImmunoTherapy of Cancer",
    "source_id": "S2754803477",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "issue": "9",
@@ -32436,6 +32916,7 @@
    "type": "conference-abstract",
    "journal": "Physica Medica",
    "source_id": "S138998826",
+   "source_type": "journal",
    "biblio": {
     "volume": "125",
     "first_page": "103586",
@@ -32527,6 +33008,7 @@
    "type": "article",
    "journal": "Physics in Medicine and Biology",
    "source_id": "S20241394",
+   "source_type": "journal",
    "biblio": {
     "volume": "69",
     "issue": "16",
@@ -32611,6 +33093,7 @@
    "type": "article",
    "journal": "Frontiers in Cardiovascular Medicine",
    "source_id": "S2595413687",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "first_page": "1387148",
@@ -32707,6 +33190,7 @@
    "type": "article",
    "journal": "BMC Women s Health",
    "source_id": "S94788606",
+   "source_type": "journal",
    "biblio": {
     "volume": "24",
     "issue": "1",
@@ -32875,6 +33359,7 @@
    "type": "preprint",
    "journal": "Research Square",
    "source_id": "S4306525896",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://dx.doi.org/10.21203/rs.3.rs-4644605/v1",
    "is_oa": true,
@@ -33009,6 +33494,7 @@
    "type": "article",
    "journal": "Reports of Practical Oncology & Radiotherapy",
    "source_id": "S168508312",
+   "source_type": "journal",
    "biblio": {
     "volume": "29",
     "issue": "3",
@@ -33102,6 +33588,7 @@
    "type": "preprint",
    "journal": "Research Square",
    "source_id": "S4306525896",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://dx.doi.org/10.21203/rs.3.rs-4443132/v1",
    "is_oa": true,
@@ -33232,6 +33719,7 @@
    "type": "article",
    "journal": "Journal of Cachexia Sarcopenia and Muscle",
    "source_id": "S173726759",
+   "source_type": "journal",
    "biblio": {
     "volume": "15",
     "issue": "5",
@@ -33322,6 +33810,7 @@
    "type": "conference-paper",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {
     "first_page": "A130.1",
     "last_page": "A130"
@@ -33423,6 +33912,7 @@
    "type": "article",
    "journal": "BMC Medical Informatics and Decision Making",
    "source_id": "S107516304",
+   "source_type": "journal",
    "biblio": {
     "volume": "24",
     "issue": "1",
@@ -33545,6 +34035,7 @@
    "type": "article",
    "journal": "Journal of bone oncology",
    "source_id": "S2764562432",
+   "source_type": "journal",
    "biblio": {
     "volume": "47",
     "first_page": "100614",
@@ -33669,6 +34160,7 @@
    "type": "review",
    "journal": "JCO Clinical Cancer Informatics",
    "source_id": "S4210181501",
+   "source_type": "journal",
    "biblio": {
     "volume": "8",
     "issue": "8",
@@ -33769,6 +34261,7 @@
    "type": "article",
    "journal": "Journal of Biomedical Informatics",
    "source_id": "S11622463",
+   "source_type": "journal",
    "biblio": {
     "volume": "155",
     "first_page": "104661",
@@ -33912,6 +34405,7 @@
    "type": "article",
    "journal": "Frontiers in Medicine",
    "source_id": "S2597052008",
+   "source_type": "journal",
    "biblio": {
     "volume": "11",
     "first_page": "1365501",
@@ -34022,6 +34516,7 @@
    "type": "article",
    "journal": "BMC Medical Informatics and Decision Making",
    "source_id": "S107516304",
+   "source_type": "journal",
    "biblio": {
     "volume": "24",
     "issue": "1",
@@ -34158,6 +34653,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S2933",
@@ -34240,6 +34736,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4485",
@@ -34332,6 +34829,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4495",
@@ -34410,6 +34908,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S2931",
@@ -34501,6 +35000,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S1690",
@@ -34615,6 +35115,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S2977",
@@ -34750,6 +35251,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S2857",
@@ -34824,6 +35326,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S2765",
@@ -34904,6 +35407,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4992",
@@ -34982,6 +35486,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4752",
@@ -35073,6 +35578,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S751",
@@ -35184,6 +35690,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4449",
@@ -35259,6 +35766,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4444",
@@ -35330,6 +35838,7 @@
    "type": "conference-abstract",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "194",
     "first_page": "S4198",
@@ -35465,6 +35974,7 @@
    "type": "conference-abstract",
    "journal": "Gastroenterology",
    "source_id": "S143352558",
+   "source_type": "journal",
    "biblio": {
     "volume": "166",
     "issue": "5",
@@ -35604,6 +36114,7 @@
    "type": "article",
    "journal": "European Journal of Surgical Oncology",
    "source_id": "S158473028",
+   "source_type": "journal",
    "biblio": {
     "volume": "50",
     "first_page": "108216",
@@ -35793,6 +36304,7 @@
    "type": "article",
    "journal": "Complex & Intelligent Systems",
    "source_id": "S3035462843",
+   "source_type": "journal",
    "biblio": {
     "volume": "10",
     "issue": "4",
@@ -35892,6 +36404,7 @@
    "type": "article",
    "journal": "Radiotherapy and Oncology",
    "source_id": "S144507673",
+   "source_type": "journal",
    "biblio": {
     "volume": "196",
     "first_page": "110293",
@@ -36020,6 +36533,7 @@
    "type": "article",
    "journal": "Neuro-Oncology",
    "source_id": "S106908163",
+   "source_type": "journal",
    "biblio": {
     "volume": "26",
     "issue": "8",
@@ -36209,6 +36723,7 @@
    "type": "article",
    "journal": "Scientific Reports",
    "source_id": "S196734849",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "1",
@@ -36351,6 +36866,7 @@
    "type": "conference-paper",
    "journal": "SPIE Medical Imaging: Image Processing",
    "source_id": "S4363607561",
+   "source_type": "conference",
    "biblio": {
     "first_page": "7",
     "last_page": "7"
@@ -36491,6 +37007,7 @@
    "type": "article",
    "journal": "Clinical Oncology",
    "source_id": "S190064913",
+   "source_type": "journal",
    "biblio": {
     "volume": "38",
     "first_page": "103545",
@@ -36626,6 +37143,7 @@
    "type": "article",
    "journal": "Clinical Oncology",
    "source_id": "S190064913",
+   "source_type": "journal",
    "biblio": {
     "volume": "36",
     "issue": "7",
@@ -36746,6 +37264,7 @@
    "type": "article",
    "journal": "European Journal of Cancer",
    "source_id": "S16731738",
+   "source_type": "journal",
    "biblio": {
     "volume": "200",
     "first_page": "113624",
@@ -36946,6 +37465,7 @@
    "type": "article",
    "journal": "European Journal of Cancer",
    "source_id": "S16731738",
+   "source_type": "journal",
    "biblio": {
     "volume": "200",
     "first_page": "113820",
@@ -37134,6 +37654,7 @@
    "type": "conference-abstract",
    "journal": "International Journal of Gynecological Cancer",
    "source_id": "S41026820",
+   "source_type": "journal",
    "biblio": {
     "volume": "34",
     "first_page": "A168",
@@ -37254,6 +37775,7 @@
    "type": "preprint",
    "journal": null,
    "source_id": null,
+   "source_type": null,
    "biblio": {},
    "landing_url": "https://osf.io/yq324",
    "is_oa": true,
@@ -37323,6 +37845,7 @@
    "type": "article",
    "journal": "EMBO Reports",
    "source_id": "S57252141",
+   "source_type": "journal",
    "biblio": {
     "volume": "25",
     "issue": "5",
@@ -37452,6 +37975,7 @@
    "type": "review",
    "journal": "PLoS ONE",
    "source_id": "S202381698",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "2",
@@ -37559,6 +38083,7 @@
    "type": "article",
    "journal": "Life",
    "source_id": "S4210200765",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "2",
@@ -37774,6 +38299,7 @@
    "type": "article",
    "journal": "Technical Innovations & Patient Support in Radiation Oncology",
    "source_id": "S2898444622",
+   "source_type": "journal",
    "biblio": {
     "volume": "31",
     "first_page": "100234",
@@ -37940,6 +38466,7 @@
    "type": "article",
    "journal": "PLoS ONE",
    "source_id": "S202381698",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "2",
@@ -38041,6 +38568,7 @@
    "type": "article",
    "journal": "Clinical Nutrition Open Science",
    "source_id": "S4210227373",
+   "source_type": "journal",
    "biblio": {
     "volume": "54",
     "first_page": "89",
@@ -38151,6 +38679,7 @@
    "type": "article",
    "journal": "Quantitative Imaging in Medicine and Surgery",
    "source_id": "S2764457454",
+   "source_type": "journal",
    "biblio": {
     "volume": "14",
     "issue": "2",
@@ -38291,6 +38820,7 @@
    "type": "article",
    "journal": "PubMed",
    "source_id": "S4306525036",
+   "source_type": "repository",
    "biblio": {
     "volume": "168"
    },
@@ -38367,6 +38897,7 @@
    "type": "article",
    "journal": "Radiation Oncology",
    "source_id": "S42123126",
+   "source_type": "journal",
    "biblio": {
     "volume": "19",
     "issue": "1",
@@ -38557,6 +39088,7 @@
    "type": "article",
    "journal": "Physics in Medicine and Biology",
    "source_id": "S20241394",
+   "source_type": "journal",
    "biblio": {
     "volume": "69",
     "issue": "3",
@@ -38638,6 +39170,7 @@
    "type": "article",
    "journal": "Journal of Imaging Informatics in Medicine",
    "source_id": "S62275304",
+   "source_type": "journal",
    "biblio": {
     "volume": "37",
     "issue": "1",
@@ -38759,6 +39292,7 @@
    "type": "article",
    "journal": "Nature Medicine",
    "source_id": "S203256638",
+   "source_type": "journal",
    "biblio": {
     "volume": "30",
     "issue": "2",
@@ -38889,6 +39423,7 @@
    "type": "article",
    "journal": "Computers in Biology and Medicine",
    "source_id": "S44278595",
+   "source_type": "journal",
    "biblio": {
     "volume": "169",
     "first_page": "107939",
@@ -39061,6 +39596,7 @@
    "type": "dissertation",
    "journal": "Research Publications (Maastricht University)",
    "source_id": "S4306402616",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.26481/dis.20241211sp",
    "is_oa": true,
@@ -39129,6 +39665,7 @@
    "type": "preprint",
    "journal": "SSRN Electronic Journal",
    "source_id": "S4210172589",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "http://dx.doi.org/10.2139/ssrn.5007884",
    "is_oa": true,
@@ -39261,6 +39798,7 @@
    "type": "preprint",
    "journal": "SSRN Electronic Journal",
    "source_id": "S4210172589",
+   "source_type": "repository",
    "biblio": {},
    "landing_url": "https://doi.org/10.2139/ssrn.4974237",
    "is_oa": true,
@@ -39372,6 +39910,7 @@
    "type": "article",
    "journal": "BJR|Artificial Intelligence",
    "source_id": "S5407040186",
+   "source_type": "journal",
    "biblio": {
     "volume": "1",
     "issue": "1",
@@ -39553,6 +40092,7 @@
    "type": "article",
    "journal": "Palliative Care and Social Practice",
    "source_id": "S4210185979",
+   "source_type": "journal",
    "biblio": {
     "volume": "18",
     "first_page": "26323524231225249",
@@ -39825,6 +40365,7 @@
    "type": "book-chapter",
    "journal": "Elsevier eBooks",
    "source_id": "S4306463230",
+   "source_type": "ebook platform",
    "biblio": {
     "first_page": "73",
     "last_page": "105"
@@ -39950,6 +40491,7 @@
    "type": "book-chapter",
    "journal": "Elsevier eBooks",
    "source_id": "S4306463230",
+   "source_type": "ebook platform",
    "biblio": {
     "first_page": "137",
     "last_page": "161"
@@ -40080,6 +40622,7 @@
    "type": "conference-abstract",
    "journal": "Family Medicine and Community Health",
    "source_id": "S2764498025",
+   "source_type": "journal",
    "biblio": {
     "volume": "12",
     "issue": "Suppl 1",

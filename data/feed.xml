@@ -4,7 +4,7 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-03T15:39:55+00:00</updated>
+<updated>2026-12-03T16:05:57+00:00</updated>
 <entry>
 <title>Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2)</title>
 <link href="https://doi.org/10.48550/arxiv.2603.24633"/>
@@ -19,21 +19,21 @@ Coronary artery calcification (CAC) is a strong predictor of cardiovascular risk
 <link href="https://doi.org/10.1016/j.pec.2026.110045"/>
 <id>https://openalex.org/W7239427129</id>
 <updated>2026-11-30T00:00:00Z</updated>
-<summary>Patient Education and Counseling · 2026-11-24 · group authors: Simone Mingels</summary>
+<summary>Patient Education and Counseling · 2026-11-24 · group authors: Madeline Therrien, Simone Mingels, Rianne Fijten</summary>
 </entry>
 <entry>
 <title>Usability of Three Shared Decision-Making Questionnaires in Radiotherapy</title>
 <link href="https://doi.org/10.1016/j.pec.2026.110162"/>
 <id>https://openalex.org/W7239387471</id>
 <updated>2026-11-30T00:00:00Z</updated>
-<summary>Patient Education and Counseling · 2026-11-24 · group authors: Simone Mingels</summary>
+<summary>Patient Education and Counseling · 2026-11-24 · group authors: Anniek van Hienen, Simone Mingels, Rianne Fijten</summary>
 </entry>
 <entry>
 <title>Clinician as Translator: Patient Communication Needs in AI-Supported Shared Decision-Making</title>
 <link href="https://doi.org/10.1016/j.pec.2026.110040"/>
 <id>https://openalex.org/W7239358834</id>
 <updated>2026-11-30T00:00:00Z</updated>
-<summary>Patient Education and Counseling · 2026-11-24 · group authors: Simone Mingels</summary>
+<summary>Patient Education and Counseling · 2026-11-24 · group authors: Simone Mingels, Madeline Therrien, Rianne Fijten</summary>
 </entry>
 <entry>
 <title>294P Validation of deep learning-based segmentation models for brain metastases</title>
@@ -54,14 +54,14 @@ Coronary artery calcification (CAC) is a strong predictor of cardiovascular risk
 <link href="https://doi.org/10.1016/j.annonc.2026.08.242"/>
 <id>https://openalex.org/W7234893871</id>
 <updated>2026-11-26T00:00:00Z</updated>
-<summary>Annals of Oncology · 2026-11-17 · group authors: Andre Dekker, Leonard Wee</summary>
+<summary>Annals of Oncology · 2026-11-17 · group authors: Minghua Li, Andre Dekker, Leonard Wee</summary>
 </entry>
 <entry>
 <title>234P Pretreatment prediction of radiation proctitis using a multimodal fusion transformer (MFT): Multicenter development and prospective validation</title>
 <link href="https://doi.org/10.1016/j.annonc.2026.08.241"/>
 <id>https://openalex.org/W7234785374</id>
 <updated>2026-11-26T00:00:00Z</updated>
-<summary>Annals of Oncology · 2026-11-17 · group authors: Andre Dekker, Leonard Wee</summary>
+<summary>Annals of Oncology · 2026-11-17 · group authors: Meng Zhou, Andre Dekker, Leonard Wee</summary>
 </entry>
 <entry>
 <title>148P Privacy-preserving pan-European oncology benchmarking in the DigiONE network using federated real-world data: The DigiACT s</title>
