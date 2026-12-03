@@ -170,8 +170,8 @@ def _item_html(w: dict, names: dict[str, str], site: str) -> str:
     meta = " · ".join(html.escape(x) for x in (w.get("journal"), _published(w.get("publication_date"))) if x)
     card = ""
     if d and d.get("card"):
-        card = (f'<p style="margin:0 0 18px"><a href="{html.escape(work_link(w))}"><img src="{html.escape(site + d["card"])}" width="568" alt="{html.escape(headline or w["title"])}" '
-                f'style="display:block;width:100%;max-width:568px;height:auto;border:0;border-radius:6px;color:{NAVY};font:14px/20px {SANS}"></a></p>')
+        card = (f'<p style="margin:0 0 18px"><a href="{html.escape(work_link(w))}"><img src="{html.escape(site + d["card"])}" width="628" alt="{html.escape(headline or w["title"])}" '
+                f'style="display:block;width:100%;max-width:628px;height:auto;border:0;border-radius:6px;color:{NAVY};font:14px/20px {SANS}"></a></p>')
     buttons = _button(work_link(w), "Read the paper →", dark=True)
     secondary = []
     if w.get("oa_url"):
@@ -330,8 +330,8 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         f'<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all" aria-hidden="true">{html.escape(subject)}</div>'
         '<div class="email-canvas" style="background:#eef2f7;padding:28px 12px;margin:0">',
         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center">',
-        '<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->',
-        '<table class="email-shell" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:640px;table-layout:fixed;background:#ffffff;border-spacing:0;text-align:left">',
+        '<!--[if mso]><table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->',
+        '<table class="email-shell" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:700px;table-layout:fixed;background:#ffffff;border-spacing:0;text-align:left">',
         f'<tr><td class="email-pad" bgcolor="{NAVY}" style="background:{NAVY};padding:28px 36px 30px">'
         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed"><tr>'
         f'<td width="140" valign="middle"><a href="{html.escape(site)}"><img class="email-cds" src="{html.escape(site)}assets/cds-email.png" width="128" height="64" alt="Clinical Data Science" style="display:block;width:128px;height:64px;border:0;color:#ffffff;font:12px/18px {SANS}"></a></td>'
