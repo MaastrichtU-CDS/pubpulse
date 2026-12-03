@@ -179,6 +179,51 @@
 
   const list = xs => xs.length > 1 ? xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1] : xs[0] || "";
 
+  // Authors on the card: everyone in paper order, all alike; the CDS flag decides who stays in a shortened list.
+  // Same rules as pubpulse/images.py.
+  const foldName = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
+  // OpenAlex sometimes gives "Damman O" (surname, initials): show "O. Damman".
+  function tidyAuthor(name) {
+    const m = String(name || "").trim().match(/^(.*\S)\s+([A-Z]{1,3})\.?$/);
+    return m && /[a-z]/.test(m[1]) ? `${m[2].split("").join(". ")}. ${m[1]}` : String(name || "").trim();
+  }
+  function cardAuthors(paper) {
+    const out = (paper.card_authors || []).map(a => ({ name: a.cds ? a.name : tidyAuthor(a.name), cds: !!a.cds }));
+    for (const name of paper.group_authors || []) {
+      if (out.some(a => a.cds && a.name === name)) continue;
+      const surname = foldName(name).split(" ").pop();
+      const hit = out.findIndex(a => !a.cds && surname && foldName(a.name).split(" ").includes(surname));
+      if (hit >= 0) out[hit] = { name, cds: true }; else out.push({ name, cds: true });
+    }
+    return out;
+  }
+  // Chunks of [text, highlighted] segments, joined by spaces when drawn: everyone if they fit, otherwise the first author
+  // and the CDS authors (as many as fit) "and colleagues".
+  function bylineChunks(people, fits, colleagues = false) {
+    const chunks = (ps, coll) => {
+      const out = ps.map(([name, hl], i) => {
+        if (i === ps.length - 1 && !coll && i) return [["and ", false], [name, hl]];
+        const comma = i < ps.length - 2 || (coll && i < ps.length - 1);
+        return comma ? [[name, hl], [",", false]] : [[name, hl]];
+      });
+      if (coll) out.push([["and colleagues", false]]);
+      return out;
+    };
+    if (!people.length) return [];
+    const full = chunks(people, colleagues);
+    if (fits(full)) return full;
+    const keep = people.filter(([, hl], i) => i === 0 || hl);
+    for (let k = keep.length; k >= 1; k--) { const c = chunks(keep.slice(0, k), true); if (fits(c)) return c; }
+    return chunks(keep.slice(0, 1), true);
+  }
+  // The editable authors line back into people: "A, B and C" or "A, B and colleagues" (an old "With …" prefix is dropped).
+  function parseByline(text, highlight) {
+    const hl = new Set((highlight || []).map(foldName));
+    const names = String(text || "").trim().replace(/^with\s+/i, "").split(/,\s*|\s+and\s+/).map(t => t.trim()).filter(Boolean);
+    const colleagues = names.length > 1 && /^colleagues$/i.test(names[names.length - 1]);
+    return { people: (colleagues ? names.slice(0, -1) : names).map(n => [n, hl.has(foldName(n))]), colleagues };
+  }
+
   function seedFor(paper, draft, shared) {
     const names = paper.group_authors || [];
     const seed = {
@@ -187,7 +232,10 @@
       short: draft?.short || "",
       headline: paper.title, // the original title, never rewritten
       proof: `Published in ${paper.journal || "a peer-reviewed journal"} · ${(paper.publication_date || "").slice(0, 4)}`.replace(/ · $/, ""),
-      byline: names.length ? "With " + list(names) : "",
+      // a long list starts as what the card can show: first author and CDS authors "and colleagues"
+      byline: ((authors) => authors.length > 12
+        ? authors.filter((a, i) => i === 0 || a.cds).map(a => a.name).join(", ") + " and colleagues"
+        : list(authors.map(a => a.name)))(cardAuthors(paper)),
     };
     for (const key of Object.keys(SHARE_KEYS)) if (typeof shared?.[key] === "string") seed[key] = shared[key];
     return seed;
@@ -263,7 +311,7 @@
               <input class="se-headline se-field" id="se-headline" type="text" />
               <label class="se-label" for="se-proof">Journal line</label>
               <input class="se-proof se-field" id="se-proof" type="text" />
-              <label class="se-label" for="se-byline">Authors line</label>
+              <label class="se-label" for="se-byline">Authors line <span>A long list keeps the first author and CDS authors, then "and colleagues"</span></label>
               <input class="se-byline se-field" id="se-byline" type="text" />
               <label class="se-label" for="se-photo">Add a photo or figure <span>Optional</span></label>
               <input class="se-photo" id="se-photo" type="file" accept="image/*" />
@@ -281,7 +329,7 @@
             <div class="se-export-actions"><button type="button" class="button button-small button-ghost" data-act="copy-card" disabled>Copy image</button><button type="button" class="button button-small button-ghost" data-act="download" disabled>Download image</button>${canShareFiles() ? '<button type="button" class="button button-small button-ghost" data-act="share" disabled>Share…</button>' : ""}</div>
             <ul class="se-preview-note">
               <li>Fix anything marked <b>[check]</b>, and claim no more than the paper does.</li>
-              <li>On LinkedIn, add the image and tag the co-authors, Maastricht University, Maastro and Maastricht UMC+.</li>
+              <li>On LinkedIn, add the image and tag all co-authors, also those at other institutes: they share it with their network. Tag Maastricht University, Maastro and Maastricht UMC+ too.</li>
               <li>Right after posting, add the first comment with the link.</li>
             </ul>
             <div class="se-review">
@@ -329,7 +377,7 @@
       q(".se-hcount").textContent = `${length} characters · the paper's original title`;
       cardBlob = null;
       exportReady(false);
-      drawCard(canvas, { headline: f.headline.value, proof: f.proof.value, byline: f.byline.value, photo })
+      drawCard(canvas, { headline: f.headline.value, proof: f.proof.value, byline: f.byline.value, highlight: cardAuthors(paper).filter(a => a.cds).map(a => a.name), photo })
         .then(() => {
           if (!isCurrent() || current !== revision) return;
           canvas.toBlob(blob => {
@@ -563,28 +611,44 @@
       let y = TOP + Math.floor((ZONE - lines.length * lh) / 2);
       ctx.fillStyle = "#f5f7fa";
       for (const line of lines) { ctx.fillText(line, M, y); y += lh; }
-      // accent rule, proof line, byline
-      y = 412;
+      // accent rule, proof line, authors (all alike, so co-authors elsewhere like to share it; up a little for two lines)
+      const lineW = card.photo ? 780 - M - 28 : W - 2 * M;
+      const segW = ([text]) => { ctx.font = font(22); return ctx.measureText(text).width; };
+      ctx.font = font(22);
+      const space = ctx.measureText(" ").width;
+      const layout = (chunks) => {
+        const rows = [];
+        let cur = [], width = 0;
+        for (const ch of chunks) {
+          const cw = ch.reduce((sum, seg) => sum + segW(seg), 0);
+          if (cur.length && width + space + cw > lineW) { rows.push(cur); cur = []; width = 0; }
+          width += (cur.length ? space : 0) + cw;
+          cur.push(ch);
+        }
+        return cur.length ? [...rows, cur] : rows;
+      };
+      const { people, colleagues } = parseByline(card.byline, card.highlight);
+      const rows = layout(bylineChunks(people, (c) => layout(c).length <= 2, colleagues)).slice(0, 2);
+      y = rows.length < 2 ? 412 : 400;
       ctx.fillStyle = ACCENT;
       ctx.fillRect(M, y, 56, 5);
-      const lineW = card.photo ? 780 - M - 28 : W - 2 * M;
-      // a long byline drops names ("… and 2 more") before it is cut off
-      const fitList = (text, maxW) => {
-        const m = text.match(/^(\S+\s)(.+)$/);
-        if (ctx.measureText(text).width <= maxW || !m || !/,| and /.test(m[2])) return ellipsis(text, maxW);
-        const names = m[2].split(/,\s*|\s+and\s+/).filter(Boolean);
-        for (let k = names.length - 1; k >= 1; k--) {
-          const t = m[1] + names.slice(0, k).join(", ") + ` and ${names.length - k} more`;
-          if (ctx.measureText(t).width <= maxW) return t;
-        }
-        return ellipsis(text, maxW);
-      };
       ctx.font = font(27);
       ctx.fillStyle = "#d6e2f0";
       ctx.fillText(ellipsis(card.proof.trim(), lineW), M, y + 26);
-      ctx.font = font(23);
-      ctx.fillStyle = "#a0b0c4";
-      ctx.fillText(fitList(card.byline.trim(), lineW), M, y + 66);
+      let ay = y + 66;
+      for (const row of rows) {
+        let x = M;
+        row.forEach((ch, j) => {
+          if (j) x += space;
+          for (const seg of ch) {
+            ctx.font = font(22);
+            ctx.fillStyle = "#cddae9";
+            ctx.fillText(seg[0], x, ay);
+            x += segW(seg);
+          }
+        });
+        ay += 26;
+      }
       // footer band: emblem left, partner logos right
       ctx.fillStyle = "#002248";
       ctx.fillRect(12, bandY, W, H - bandY);
@@ -600,5 +664,5 @@
     });
   }
 
-  window.PubpulseSocial = { mount, parseAnswer, buildPrompt, paperMessage, linkedinText, encodeDraft, decodeDraft };
+  window.PubpulseSocial = { mount, parseAnswer, buildPrompt, paperMessage, linkedinText, encodeDraft, decodeDraft, bylineChunks, parseByline, tidyAuthor, cardAuthors };
 })();

@@ -19,6 +19,7 @@ log = logging.getLogger(__name__)
 IMG_DIR = SOCIAL_DIR / "images"
 CARD_SIZE = (1200, 627)
 NAVY, LIGHT, ACCENT, MUTED = (0, 28, 61), (245, 247, 250), (4, 159, 216), (160, 176, 196)
+AUTHORS = (205, 218, 233)
 TITLE_LINES, TITLE_TOP, TITLE_ZONE = 5, 120, 270  # the title block sits between the eyebrow and the proof line (y 412)
 FONT_CANDIDATES = {
     "regular": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf", "/Library/Fonts/Arial.ttf"],
@@ -79,9 +80,71 @@ def _ellipsis(text: str, font, max_width: int, draw) -> str:
     return text + " …"
 
 
+_SURNAME_INITIALS = __import__("re").compile(r"^(?P<surname>.*\S)\s+(?P<initials>[A-Z]{1,3})\.?$")
+
+
+def tidy_author(name: str) -> str:
+    """OpenAlex sometimes gives "Damman O" (surname, initials): show it as "O. Damman"."""
+    m = _SURNAME_INITIALS.match(name.strip())
+    if not m or not any(c.islower() for c in m["surname"]):
+        return name.strip()
+    return f"{'. '.join(m['initials'])}. {m['surname']}"
+
+
+def card_authors(w: dict, names: dict[str, str]) -> list[tuple[str, bool]]:
+    """All authors in paper order, CDS members by their own name and flagged for highlighting."""
+    members = w.get("author_members") or []
+    out = []
+    for i, a in enumerate(w.get("authors") or []):
+        slug = members[i] if i < len(members) else None
+        out.append((names.get(slug, tidy_author(a)) if slug else tidy_author(a), bool(slug)))
+    # a group member linked to the paper but not to a position in the author list: find them by surname, else add them
+    fold = lambda t: "".join(c for c in __import__("unicodedata").normalize("NFD", t.lower()) if c.isalnum() or c == " ")
+    for slug in w.get("group_members") or []:
+        if slug in members:
+            continue
+        name = names.get(slug, slug)
+        surname = fold(name).split()[-1] if fold(name).split() else ""
+        hit = next((i for i, (a, hl) in enumerate(out) if not hl and surname and surname in fold(a).split()), None)
+        if hit is None:
+            out.append((name, True))
+        else:
+            out[hit] = (name, True)
+    return out
+
+
+def byline_chunks(authors: list[tuple[str, bool]], fits) -> list[list[tuple[str, bool]]]:
+    """The authors line as chunks of (text, highlighted) segments, joined by spaces when drawn. Every author if they fit;
+    otherwise the first author and the CDS authors (as many as fit) "and colleagues". Same rule as site/social-editor.js."""
+    def chunks(people, colleagues):
+        out = []
+        for i, (name, hl) in enumerate(people):
+            last = i == len(people) - 1 and not colleagues
+            if last and i:
+                out.append([("and ", False), (name, hl)])
+            else:
+                comma = (i < len(people) - 2) or (colleagues and i < len(people) - 1)
+                out.append([(name, hl)] + ([(",", False)] if comma else []))
+        if colleagues:
+            out.append([("and colleagues", False)])
+        return out
+
+    if not authors:
+        return []
+    full = chunks(authors, False)
+    if fits(full):
+        return full
+    keep = [a for i, a in enumerate(authors) if i == 0 or a[1]]
+    for k in range(len(keep), 0, -1):
+        c = chunks(keep[:k], True)
+        if fits(c):
+            return c
+    return chunks(keep[:1], True)
+
+
 def make_card(w: dict, names: dict[str, str], out_path: Path, group_label: str = "Clinical Data Science · Maastricht University", finding: str | None = None) -> Path:
     """Branded 1200x627 card: the paper's own title (never rewritten: authors asked for it), one proof line (journal
-    and year), one byline (group authors), quiet branding. The DOI lives in the first comment."""
+    and year), all authors (shortened to the first and CDS authors "and colleagues" when long), quiet branding. The DOI lives in the first comment."""
     from PIL import Image, ImageDraw
 
     W, H = CARD_SIZE
@@ -119,27 +182,41 @@ def make_card(w: dict, names: dict[str, str], out_path: Path, group_label: str =
     for line in lines:
         d.text((M, y), line, font=hf, fill=LIGHT)
         y += lh
-    # accent rule + proof line + byline
-    y = 412
+    # accent rule + proof line + byline (the block moves up a little when the authors take two lines)
+    # every author looks the same (co-authors elsewhere share a card that treats them as equals); the CDS flag only
+    # decides who stays when a long list is shortened
+    regular = _font(22)
+    seg_w = lambda seg: d.textlength(seg[0], font=regular)
+    space = d.textlength(" ", font=regular)
+
+    def layout(chunks):
+        lines, cur, width = [], [], 0.0
+        for ch in chunks:
+            cw = sum(seg_w(s) for s in ch)
+            if cur and width + space + cw > W - 2 * M:
+                lines.append(cur)
+                cur, width = [], 0.0
+            width += (space if cur else 0) + cw
+            cur.append(ch)
+        return lines + ([cur] if cur else [])
+
+    lines = layout(byline_chunks(card_authors(w, names), lambda c: len(layout(c)) <= 2))[:2]
+    y = 412 if len(lines) < 2 else 400
     d.rectangle([(M, y), (M + 56, y + 5)], fill=ACCENT)
     y += 26
     journal = w.get("journal") or "Peer-reviewed publication"
     proof = f"Published in {journal} · {(w.get('publication_date') or '')[:4]}".strip(" ·")
     d.text((M, y), _ellipsis(proof, _font(27), W - 2 * M, d), font=_font(27), fill=(214, 226, 240))
     y += 40
-    members = [names.get(s, s) for s in w.get("group_members", [])]
-    if members:
-        bf = _font(23)
-        shown = list(members)
-        while True:
-            rest = len(members) - len(shown)
-            by = ", ".join(shown[:-1]) + (" and " if len(shown) > 1 else "") + shown[-1] if shown else ""
-            if rest:
-                by = ", ".join(shown) + f" and {rest} more"
-            if d.textlength("With " + by, font=bf) <= W - 2 * M or len(shown) <= 1:
-                break
-            shown = shown[:-1]
-        d.text((M, y), "With " + by, font=bf, fill=MUTED)
+    # authors: everyone; too many: the first author and the CDS authors "and colleagues"
+    for row in lines:
+        x = M
+        for j, ch in enumerate(row):
+            x += space if j else 0
+            for text, hl in ch:
+                d.text((x, y), text, font=regular, fill=AUTHORS)
+                x += seg_w((text, hl))
+        y += 26
 
     # footer: emblem left, partner logos right, on a slightly lighter band
     band_y = H - 92

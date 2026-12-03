@@ -310,7 +310,8 @@ only in the newsletter.
 ### Social posts: what goes where (design decisions)
 
 - **Card image**: the paper's original title (up to five lines; the font shrinks for long titles), a proof line
-  "Published in <journal> · <year>", a byline with the group authors, and quiet branding (eyebrow, emblem watermark,
+  "Published in <journal> · <year>", all authors alike (a long list becomes the first author and the CDS authors "and
+  colleagues", so co-authors elsewhere are happy to share it), and quiet branding (eyebrow, emblem watermark,
   footer logos). No DOI on the card. (Until November 2026 the card carried a catchy headline instead; authors preferred
   their own title.)
 - **Post text**: opens with "New publication: <original title>" (bold on LinkedIn), then an advert for the paper: the finding, the group authors second (to tag), what/why in plain words, an invitation to read (no limitations),

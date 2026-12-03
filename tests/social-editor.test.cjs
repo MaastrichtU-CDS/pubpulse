@@ -107,3 +107,20 @@ test("damaged or foreign review links are rejected", async () => {
     assert.equal(await decodeDraft(bad), null, bad);
   }
 });
+
+test("card authors: everyone in order, or the first author and CDS authors and colleagues", () => {
+  const { bylineChunks, parseByline, tidyAuthor, cardAuthors } = context.window.PubpulseSocial;
+  assert.equal(tidyAuthor("Damman O"), "O. Damman");
+  assert.equal(tidyAuthor("Simone M.B. Mingels"), "Simone M.B. Mingels");
+  const paper = { card_authors: [{ name: "Ann Lead", cds: false }, { name: "Damman O", cds: false }, { name: "Rianne Fijten", cds: true }], group_authors: ["Rianne Fijten", "Leonard Wee"] };
+  assert.deepEqual(cardAuthors(paper).map((a) => `${a.name}${a.cds ? "*" : ""}`), ["Ann Lead", "O. Damman", "Rianne Fijten*", "Leonard Wee*"]);
+  const text = (chunks) => chunks.map((ch) => ch.map(([t]) => t).join("")).join(" ");
+  const { people, colleagues } = parseByline("Ann Lead, O. Damman, Rianne Fijten and Leonard Wee", ["Rianne Fijten", "Leonard Wee"]);
+  assert.equal(colleagues, false);
+  assert.equal(text(bylineChunks(people, () => true)), "Ann Lead, O. Damman, Rianne Fijten and Leonard Wee");
+  assert.equal(text(bylineChunks(people, (c) => !text(c).includes("Damman"))), "Ann Lead, Rianne Fijten, Leonard Wee and colleagues");
+  assert.equal(JSON.stringify(bylineChunks(people, () => true)[2][0]), JSON.stringify(["Rianne Fijten", true]));
+  const typed = parseByline("With Ann Lead and colleagues", []);
+  assert.equal(typed.colleagues, true);
+  assert.equal(text(bylineChunks(typed.people, () => true, typed.colleagues)), "Ann Lead and colleagues");
+});

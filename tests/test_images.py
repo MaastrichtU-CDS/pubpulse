@@ -43,3 +43,23 @@ def test_card_shows_the_original_title_even_when_long(tmp_path):
         out = make_card({"title": title, "journal": "J", "publication_date": "2026-01-01", "group_members": [],
                          "doi": "https://doi.org/x"}, {}, tmp_path / "c.png")
         assert Image.open(out).size == (1200, 627)
+
+
+def test_card_authors_tidy_names_and_flag_cds():
+    from pubpulse.images import card_authors, tidy_author
+    assert tidy_author("Damman O") == "O. Damman" and tidy_author("van der Berg JA") == "J. A. van der Berg"
+    assert tidy_author("Simone M.B. Mingels") == "Simone M.B. Mingels" and tidy_author("WHO") == "WHO"
+    w = {"authors": ["Therrien M", "Damman O"], "author_members": ["madeline-therrien", None]}
+    assert card_authors(w, {"madeline-therrien": "Madeline Therrien"}) == [("Madeline Therrien", True), ("O. Damman", False)]
+
+
+def test_byline_lists_everyone_or_first_and_cds_authors_and_colleagues():
+    from pubpulse.images import byline_chunks
+    people = [("A", False), ("B", True), ("C", False), ("D", True)]
+    text = lambda chunks: " ".join("".join(t for t, _ in ch) for ch in chunks)
+    assert text(byline_chunks(people, lambda c: True)) == "A, B, C and D"
+    no_c = lambda c: "C" not in text(c)  # stands in for "too wide": the full list does not fit
+    assert text(byline_chunks(people, no_c)) == "A, B, D and colleagues"
+    assert text(byline_chunks(people, lambda c: len(c) <= 3)) == "A, B and colleagues"
+    assert text(byline_chunks([("A", True)], lambda c: True)) == "A"
+    assert text(byline_chunks([("A", True), ("B", False)], lambda c: True)) == "A and B"

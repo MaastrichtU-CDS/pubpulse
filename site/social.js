@@ -26,6 +26,8 @@
       id: w.id, title: w.title, journal: w.journal, publication_date: w.publication_date, type: w.type,
       link: w.doi || w.landing_url || w.openalex_url, oa_url: w.oa_url, authors: w.authors, author_count: w.author_count,
       group_authors: (w.group_members || []).map(nameOf), abstract: w.abstract, source: "pubpulse",
+      // every author in paper order, CDS members by their own name (the card highlights them)
+      card_authors: (w.authors || []).map((a, i) => (w.author_members || [])[i] ? { name: nameOf(w.author_members[i]), cds: true } : { name: a, cds: false }),
     };
   }
 
@@ -51,6 +53,10 @@
       publication_date: raw.publication_date, type: raw.type, link: raw.doi || raw.id, oa_url: raw.open_access?.oa_url,
       authors: authorships.map((a) => a.author?.display_name).filter(Boolean), author_count: authorships.length,
       group_authors: group, abstract: abstractFromIndex(raw.abstract_inverted_index), source: "OpenAlex",
+      card_authors: authorships.filter((a) => a.author?.display_name).map((a) => {
+        const member = byId.get(short(a.author?.id)) || byOrcid.get(short(a.author?.orcid).toUpperCase());
+        return member ? { name: member, cds: true } : { name: a.author.display_name, cds: false };
+      }),
     };
   }
 
