@@ -479,6 +479,13 @@
         });
       });
       window.addEventListener("hashchange", () => {
+        // "Publications" in the header: back to the list, also when Statistics was open (filters stay).
+        if (location.hash === "#publications" && state.view !== "list") {
+          state.view = "list";
+          update();
+          $("publications").scrollIntoView();
+          return;
+        }
         if (
           [
             "#publications",
