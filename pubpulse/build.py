@@ -563,9 +563,13 @@ def _issue_nav(older: tuple[str, str] | None, newer: tuple[str, str] | None) -> 
     """Previous / next issue links at the top of a newsletter page: (href, label) or None."""
     if not older and not newer:
         return ""
-    prev = (f'<a class="issue-prev" href="{older[0]}" rel="prev"><span aria-hidden="true">←</span> {html.escape(older[1])}</a>'
+    def text(label: str) -> str:
+        # "Week 47 · 16 November": the date part is dropped on narrow screens.
+        head, sep, tail = label.partition(" · ")
+        return html.escape(head) + (f'<small class="issue-date">&nbsp;· {html.escape(tail)}</small>' if sep else "")
+    prev = (f'<a class="issue-prev" href="{older[0]}" rel="prev"><span aria-hidden="true">←</span> {text(older[1])}</a>'
             if older else "<span></span>")
-    nxt = (f'<a class="issue-next" href="{newer[0]}" rel="next">{html.escape(newer[1])} <span aria-hidden="true">→</span></a>'
+    nxt = (f'<a class="issue-next" href="{newer[0]}" rel="next">{text(newer[1])} <span aria-hidden="true">→</span></a>'
            if newer else "<span></span>")
     return f'<nav class="issue-nav" aria-label="Previous and next issue">{prev}{nxt}</nav>'
 
@@ -581,10 +585,24 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
 
     email_styles, preview = _digest_preview(body, site, prefix)
     folder = "digests/monthly/" if edition == "monthly" else "digests/"
-    label = (lambda d: covered_month(d)) if edition == "monthly" else (lambda d: f'Week {__import__("datetime").date.fromisoformat(d).isocalendar()[1]}')
-    issues = "".join(
-        f'<a class="digest-issue" href="{prefix}{folder}{d}.html"><span>{html.escape(label(d))}</span>{html.escape(_long_date(d))}<span aria-hidden="true">→</span></a>'
-        for d in archive)
+    from datetime import date as _date
+
+    def card(d: str) -> str:
+        # The week number (weekly) or the month it covers (monthly) is the name of an issue; the date is a detail.
+        day = _date.fromisoformat(d)
+        name, detail = ((covered_month(d), f"Sent {day:%-d %B}") if edition == "monthly"
+                        else (f"Week {day.isocalendar()[1]}", f"{day:%A %-d %B}"))
+        return (f'<a class="digest-issue" href="{prefix}{folder}{d}.html"><span>{html.escape(detail)}</span>{html.escape(name)}'
+                '<span aria-hidden="true">→</span></a>')
+
+    if edition == "monthly":
+        issues = f'<div class="digest-issues">{"".join(card(d) for d in archive)}</div>'
+    else:  # weekly issues grouped per month
+        months: dict[str, list[str]] = {}
+        for d in archive:
+            months.setdefault(_date.fromisoformat(d).strftime("%B %Y"), []).append(d)
+        issues = "".join(f'<h3 class="digest-month">{html.escape(m)}</h3><div class="digest-issues">{"".join(card(d) for d in ds)}</div>'
+                         for m, ds in months.items())
     ed = EDITIONS[edition]
     switch = (
         '<nav class="edition-switch" aria-label="Edition">'
@@ -606,13 +624,13 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
 <nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest-monthly.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <section class="digest-hero"><div class="wrap digest-hero-inner"><div>
-{nav}<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
+<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
 <div class="digest-actions"><a class="button button-dark" href="{prefix}./#subscribe-{edition}">{ed["cta"]} <span aria-hidden="true">→</span></a><a href="{prefix}./#publications">Browse all publications</a></div>
 </div></section>
 <main class="digest-content" id="newsletter">
-<div class="digest-preview-heading"><h2>{ed["preview"]}</h2><p>{ed["about"]}</p></div>
+{nav}<div class="digest-preview-heading"><h2>{ed["preview"]}</h2><p>{ed["about"]}</p></div>
 <div class="digest-preview">{preview}</div>
-{f'<section class="digest-past"><h2>{ed["past"]}</h2><div class="digest-issues">{issues}</div></section>' if archive else ''}
+{f'<section class="digest-past"><h2>{ed["past"]}</h2>{issues}</section>' if archive else ''}
 </main>
 <footer class="digest-footer">Clinical Data Science <span aria-hidden="true">·</span> Maastro, Maastricht University &amp; Maastricht UMC+{version}</footer>
 </body></html>

@@ -97,18 +97,36 @@
 .issue-nav {
   display: flex;
   justify-content: space-between;
-  gap: 16px;
-  max-width: 650px;
+  gap: 12px;
   margin: 0 0 22px;
-  font-size: 13px;
-  font-weight: 600;
 }
 .issue-nav a {
-  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  border: 1px solid #c9d4e0;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
   text-decoration: none;
+  box-shadow: 0 1px 2px #001c3d0a;
 }
 .issue-nav a:hover {
-  text-decoration: underline;
+  border-color: var(--navy);
+}
+.issue-nav a span {
+  color: var(--accent);
+}
+.issue-prev span {
+  margin-right: 8px;
+}
+.issue-next span {
+  margin-left: 8px;
+}
+.issue-nav .issue-date {
+  font-size: inherit;
 }
 .issue-nav a:focus-visible {
   outline: 2px solid var(--accent);
@@ -225,9 +243,16 @@
 }
 .digest-issues {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 10px;
-  margin-top: 14px;
+  margin-top: 10px;
+}
+.digest-month {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
 }
 .digest-issue {
   position: relative;
@@ -238,7 +263,8 @@
   background: #fff;
   color: var(--navy);
   text-decoration: none;
-  font-size: 13px;
+  font-size: 15px;
+  font-weight: 600;
 }
 .digest-issue > span:first-child {
   display: block;
@@ -309,6 +335,9 @@
   }
 }
 @media (max-width: 520px) {
+  .issue-nav .issue-date {
+    display: none;
+  }
   .digest-content {
     padding: 22px 16px 32px;
   }

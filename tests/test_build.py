@@ -322,10 +322,10 @@ def test_newsletter_pages_link_to_the_previous_and_next_issue(tmp_path):
     dist = tmp_path / "dist"; dist.mkdir()
     write_digest_pages(_pubs(3), CFG, ["W1"], dist, digests)  # something queued
     current = (dist / "digest.html").read_text()
-    assert '<a class="issue-prev" href="digests/2026-11-30.html" rel="prev"><span aria-hidden="true">←</span> Week 49 · 30 November</a>' in current
+    assert '<a class="issue-prev" href="digests/2026-11-30.html" rel="prev"><span aria-hidden="true">←</span> Week 49<small class="issue-date">&nbsp;· 30 November</small></a>' in current
     assert "issue-next" not in current
     middle = (dist / "digests" / "2026-11-23.html").read_text()
-    assert 'href="2026-11-16.html" rel="prev"' in middle and 'href="2026-11-30.html" rel="next">Week 49 · 30 November' in middle
+    assert 'href="2026-11-16.html" rel="prev"' in middle and 'href="2026-11-30.html" rel="next">Week 49<small class="issue-date">&nbsp;· 30 November</small>' in middle
     newest = (dist / "digests" / "2026-11-30.html").read_text()
     assert 'href="../digest.html" rel="next">Next issue, in preparation' in newest
     assert '<span></span><a class="issue-next"' in (dist / "digests" / "2026-11-16.html").read_text()  # oldest: no previous
@@ -338,3 +338,17 @@ def test_every_paper_in_the_newsletter_links_to_its_pubpulse_entry():
     d = build_digest(_pubs(1), CFG)
     assert '<a href="https://example.org/pubpulse/#q=W0&amp;verify=all&amp;preprints=1"' in d["html"] and ">On pubpulse</a>" in d["html"]
     assert "   On pubpulse: https://example.org/pubpulse/#q=W0&verify=all&preprints=1" in d["text"]
+
+
+def test_past_issues_are_named_by_week_and_grouped_per_month(tmp_path):
+    from pubpulse.build import archive_digest, write_digest_pages
+    digests = tmp_path / "digests"
+    for day in ("2026-10-26", "2026-11-02", "2026-11-09"):
+        archive_digest("<p>x</p>", day, digests, ids=[])
+    archive_digest("<p>m</p>", "2026-11-02", digests / "monthly", ids=[])
+    dist = tmp_path / "dist"; dist.mkdir()
+    write_digest_pages(_pubs(0), CFG, [], dist, digests)
+    weekly = (dist / "digest.html").read_text()
+    assert weekly.index('<h3 class="digest-month">November 2026</h3>') < weekly.index('<h3 class="digest-month">October 2026</h3>')
+    assert '<span>Monday 2 November</span>Week 45<span aria-hidden="true">→</span>' in weekly
+    assert '<span>Sent 2 November</span>October 2026<span' in (dist / "digest-monthly.html").read_text()  # named by its month
