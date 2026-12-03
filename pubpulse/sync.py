@@ -193,7 +193,7 @@ NUMBER_WORDS = {"year", "years", "month", "months", "week", "weeks", "day", "day
 RETYPABLE = {"article", "review", "other"}
 
 
-SUPPLEMENT_PAGE = re.compile(r"^S\d+$", re.I)
+SUPPLEMENT_PAGE = re.compile(r"^S\d*$", re.I)  # S2857; OpenAlex sometimes keeps only the "S"
 
 
 def conference_abstract_type(w: dict) -> str | None:

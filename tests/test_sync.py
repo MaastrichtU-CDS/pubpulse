@@ -475,6 +475,7 @@ def test_supplement_abstracts_typed_as_articles_become_conference_abstracts():
     # ESTRO abstracts in the Radiotherapy & Oncology supplement: no number in the title, but a supplement page.
     assert conference_abstract_type({"type": "article", "title": "Trust in AI", "biblio": {"first_page": "S2857"}}) == "conference-abstract"
     assert conference_abstract_type({"type": "article", "title": "Trust in AI", "biblio": {"first_page": "1450"}}) is None
+    assert conference_abstract_type({"type": "article", "title": "PREOPERATIVE BODY", "biblio": {"first_page": "S", "last_page": "290"}}) == "conference-abstract"
     assert conference_abstract_type({"type": "review", "title": "A review", "biblio": {"first_page": "S12"}}) is None
 
 
