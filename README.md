@@ -6,8 +6,8 @@ Weekly overview of publications by the **Clinical Data Science** group (Maastro 
 - **RSS feed:** https://maastrichtu-cds.github.io/pubpulse/feed.xml
 - **Weekly digest:** every Monday morning by email and in Teams, only when there is something new.
   **[This week's newsletter](https://maastrichtu-cds.github.io/pubpulse/digest.html)** on the web (refreshed daily, past issues below it).
-- **Monthly edition:** on the first Monday of the month, the previous month's weekly newsletters in one email, for
-  those who prefer that. [Preview](https://maastrichtu-cds.github.io/pubpulse/digest-monthly.html) (a switch on the
+- **Monthly edition:** on the first Monday of the month, the previous month's weekly newsletters in one email. The
+  website offers it first (the "Newsletter" button and the sign-up dialog open on monthly); weekly is one click away. [Preview](https://maastrichtu-cds.github.io/pubpulse/digest-monthly.html) (a switch on the
   newsletter page goes between both editions).
 - **Authorship statistics** (on the website, under *Statistics*): papers, % first author, % last author per person and per
   research group, following the website filters.

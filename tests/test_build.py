@@ -268,8 +268,9 @@ def test_digest_pages_switch_between_weekly_and_monthly(tmp_path):
     pubs = {**_pubs(0), "generated": "2026-12-03T06:00:00+00:00"}
     write_digest_pages(pubs, CFG, [], dist, digests)
     weekly, monthly = (dist / "digest.html").read_text(), (dist / "digest-monthly.html").read_text()
-    assert '<a href="digest.html" aria-current="page">Weekly</a><a href="digest-monthly.html">Monthly</a>' in weekly
-    assert '<a href="digest.html">Weekly</a><a href="digest-monthly.html" aria-current="page">Monthly</a>' in monthly
+    # Monthly first: the default edition.
+    assert '<a href="digest-monthly.html">Monthly</a><a href="digest.html" aria-current="page">Weekly</a>' in weekly
+    assert '<a href="digest-monthly.html" aria-current="page">Monthly</a><a href="digest.html">Weekly</a>' in monthly
     # Everything on the page names the edition shown, and the button subscribes to that one.
     assert "THE PUBPULSE WEEKLY" in weekly and "Weekly newsletter preview" in weekly and 'href="./#subscribe-weekly">Get the weekly newsletter' in weekly
     assert "THE PUBPULSE MONTHLY" in monthly and "Monthly newsletter preview" in monthly and 'href="./#subscribe-monthly">Get the monthly newsletter' in monthly

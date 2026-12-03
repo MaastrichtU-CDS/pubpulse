@@ -538,13 +538,13 @@ def build_version(repo_url: str = "") -> str:
     return f'<p class="build-version">Version {commit} · built {when}</p>'
 
 
-EDITIONS = {
-    "weekly": {"name": "Weekly", "page": "digest.html", "when": "Every Monday, when there is something new",
-               "eyebrow": "THE PUBPULSE WEEKLY", "cta": "Get the weekly newsletter", "preview": "Weekly newsletter preview",
-               "about": "New papers of the past week", "past": "Past weekly issues"},
+EDITIONS = {  # monthly first: the default edition
     "monthly": {"name": "Monthly", "page": "digest-monthly.html", "when": "First Monday of the month: the month's weekly newsletters in one email",
                 "eyebrow": "THE PUBPULSE MONTHLY", "cta": "Get the monthly newsletter", "preview": "Monthly newsletter preview",
                 "about": "A month of new papers in one email", "past": "Past monthly issues"},
+    "weekly": {"name": "Weekly", "page": "digest.html", "when": "Every Monday, when there is something new",
+               "eyebrow": "THE PUBPULSE WEEKLY", "cta": "Get the weekly newsletter", "preview": "Weekly newsletter preview",
+               "about": "New papers of the past week", "past": "Past weekly issues"},
 }
 
 
@@ -598,7 +598,7 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
 <a class="skip-link" href="#newsletter">Skip to newsletter</a>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="{prefix}./" aria-label="pubpulse home"><img src="{prefix}assets/cds-icon.svg?v=cds-3" width="36" height="36" alt=""><span>pub<span class="brand-light">pulse</span><small>RESEARCH UPDATES</small></span></a>
-<nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
+<nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest-monthly.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <section class="digest-hero"><div class="wrap digest-hero-inner"><div>
 {nav}<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>

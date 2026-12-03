@@ -680,7 +680,7 @@
           b.addEventListener("click", () => pick(b.dataset.edition)),
         );
       }
-      pick(initialHash === "#subscribe-monthly" ? "monthly" : "weekly");
+      pick(initialHash === "#subscribe-weekly" ? "weekly" : "monthly"); // monthly is the default edition
       window.addEventListener("hashchange", () => {
         if (["#subscribe-weekly", "#subscribe-monthly"].includes(location.hash)) {
           pick(location.hash.slice("#subscribe-".length));
