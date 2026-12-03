@@ -904,3 +904,84 @@ input.se-field {
     height: 22px;
   }
 }
+
+/* Friendly flow: newest papers to pick, step 3 waiting for a draft, step 2 folded once a draft exists. */
+.se-step[hidden],
+.studio-newest[hidden] {
+  display: none;
+}
+.studio-newest {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.studio-newest-title {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.studio-newest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.studio-newest-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.studio-newest-item:hover,
+.studio-newest-item:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 4px 16px #001c3d0d;
+}
+.studio-newest-item .meta {
+  font-size: 11px;
+}
+.studio-newest-item b {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.studio-newest-by {
+  color: var(--muted);
+  font-size: 12px;
+}
+.studio-newest-item .badge {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+.se-waiting {
+  background: transparent;
+  border-style: dashed;
+}
+.se-waiting .se-step-title {
+  opacity: 0.6;
+}
+.se-waiting p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.se-redo > summary {
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+.se-redo[open] > summary {
+  margin-bottom: 18px;
+}

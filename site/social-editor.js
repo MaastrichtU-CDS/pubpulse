@@ -198,9 +198,11 @@
     const shared = opts.shared || null;
     const seed = seedFor(paper, draft, shared);
     const fig = draft?.figure?.path ? draft.figure : null;
+    const ready = !!(draft?.post || shared);
     box.innerHTML = `
       <section class="se-step se-ai" aria-labelledby="se-draft-heading">
-        <div class="se-step-heading"><h2 class="se-step-title" id="se-draft-heading"><span>2</span> Let ChatGPT write a first version</h2></div>
+        <div class="se-step-heading"><h2 class="se-step-title" id="se-draft-heading"><span>2</span> ${ready ? "Your draft is ready" : "Let ChatGPT write a first version"}</h2></div>
+        ${ready ? `<details class="se-redo"><summary>${shared ? "A colleague's version is below. Want a fresh one from ChatGPT?" : "We wrote a first version for you below. Want another one from ChatGPT?"}</summary>` : ""}
         <div class="se-ai-grid">
           <div class="se-prompt-action">
             <h3>Copy the prompt into ChatGPT</h3>
@@ -209,7 +211,7 @@
               <label class="se-label" for="se-abstract">We have no abstract for this paper <span>Paste it here, or add the PDF in ChatGPT</span></label>
               <textarea class="se-abstract" id="se-abstract" rows="4" placeholder="Paste the abstract here (optional)"></textarea>
             </div>`}
-            <div class="se-action-row"><button type="button" class="button button-small button-dark" data-act="copy-prompt">Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener" class="se-chat-link">Open ChatGPT ↗</a></div>
+            <div class="se-action-row"><button type="button" class="button button-small button-dark" data-act="copy-prompt">Copy the prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener" class="se-chat-link">Open ChatGPT ↗</a></div>
           </div>
           <div class="se-import-action">
             <h3>Bring the answer back</h3>
@@ -222,9 +224,14 @@
             </details>
           </div>
         </div>
+        ${ready ? "</details>" : ""}
         <p class="se-ai-msg" id="se-import-message" role="status" aria-live="polite"></p>
       </section>
-      <section class="se-step se-workspace" data-editor="post" aria-labelledby="se-editor-heading">
+      <section class="se-step se-waiting" aria-labelledby="se-waiting-heading"${ready ? " hidden" : ""}>
+        <h2 class="se-step-title" id="se-waiting-heading"><span>3</span> Check, polish and post</h2>
+        <p>Your post and its image appear here as soon as ChatGPT's answer is in. <button type="button" class="link" data-act="write-own">Rather write it yourself?</button></p>
+      </section>
+      <section class="se-step se-workspace" data-editor="post" aria-labelledby="se-editor-heading"${ready ? "" : " hidden"}>
         <div class="se-step-heading"><h2 class="se-step-title" id="se-editor-heading"><span>3</span> Check, polish and post</h2><span class="se-import-badge${shared ? " is-imported" : ""}">${shared ? "Shared for review" : draft?.post ? "Draft ready" : "Waiting for a draft"}</span></div>
         <div class="se-grid">
           <div class="se-edit">
@@ -309,7 +316,7 @@
     const refreshText = () => {
       const post = f.post.value;
       q(".li-body").innerHTML = previewParas(post);
-      q(".se-count").textContent = `${post.length.toLocaleString()} / 3,000 characters · The first paragraph is your opening hook`;
+      q(".se-count").textContent = `${post.length.toLocaleString()} of 3,000 characters · the first lines are what people see first`;
       q(".se-count").classList.toggle("is-over", post.length > 3000);
       q(".se-open").href = "https://www.linkedin.com/feed/?shareActive=true&text=" + encodeURIComponent(linkedinText(post));
     };
@@ -330,7 +337,7 @@
             exportReady(!!blob);
           }, "image/png");
         })
-        .catch(() => message("The card could not be rendered. Try restoring the card.", "error"));
+        .catch(() => message("The image could not be made. Try Undo my changes on the Image tab.", "error"));
     };
     const importReply = (text, quiet = false) => {
       if (!isCurrent()) return false;
@@ -344,6 +351,7 @@
       }
       q(".se-answer").removeAttribute("aria-invalid");
       for (const key of ANSWER_FIELDS) f[key].value = key === "post" ? withTitle(answer.post, paper.title) : answer[key];
+      reveal();
       refreshText(); refreshCard(); setEditor("post");
       const flags = (ANSWER_FIELDS.map(key => answer[key]).join("\n").match(/\[check[^\]]*\]/g) || []).length;
       message(flags ? `Your draft is ready below. Check the ${flags === 1 ? "sentence" : `${flags} sentences`} marked [check].` : "Your draft is ready below. Read it once, then post.", "success");
@@ -353,11 +361,12 @@
       f.post.focus({ preventScroll: true });
       return true;
     };
-    const copy = async (button, text) => {
+    const reveal = () => { q(".se-waiting").hidden = true; workspace.hidden = false; };
+    const copy = async (button, text, done = "Copied") => {
       const label = button.textContent;
       try {
         await navigator.clipboard.writeText(text);
-        button.textContent = "Copied";
+        button.textContent = done;
         setTimeout(() => { button.textContent = label; }, 2500);
       } catch { window.prompt("Copy this text:", text); }
     };
@@ -366,7 +375,7 @@
       try {
         await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
         button.textContent = "Copied — paste in LinkedIn";
-      } catch { button.textContent = "Use Download PNG in this browser"; }
+      } catch { button.textContent = "Not possible here: use Download image"; }
       setTimeout(() => { button.textContent = label; }, 3000);
     };
     setText(); setCard(); refreshText(); refreshCard();
@@ -404,7 +413,7 @@
       const act = button.dataset.act;
       if (act === "copy-prompt") {
         const pasted = box.querySelector("#se-abstract")?.value.trim();
-        await copy(button, buildPrompt(pasted ? { ...paper, abstract: pasted } : paper, opts.prompt));
+        await copy(button, buildPrompt(pasted ? { ...paper, abstract: pasted } : paper, opts.prompt), "Copied! Now paste it in ChatGPT");
       }
       else if (act === "paste-import") {
         button.disabled = true;
@@ -421,6 +430,7 @@
         } finally { button.disabled = false; }
       }
       else if (act === "import") importReply(answerInput.value);
+      else if (act === "write-own") { reveal(); workspace.scrollIntoView({ block: "start" }); f.post.focus({ preventScroll: true }); }
       else if (act === "copy-post") await copy(button, linkedinText(f.post.value));
       else if (act === "copy-comment") await copy(button, f.comment.value);
       else if (act === "copy-short") await copy(button, f.short.value);

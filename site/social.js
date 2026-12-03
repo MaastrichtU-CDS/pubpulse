@@ -128,8 +128,8 @@
       `<span>${esc([e.members.join(", "), e.w.journal, e.w.year].filter(Boolean).join(" · "))}</span></span></li>`).join("");
     if (!matches.length && libraryLoaded && q.length >= 3)
       html = `<li class="studio-suggest-empty" aria-disabled="true">${normDoi(q)
-        ? "Not in pubpulse. Press Enter to look this DOI up in OpenAlex."
-        : "No papers in pubpulse match. Paste a DOI to find a paper outside the collection."}</li>`;
+        ? "Not in our list yet. Press Enter to look this DOI up."
+        : "No matching papers. Try other words, or paste the DOI."}</li>`;
     list.innerHTML = html;
     setOpen(!!html && document.activeElement === input);
   }
@@ -183,10 +183,10 @@
       // Free text: take the best match from the collection, as shown first in the suggestions.
       const best = search(q)[0];
       if (best) return fromCollection(best.w);
-      throw new Error("No paper in pubpulse matches that. Paste a DOI (10.xxxx/…) to find a paper outside the collection.");
+      throw new Error("We couldn't find that paper. Try other words from the title, or paste its DOI.");
     }
     const r = await fetch(`https://api.openalex.org/works/${encodeURIComponent(key)}?mailto=s.puts@maastrichtuniversity.nl`);
-    if (!r.ok) throw new Error(r.status === 404 ? "OpenAlex does not know this DOI (yet). New papers can take a few days." : `OpenAlex lookup failed (${r.status}).`);
+    if (!r.ok) throw new Error(r.status === 404 ? "We couldn't find this DOI. Brand-new papers can take a few days to appear." : "The lookup didn't work this time. Please try again in a moment.");
     return fromOpenAlex(await r.json());
   }
 
@@ -210,6 +210,26 @@
     card.innerHTML = "";
   }
 
+  // Before a paper is chosen: the newest papers that can be posted, one click each.
+  function showRecent() {
+    const box = $("paper-recent");
+    if (!$("paper-card").classList.contains("hidden") || start) return;
+    const recent = data.works
+      .filter((w) => w.counted && !["preprint", "dataset"].includes(w.type))
+      .sort((a, b) => String(b.publication_date).localeCompare(String(a.publication_date)))
+      .slice(0, 4);
+    if (!recent.length) return;
+    box.innerHTML = '<p class="studio-newest-title">Newest papers</p><div class="studio-newest-list">' + recent.map((w) =>
+      `<button type="button" class="studio-newest-item" data-id="${esc(w.id)}"><span class="meta">${esc(w.journal || "")}</span>` +
+      `<b>${esc(w.title)}</b><span class="studio-newest-by">${esc(andList((w.group_members || []).map(nameOf)))}</span>` +
+      `${drafts[w.id]?.post ? '<span class="badge ready">Draft ready</span>' : ""}</button>`).join("") + "</div>";
+    box.hidden = false;
+  }
+  $("paper-recent").addEventListener("click", (ev) => {
+    const item = ev.target.closest("[data-id]");
+    if (item) load(item.dataset.id);
+  });
+
   const andList = (names) => names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
 
   // shared: draft fields from a review link (#draft=…), kept in the address so a reload shows the same draft.
@@ -224,6 +244,7 @@
       (paper.group_authors.length ? `<p class="studio-paper-authors">With ${esc(andList(paper.group_authors))}</p>` : "") +
       (paper.abstract ? `<details class="studio-paper-context"><summary>Read the abstract</summary><p>${esc(paper.abstract)}</p></details>` : "") + warn;
     $("paper-q").value = paper.title;
+    $("paper-recent").hidden = true;
     window.PubpulseSocial.mount($("studio-editor"), paper, { draft, shared, prompt: data.social_prompt });
     const url = new URL(location.href);
     url.search = "";
@@ -237,13 +258,13 @@
     const button = $("paper-form").querySelector("button");
     button.disabled = true;
     looking = true;
-    status("Looking up the paper…", true);
+    status("Finding the paper…", true);
     showPending();
     try {
       const [paper, shared] = await Promise.all([find(query), sharedCode ? window.PubpulseSocial.decodeDraft(sharedCode) : null]);
       if (version !== lookupVersion) return;
       clearPending();
-      status(sharedCode && !shared ? "This review link is incomplete, so its draft could not be opened. Ask for the link again and copy it in full." : "");
+      status(sharedCode && !shared ? "This review link seems cut off, so the draft could not be opened. Ask for the link again." : "");
       if (paper) show(paper, shared, sharedCode);
     } catch (e) {
       if (version !== lookupVersion) return;
@@ -260,7 +281,11 @@
     load(input.value);
   });
 
-  status("Loading the publication collection…", true);
+  const params = new URLSearchParams(location.search);
+  const start = params.get("id") || params.get("doi");
+  const sharedCode = new URLSearchParams(location.hash.slice(1)).get("draft") || "";
+
+  status("Loading papers…", true);
   libraryReady = Promise.all([
     fetch("data/publications.json", { cache: "no-cache" }).then((r) => r.json()),
     fetch("data/social/index.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
@@ -270,11 +295,9 @@
     buildIndex();
     libraryLoaded = true;
     if (!looking) status("");
+    showRecent();
     if (document.activeElement === input && input.value.trim()) suggest();
-  }).catch(() => { status("Could not load pubpulse data; DOIs are still looked up in OpenAlex."); });
+  }).catch(() => { status("Our paper list could not be loaded. You can still paste a DOI."); });
 
-  const params = new URLSearchParams(location.search);
-  const start = params.get("id") || params.get("doi");
-  const sharedCode = new URLSearchParams(location.hash.slice(1)).get("draft") || "";
-  if (start) { input.value = start; load(start, sharedCode); }
+  if (start) load(start, sharedCode);
 })();
