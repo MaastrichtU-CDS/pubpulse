@@ -350,5 +350,16 @@ def test_past_issues_are_named_by_week_and_grouped_per_month(tmp_path):
     write_digest_pages(_pubs(0), CFG, [], dist, digests)
     weekly = (dist / "digest.html").read_text()
     assert weekly.index('<h3 class="digest-month">November 2026</h3>') < weekly.index('<h3 class="digest-month">October 2026</h3>')
-    assert '<span>Monday 2 November</span>Week 45<span aria-hidden="true">→</span>' in weekly
+    assert '<span>2 November</span>Week 45<span aria-hidden="true">→</span>' in weekly
     assert '<span>Sent 2 November</span>October 2026<span' in (dist / "digest-monthly.html").read_text()  # named by its month
+
+
+def test_past_issues_are_one_sideways_strip_grouped_by_month():
+    from pubpulse.build import digest_page
+    page = digest_page("H", "s", "<p>b</p>", ["2026-11-02", "2026-10-26", "2026-10-19"], "https://x/")
+    strip = page[page.index('<div class="digest-strip"'):]
+    assert strip.count('class="digest-group"') == 2
+    assert strip.index("November 2026") < strip.index("Week 45") < strip.index("October 2026") < strip.index("Week 44")
+    assert "<span>2 November</span>Week 45" in strip
+    monthly = digest_page("H", "s", "<p>b</p>", ["2026-12-07", "2026-11-02"], "https://x/", edition="monthly")
+    assert monthly.count('class="digest-group"') == 1 and '<h3 class="digest-month">2026</h3>' in monthly

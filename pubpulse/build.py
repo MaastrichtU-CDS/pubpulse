@@ -591,18 +591,19 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
         # The week number (weekly) or the month it covers (monthly) is the name of an issue; the date is a detail.
         day = _date.fromisoformat(d)
         name, detail = ((covered_month(d), f"Sent {day:%-d %B}") if edition == "monthly"
-                        else (f"Week {day.isocalendar()[1]}", f"{day:%A %-d %B}"))
+                        else (f"Week {day.isocalendar()[1]}", f"{day:%-d %B}"))
         return (f'<a class="digest-issue" href="{prefix}{folder}{d}.html"><span>{html.escape(detail)}</span>{html.escape(name)}'
                 '<span aria-hidden="true">→</span></a>')
 
-    if edition == "monthly":
-        issues = f'<div class="digest-issues">{"".join(card(d) for d in archive)}</div>'
-    else:  # weekly issues grouped per month
-        months: dict[str, list[str]] = {}
-        for d in archive:
-            months.setdefault(_date.fromisoformat(d).strftime("%B %Y"), []).append(d)
-        issues = "".join(f'<h3 class="digest-month">{html.escape(m)}</h3><div class="digest-issues">{"".join(card(d) for d in ds)}</div>'
-                         for m, ds in months.items())
+    # One sideways-scrolling strip, newest first, grouped per month (weekly) or per year (monthly), so the page does not
+    # grow with the archive.
+    groups: dict[str, list[str]] = {}
+    for d in archive:
+        groups.setdefault(_date.fromisoformat(d).strftime("%Y" if edition == "monthly" else "%B %Y"), []).append(d)
+    issues = ('<div class="digest-strip" role="region" aria-label="' + html.escape(EDITIONS[edition]["past"]) + '" tabindex="0">'
+              + "".join(f'<section class="digest-group"><h3 class="digest-month">{html.escape(g)}</h3>'
+                        f'<div class="digest-issues">{"".join(card(d) for d in ds)}</div></section>' for g, ds in groups.items())
+              + "</div>")
     ed = EDITIONS[edition]
     switch = (
         '<nav class="edition-switch" aria-label="Edition">'
