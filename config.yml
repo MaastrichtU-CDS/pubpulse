@@ -126,6 +126,10 @@ digest:
   # subscribe_form_url = the form's "share" link from Brevo → Contacts → Forms (shown inside the website dialog).
   subscribe_form_url: "https://bf388829.sibforms.com/serve/MUIFACpHZkx1wz7dAJd7w1LIKPLAjv_A1kiQTQY2997pNnpAxxYOa0B-tgCYX3uBWA_tcFPgrxDQB-CxzMhnsIATbZ65gqCH43N3ZveJ9tW42HQi7TSskIFMPBBSjHUFUX4KQ5vfN6wygRGBT0qQrFfSJAV72KjlicSrTX1Z_1i57zcpQoCUz-bR4JjF9kpAU3PdRY17Xw7gocKZfA=="
   brevo_list_name: "pubpulse weekly"
+  # Monthly edition: on the first Monday of the month the previous month's weekly newsletters in one email, to this
+  # Brevo list (subscribers choose weekly and/or monthly in the sign-up form). Not sent while the list does not exist.
+  brevo_monthly_list_name: "pubpulse monthly"
+  monthly_list_name: "the pubpulse monthly list"
   list_name: "the pubpulse weekly list"
   from_name: "pubpulse"
   reply_to: "s.puts@maastrichtuniversity.nl"

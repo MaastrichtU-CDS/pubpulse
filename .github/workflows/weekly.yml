@@ -163,6 +163,17 @@ jobs:
         if: env.SEND == 'true' && steps.digest.outputs.new_count != '0' && env.BREVO_API_KEY != ''
         run: python -m pubpulse send-campaign
 
+      - name: Monthly edition to the Brevo monthly list (first Monday of the month)
+        # The weekly newsletters of the previous month in one email; the command sends only on the first Monday of the
+        # month, once, and only when there is something in it. Independent of this week's news.
+        id: email_monthly
+        if: "!cancelled() && env.SEND == 'true' && env.BREVO_API_KEY != ''"
+        continue-on-error: true
+        run: |
+          python -m pubpulse send-campaign --monthly
+          git add data/digests/monthly 2>/dev/null || exit 0
+          git diff --cached --quiet || (git commit -m "pubpulse: monthly edition $(date -u +%Y-%m-%d)" && git push)
+
       - name: Test mail to DIGEST_TO (manual runs with force_notify only)
         id: email_fixed
         if: "!cancelled() && inputs.force_notify && env.DIGEST_TO != '' && (env.GMAIL_USER != '' || env.SMTP_HOST != '')"

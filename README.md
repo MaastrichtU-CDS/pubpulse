@@ -6,6 +6,9 @@ Weekly overview of publications by the **Clinical Data Science** group (Maastro 
 - **RSS feed:** https://maastrichtu-cds.github.io/pubpulse/feed.xml
 - **Weekly digest:** every Monday morning by email and in Teams, only when there is something new.
   **[This week's newsletter](https://maastrichtu-cds.github.io/pubpulse/digest.html)** on the web (refreshed daily, past issues below it).
+- **Monthly edition:** on the first Monday of the month, the previous month's weekly newsletters in one email, for
+  those who prefer that. [Preview](https://maastrichtu-cds.github.io/pubpulse/digest-monthly.html) (a switch on the
+  newsletter page goes between both editions).
 - **Authorship statistics** (on the website, under *Statistics*): papers, % first author, % last author per person and per
   research group, following the website filters.
 
@@ -24,6 +27,7 @@ Papers are not approved by hand: everything on the website and in the newsletter
 | --- | --- |
 | New papers from OpenAlex | daily (Mon–Fri, 06:00 UTC); OpenAlex itself indexes papers days to weeks after publication |
 | Digest email and Teams post | Mondays only, and only when there are new papers; [preview](https://maastrichtu-cds.github.io/pubpulse/digest.html) |
+| Monthly edition (email only) | first Monday of the month, when the past month's weekly newsletters had papers; [preview](https://maastrichtu-cds.github.io/pubpulse/digest-monthly.html) |
 | Staff list (who is a member, who left) | Mondays, from the staff page list |
 | ORCID / Scholar links on staff profiles | when someone is new, otherwise every 30 days per profile |
 | OpenAlex author matching per person | every 30 days, or immediately after an edit of people.yml |
@@ -139,7 +143,8 @@ A maintainer puts its OpenAlex id (the `W…` shown under the paper) in [`overri
 **I want the digest / to stop it.**
 On the website, choose **Join the mailing list** or **Get the weekly digest**. If self-service signup is
 configured, follow the link and complete the list provider’s joining steps. Otherwise, ask a CDS group maintainer to
-add your email address to the group mailing list. The digest arrives on Mondays, only when there are new papers.
+add your email address to the group mailing list. The digest arrives on Mondays, only when there are new papers; in
+the sign-up form you can choose the monthly edition instead (or both).
 To leave, use the website’s **Unsubscribe** link when available, or contact a maintainer.
 
 **How do I export my publications (thesis, CV)?**
@@ -197,6 +202,8 @@ Self-service, no maintainer involved. The list lives in **Brevo** (the same acco
 - **Sign-up form** on the website (inside the "Get the weekly digest" dialog): Brevo's hosted form with double opt-in.
 - **Unsubscribe**: Brevo puts an unsubscribe link at the bottom of every digest, because the digest is sent as a Brevo
   *campaign* to the list "pubpulse weekly" (created automatically on the first send).
+- **Monthly edition**: sent as a campaign to the list "pubpulse monthly" (`digest.brevo_monthly_list_name`) on the
+  first Monday of the month. pubpulse does not create this list: nothing is sent until it exists in Brevo.
 - **Fixed recipients** (optional, `DIGEST_TO`) still get the digest over plain SMTP.
 
 One-time setup in Brevo (about 5 minutes):
@@ -204,6 +211,9 @@ One-time setup in Brevo (about 5 minutes):
 1. *Settings → SMTP & API → API keys → Generate a new API key* → GitHub secret `BREVO_API_KEY` (and `.env` locally).
 2. *Contacts → Forms → Create a subscription form*: field "Email" only; in *List* choose (or create) **pubpulse weekly**;
    switch on **double opt-in**; finish. Under *Share* copy the **form link**.
+   For the monthly edition: create the list **pubpulse monthly**, and in the form let contacts choose the list
+   (weekly, monthly). Check what Brevo's unsubscribe link does: by default it may unsubscribe a contact from all
+   campaigns, not one list; a custom unsubscribe page per list avoids that.
 3. `config.yml` → `digest.subscribe_form_url:` = that link. Commit; the form appears in the website dialog.
 4. Make sure the sender address (`SMTP_FROM`) is a *verified sender* in Brevo (*Senders & IP*).
 
@@ -252,7 +262,9 @@ assistant*). The rule lives in `pubpulse/groups.py` (`SENIOR_ROLES`).
 
 `digest.html` on the website shows the mail as the next Monday run would send it right now: papers found by the daily
 refreshes since the last digest (`data/pending.json`). Every digest that actually went out is kept in `data/digests/`
-and listed under the preview. The newsletter lists only papers that are new since the last issue and published in
+and listed under the preview, with the papers it announced (`<date>.json`). `digest-monthly.html` does the same for
+the monthly edition: the weekly newsletters of the previous month, one section per week, rebuilt from the current data
+(so later corrections apply); sent issues are kept in `data/digests/monthly/`. The newsletter lists only papers that are new since the last issue and published in
 the last `digest.recent_days` (120); older papers that only now got linked to a member (a newly identified person, late
 indexing) are left out, they just appear on the website. Each paper gets its LinkedIn card image, headline and short
 text when a draft exists (needs `ANTHROPIC_API_KEY`), otherwise the title and the opening of the abstract. Mail goes out on the Monday schedule only; push-triggered runs and the Tue–Fri refreshes queue.

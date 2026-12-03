@@ -33,7 +33,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("divisions", help="leader-level publication data for the Maastro divisions page (data/divisions.json)")
 
     sub.add_parser("send-digest", help="email out/digest.* to DIGEST_TO (and an Apps Script list, if configured) via SMTP")
-    sub.add_parser("send-campaign", help="send out/digest.html as a Brevo campaign to the Brevo subscriber list")
+    c = sub.add_parser("send-campaign", help="send out/digest.html as a Brevo campaign to the Brevo subscriber list")
+    c.add_argument("--monthly", action="store_true", help="send out/monthly.html to the monthly list instead (first Monday of the month only)")
 
     sd = sub.add_parser("social-draft", help="write LinkedIn drafts (Claude) for verified journal papers into data/social/")
     sd.add_argument("--ids", nargs="*", help="specific OpenAlex ids; default: this run's new papers")
@@ -101,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "send-campaign":
         from .brevo import run as brevo_run
 
-        return brevo_run()
+        return brevo_run(monthly=args.monthly)
     if args.cmd == "send-digest":
         from .mailer import run as mail_run
 

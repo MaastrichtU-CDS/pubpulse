@@ -229,3 +229,81 @@ def test_full_email_archives_embed_without_nested_documents(tmp_path):
         assert "{{UNSUBSCRIBE_URL}}" not in page
         assert 'digest.css?v=' in page
         assert "@media only screen" in page  # preserve the email's responsive styling
+
+
+def test_monthly_issue_days_and_the_month_they_collect():
+    from pubpulse.build import covered_month, next_monthly_day
+    assert next_monthly_day("2026-12-03") == "2026-12-07"
+    assert next_monthly_day("2026-12-07") == "2026-12-07"  # the send run itself
+    assert next_monthly_day("2026-12-08") == "2027-01-04"
+    assert next_monthly_day("2027-02-01") == "2027-02-01"
+    assert covered_month("2026-12-07") == "November 2026" and covered_month("2027-01-04") == "December 2026"
+
+
+def test_monthly_edition_collects_the_weekly_issues_of_the_previous_month(tmp_path):
+    from pubpulse.build import archive_digest, build_digest, monthly_weeks
+    digests = tmp_path / "digests"
+    archive_digest("<p>a</p>", "2026-10-26", digests, ids=["W4"])  # October: not in the December issue
+    archive_digest("<p>b</p>", "2026-11-02", digests, ids=["W0", "W1"])
+    archive_digest("<p>c</p>", "2026-11-09", digests, ids=["W2", "W1", "W9"])  # W9 left the collection since
+    archive_digest("<p>d</p>", "2026-12-07", digests, ids=["W3"])
+    weeks = monthly_weeks("2026-12-07", digests)
+    assert weeks == [("2026-11-02", ["W0", "W1"]), ("2026-11-09", ["W2", "W1", "W9"])]
+    d = build_digest(_pubs(0), CFG, issue_date="2026-12-07", monthly=weeks)
+    assert d["ids"] == ["W2", "W1", "W0"]  # newest week first, each paper once
+    assert d["subject"].startswith("pubpulse monthly: 3 new publications in November 2026")
+    assert d["html"].index("Week 46 · newsletter of 9 November") < d["html"].index("Week 45 · newsletter of 2 November")
+    assert "pubpulse monthly" in d["html"] and "first Monday of the month" in d["html"] and "digest-monthly.html" in d["html"]
+    assert d["text"].startswith("THE PUBPULSE MONTHLY · November 2026")
+    empty = build_digest(_pubs(0), CFG, issue_date="2026-11-02", monthly=monthly_weeks("2026-11-02", digests))
+    assert empty["new_count"] == 0 and "No new papers in October 2026." in empty["html"]  # W4 does not count for the group
+
+
+def test_digest_pages_switch_between_weekly_and_monthly(tmp_path):
+    from pubpulse.build import archive_digest, write_digest_pages
+    digests = tmp_path / "digests"
+    archive_digest("<p>weekly mail</p>", "2026-11-02", digests, ids=["W0"])
+    archive_digest("<p>sent monthly</p>", "2026-11-02", digests / "monthly", ids=["W8"])
+    dist = tmp_path / "dist"; dist.mkdir()
+    pubs = {**_pubs(0), "generated": "2026-12-03T06:00:00+00:00"}
+    write_digest_pages(pubs, CFG, [], dist, digests)
+    weekly, monthly = (dist / "digest.html").read_text(), (dist / "digest-monthly.html").read_text()
+    assert '<a href="digest.html" aria-current="page">Weekly</a><a href="digest-monthly.html">Monthly</a>' in weekly
+    assert '<a href="digest.html">Weekly</a><a href="digest-monthly.html" aria-current="page">Monthly</a>' in monthly
+    assert "Preview of the issue for <b>Monday 7 December 2026</b>: the weekly newsletters of November 2026" in monthly
+    assert "still to come" not in monthly  # November is over
+    write_digest_pages({**pubs, "generated": "2026-12-08T06:00:00+00:00"}, CFG, [], dist, digests)
+    page = (dist / "digest-monthly.html").read_text()  # December has no weekly issue yet: the last sent monthly shows
+    assert "Sent <b>Monday 2 November 2026</b>. The next issue, on Monday 4 January 2027, collects the weekly newsletters of December 2026." in page
+    assert "Paper 0" in monthly and 'href="digests/monthly/2026-11-02.html"' in monthly and "October 2026" in monthly
+    page = (dist / "digests" / "monthly" / "2026-11-02.html").read_text()
+    assert "sent monthly" in page and 'href="../../digest-monthly.html" aria-current="page"' in page
+    assert 'href="../digest-monthly.html">Monthly' in (dist / "digests" / "2026-11-02.html").read_text()
+
+
+def test_monthly_campaign_goes_out_once_on_the_first_monday(tmp_path, monkeypatch):
+    import json
+    from pubpulse import brevo, build
+    out, digests = tmp_path / "out", tmp_path / "digests"
+    out.mkdir()
+    monkeypatch.setattr(brevo, "OUT_DIR", out)
+    monkeypatch.setattr(build, "DIGESTS_DIR", digests)
+    monkeypatch.setenv("SMTP_FROM", "sender@example.org")
+    (out / "monthly.html").write_text("<p>month {{UNSUBSCRIBE_URL}}</p>")
+    (out / "monthly_subject.txt").write_text("pubpulse monthly: 2 new publications in November 2026\n")
+    (out / "monthly.json").write_text(json.dumps({"day": "2026-12-07", "count": 2, "ids": ["W1", "W2"]}))
+
+    class Client:
+        sent = []
+        def find_list(self, name): return {"id": 7} if name == "pubpulse monthly" else None
+        def list_info(self, list_id): return {"uniqueSubscribers": 4}
+        def send_campaign(self, list_id, subject, html, *a, **kw):
+            self.sent.append((list_id, subject, html)); return {"id": 1}
+
+    client = Client()
+    assert brevo.run_monthly(client, {}, today="2026-12-08") == 0 and client.sent == []  # not the first Monday
+    brevo.run_monthly(client, {}, today="2026-12-07")
+    assert client.sent == [(7, "pubpulse monthly: 2 new publications in November 2026", "<p>month {{ unsubscribe }}</p>")]
+    assert json.loads((digests / "monthly" / "2026-12-07.json").read_text()) == {"ids": ["W1", "W2"]}
+    brevo.run_monthly(client, {}, today="2026-12-07")
+    assert len(client.sent) == 1  # once

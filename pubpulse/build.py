@@ -195,9 +195,12 @@ def _item_html(w: dict, names: dict[str, str], site: str) -> str:
     )
 
 
-def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, issue_date: str | None = None, test_note: str | None = None) -> dict:
+def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, issue_date: str | None = None, test_note: str | None = None,
+                 monthly: list[tuple[str, list[str]]] | None = None) -> dict:
     """Newsletter (subject, html, text, Teams card) for the works not announced yet. Only papers published within
-    digest.recent_days are news; older papers that only now got linked to a member are left out."""
+    digest.recent_days are news; older papers that only now got linked to a member are left out.
+    monthly = [(day, ids)] of weekly issues: the monthly edition, those issues in one mail (current data, so later
+    corrections apply), one section per week."""
     from datetime import date
     names = people_names(pubs)
     last = pubs.get("last_run") or {}
@@ -207,6 +210,15 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
     # Cutoffs count back from the issue day, so the web preview of Monday's issue matches what Monday sends.
     ref_day = issue_date or last.get("date")
     recent, _older = split_recent(all_items, recent_days, ref_day)
+    if monthly is not None:
+        by_id = {w["id"]: w for w in pubs.get("works", [])}
+        seen: set[str] = set()
+        weeks = []
+        for day, ids in sorted(monthly, reverse=True):
+            ws = [by_id[i] for i in ids if i in by_id and i not in seen]
+            seen.update(w["id"] for w in ws)
+            weeks.append((day, ws))
+        all_items = recent = [w for _day, ws in weeks for w in ws]
     # The newsletter follows the team-window rule (verified group affiliation, or a team member with no other
     # affiliation listed); papers led by another Maastricht group get a section of their own. Papers listing every team
     # member with another institution only are not in the collection at all (sync.fetch_works).
@@ -228,6 +240,17 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         ("Published earlier, only now listed", f"Published in the past {recent_days} days; these reached OpenAlex, our source, only this week.", earlier),
         ("Also by team members, led by another group", "On these papers the senior author leads another Maastricht group.", elsewhere),
     ) if ws]
+    if monthly is not None:
+        in_items = {w["id"] for w in items}
+        group = [w for w in items if counted(w)]
+        sections = [(f"Week {date.fromisoformat(day).isocalendar()[1]} · newsletter of {date.fromisoformat(day).strftime('%-d %B')}", "",
+                     sorted([w for w in ws if w["id"] in in_items and counted(w)], key=lambda w: _draft_for(w) is None))
+                    for day, ws in weeks]
+        sections = [x for x in sections if x[2]]
+        if elsewhere:
+            sections.append(("Also by team members, led by another group", "On these papers the senior author leads another Maastricht group.", elsewhere))
+        items = [w for _t, _n, ws in sections for w in ws]
+        this_week, earlier = group, []
     breakdown = ", ".join(x for x in (
         f"{len(this_week)} published last week" if this_week else "",
         f"{len(earlier)} published earlier and only now listed in OpenAlex" if earlier else "",
@@ -239,13 +262,31 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
     n = len(items)
     lead = ((_draft_for(items[0]) or {}).get("headline") or items[0]["title"]) if items else ""
     lead = lead if len(lead) <= 70 else lead[:67].rsplit(" ", 1)[0] + "…"
-    # "New" = found since the previous newsletter (OpenAlex indexes with a delay), not published this week.
-    subject = f"{prefix}: {n} new publication{'s' if n != 1 else ''}" + (f" · {lead}" if lead else "")
     try:
         day = date.fromisoformat(issue_date or last.get("date") or "")
     except ValueError:
         day = date.today()
-    issue = f"Week {day.isocalendar()[1]} · {day.strftime('%A %-d %B %Y')}"
+    s_ = "s" if n != 1 else ""
+    if monthly is None:
+        # "New" = found since the previous newsletter (OpenAlex indexes with a delay), not published this week.
+        subject = f"{prefix}: {n} new publication{s_}" + (f" · {lead}" if lead else "")
+        issue = f"Week {day.isocalendar()[1]} · {day.strftime('%A %-d %B %Y')}"
+        ed = {"masthead": "pubpulse newsletter", "period": f"Week {day.isocalendar()[1]}", "title": "THE PUBPULSE NEWSLETTER",
+              "some": f"{n} new paper{s_} since the last newsletter.", "none": "Nothing new since the last newsletter.",
+              "none_note": "The next issue will appear when new publications are ready to share.", "page": "digest.html",
+              "sent": f'Sent by pubpulse to {dg.get("list_name") or "the group list"} on Mondays when there is something new.'}
+    else:
+        month = covered_month(day.isoformat())
+        breakdown = ", ".join(x for x in (
+            f"{len(weeks)} weekly newsletter{'s' if len(weeks) != 1 else ''}",
+            f"{len(elsewhere)} led by another group" if elsewhere else "") if x)
+        subject = f"{prefix} monthly: {n} new publication{s_} in {month}" + (f" · {lead}" if lead else "")
+        issue = f"{month} · {day.strftime('%A %-d %B %Y')}"
+        ed = {"masthead": "pubpulse monthly", "period": month, "title": "THE PUBPULSE MONTHLY",
+              "some": f"{n} new paper{s_} in {month}.", "none": f"No new papers in {month}.",
+              "none_note": "The weekly newsletters of this month had nothing new.", "page": "digest-monthly.html",
+              "sent": f'Sent by pubpulse to {dg.get("monthly_list_name") or "the monthly list"} on the first Monday of the month: '
+                      "the past month's weekly newsletters in one email."}
 
     per_person: dict[str, int] = {}
     for w in items:
@@ -294,23 +335,23 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         f'<tr><td class="email-pad" bgcolor="{NAVY}" style="background:{NAVY};padding:28px 36px 30px">'
         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed"><tr>'
         f'<td width="140" valign="middle"><a href="{html.escape(site)}"><img class="email-cds" src="{html.escape(site)}assets/cds-email.png" width="128" height="64" alt="Clinical Data Science" style="display:block;width:128px;height:64px;border:0;color:#ffffff;font:12px/18px {SANS}"></a></td>'
-        f'<td align="right" valign="middle"><p style="margin:0;color:#ffffff;font:600 13px/21px {SANS}">pubpulse newsletter</p>'
-        f'<p style="margin:3px 0 0;color:#b7cce0;font:12px/19px {SANS}">Week {day.isocalendar()[1]}<br>{html.escape(day.strftime("%-d %B %Y"))}</p></td></tr></table>'
+        f'<td align="right" valign="middle"><p style="margin:0;color:#ffffff;font:600 13px/21px {SANS}">{ed["masthead"]}</p>'
+        f'<p style="margin:3px 0 0;color:#b7cce0;font:12px/19px {SANS}">{html.escape(ed["period"])}<br>{html.escape(day.strftime("%-d %B %Y"))}</p></td></tr></table>'
         f'<h1 class="email-title" style="margin:28px 0 8px;color:#ffffff;font:600 30px/37px {SANS};letter-spacing:-.7px">New from<br>Clinical Data Science</h1>'
         f'<p style="margin:0;color:#b7cce0;font:14px/22px {SANS}">Research from our team, in one place.</p></td></tr>' + banner,
         f'<tr><td class="email-pad" style="padding:28px 36px;font:15px/24px {SANS};color:#213449">'
-        + (f'<p style="margin:0 0 10px;color:{NAVY};font:600 19px/27px {SANS}">{n} new paper{"s" if n != 1 else ""} since the last newsletter.</p>'
+        + (f'<p style="margin:0 0 10px;color:{NAVY};font:600 19px/27px {SANS}">{html.escape(ed["some"])}</p>'
            f'<p style="margin:0 0 12px;font:14px/22px {SANS}">With {html.escape(person_line)}.</p>'
            + (f'<p style="margin:0;color:{MUTED};font:13px/21px {SANS}">{html.escape(breakdown)}.</p>'
               if len(sections) > 1 else "") if n else
-           f'<p style="margin:0 0 8px;color:{NAVY};font:600 19px/27px {SANS}">Nothing new since the last newsletter.</p>'
-           f'<p style="margin:0;color:{MUTED};font:14px/22px {SANS}">The next issue will appear when new publications are ready to share.</p>')
+           f'<p style="margin:0 0 8px;color:{NAVY};font:600 19px/27px {SANS}">{html.escape(ed["none"])}</p>'
+           f'<p style="margin:0;color:{MUTED};font:14px/22px {SANS}">{html.escape(ed["none_note"])}</p>')
         + "</td></tr>",
         "".join(_section_html(title, note) + "".join(_item_html(w, names, site) for w in ws) for title, note, ws in sections),
         f'<tr><td class="email-pad" bgcolor="#f5f8fb" style="padding:24px 36px 18px;background:#f5f8fb;border-top:1px solid {LINE}">'
         f'<p style="margin:0 0 6px;color:{NAVY};font:600 16px/24px {SANS}">Explore the full collection</p>'
         f'<p style="margin:0 0 16px;color:{MUTED};font:14px/22px {SANS}">Find more research, people and topics in pubpulse.</p>'
-        f'{_button(site, "Browse all publications")}<a href="{html.escape(site)}digest.html" style="display:inline-block;margin:0 0 8px;color:{ACCENT};font:600 13px/20px {SANS}">View in your browser →</a></td></tr>',
+        f'{_button(site, "Browse all publications")}<a href="{html.escape(site)}{ed["page"]}" style="display:inline-block;margin:0 0 8px;color:{ACCENT};font:600 13px/20px {SANS}">View in your browser →</a></td></tr>',
     ]
     if notes:
         body.append(f'<tr><td class="email-pad" style="padding:22px 36px;font:12px/20px {SANS};color:{MUTED}">'
@@ -324,7 +365,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         f'<td width="35%" align="right" valign="middle" style="padding-left:16px"><a href="https://www.mumc.nl/"><img src="{html.escape(site)}assets/maastricht-umc-email.png" width="136" height="25" alt="Maastricht UMC+" style="display:block;width:136px;max-width:100%;height:auto;border:0;color:#ffffff;font:10px/14px {SANS}"></a></td>'
         '</tr></table></td></tr>'
         f'<tr><td class="email-pad" style="background:#f5f7fa;padding:22px 36px;font:12px/20px {SANS};color:{MUTED}">'
-        f'<p style="margin:0 0 10px;font:12px/20px {SANS}">Sent by pubpulse to {html.escape(dg.get("list_name") or "the group list")} on Mondays when there is something new.</p>'
+        f'<p style="margin:0 0 10px;font:12px/20px {SANS}">{html.escape(ed["sent"])}</p>'
         f'<p style="margin:0 0 14px;font:12px/20px {SANS}">Automated overview, not manually verified: papers are matched by simple rules and mistakes are expected. Data: OpenAlex.</p>'
         f'<p style="margin:0;font:12px/20px {SANS}"><a href="{{{{UNSUBSCRIBE_URL}}}}" style="color:#445d78">Unsubscribe</a> &nbsp;·&nbsp; <a href="{html.escape(site)}#subscribe" style="color:#445d78">Subscribe</a> &nbsp;·&nbsp; '
         f'<a href="{html.escape(site)}feed.xml" style="color:#445d78">RSS</a></p></td></tr>'
@@ -332,8 +373,8 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
     )
     html_body = "\n".join(body)
 
-    text_lines = [f"THE PUBPULSE NEWSLETTER · {issue}"] + ([test_note] if test_note else []) + [
-        f"{group}: {n} new paper(s) since the last newsletter" + (f", with {person_line}" if n else ""), ""]
+    text_lines = [f"{ed['title']} · {issue}"] + ([test_note] if test_note else []) + [
+        f"{group}: {ed['some'] if n else ed['none']}" + (f" With {person_line}." if n else ""), ""]
     for i, w in enumerate(items, 1):
         for title, note, ws in sections:
             if w is ws[0]:
@@ -348,7 +389,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         if summary := _summary(w, d):
             text_lines.append(f"   {summary}")
         text_lines += [f"   {work_link(w)}", ""]
-    text_lines += [f"All publications: {site}", f"Newsletter on the web: {site}digest.html"]
+    text_lines += [f"All publications: {site}", f"Newsletter on the web: {site}{ed['page']}"]
     if review:
         text_lines += ["", f"{len(review)} staff profiles without a confirmed author match: {site}#coverage-notes"]
     text_lines += ["", "Unsubscribe: {{UNSUBSCRIBE_URL}}"]
@@ -387,7 +428,8 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
             },
         }],
     }
-    return {"subject": subject, "html": html_body, "text": "\n".join(text_lines), "teams": teams, "new_count": n, "pending_count": len(all_items)}
+    return {"subject": subject, "html": html_body, "text": "\n".join(text_lines), "teams": teams, "new_count": n, "pending_count": len(all_items),
+            "ids": [w["id"] for w in items]}
 
 
 # ---------------------------------------------------------------------------------------------- newsletter page
@@ -405,13 +447,49 @@ def next_monday(generated: str | None) -> str:
     return (d + timedelta(days=(7 - d.weekday()) % 7)).isoformat()
 
 
-def archive_digest(html_body: str, day: str, digests_dir: Path | None = None) -> Path:
-    """Keep a copy of a newsletter that was actually sent (called after a successful send)."""
+def archive_digest(html_body: str, day: str, digests_dir: Path | None = None, ids: list[str] | None = None) -> Path:
+    """Keep a copy of a newsletter that was actually sent (called after a successful send), and the papers it
+    announced (<day>.json), from which the monthly edition is put together."""
     folder = digests_dir or DIGESTS_DIR
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"{day}.html"
     path.write_text(html_body.replace("{{UNSUBSCRIBE_URL}}", "#"), encoding="utf-8")
+    if ids is not None:
+        (folder / f"{day}.json").write_text(json.dumps({"ids": ids}) + "\n", encoding="utf-8")
     return path
+
+
+def first_monday(year: int, month: int):
+    from datetime import date, timedelta
+    d = date(year, month, 1)
+    return d + timedelta(days=(7 - d.weekday()) % 7)
+
+
+def next_monthly_day(today: str) -> str:
+    """The monthly issue goes out on the first Monday of the month: today when that is today, else the next one."""
+    from datetime import date
+    d = date.fromisoformat(today[:10])
+    first = first_monday(d.year, d.month)
+    if first >= d:
+        return first.isoformat()
+    return first_monday(d.year + (d.month == 12), d.month % 12 + 1).isoformat()
+
+
+def covered_month(issue_day: str) -> str:
+    """The month whose weekly newsletters a monthly issue collects: the one before the issue's month."""
+    from datetime import date, timedelta
+    return (date.fromisoformat(issue_day[:10]).replace(day=1) - timedelta(days=1)).strftime("%B %Y")
+
+
+def monthly_weeks(issue_day: str, digests_dir: Path | None = None) -> list[tuple[str, list[str]]]:
+    """[(day, ids)] of the weekly newsletters sent in the month before issue_day's month."""
+    from datetime import date, timedelta
+    folder = digests_dir or DIGESTS_DIR
+    prev = date.fromisoformat(issue_day[:10]).replace(day=1) - timedelta(days=1)
+    out = []
+    for path in sorted(folder.glob(f"{prev:%Y-%m}-*.json")):
+        out.append((path.stem, json.loads(path.read_text(encoding="utf-8")).get("ids") or []))
+    return out
 
 
 def _long_date(day: str) -> str:
@@ -460,7 +538,8 @@ def build_version(repo_url: str = "") -> str:
     return f'<p class="build-version">Version {commit} · built {when}</p>'
 
 
-def digest_page(heading: str, status: str, body: str, archive: list[str], site: str, prefix: str = "", version: str = "") -> str:
+def digest_page(heading: str, status: str, body: str, archive: list[str], site: str, prefix: str = "", version: str = "",
+                edition: str = "weekly") -> str:
     import hashlib
 
     def asset(name: str) -> str:
@@ -469,9 +548,16 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
         return prefix + name + version
 
     email_styles, preview = _digest_preview(body, site, prefix)
+    folder = "digests/monthly/" if edition == "monthly" else "digests/"
+    label = (lambda d: covered_month(d)) if edition == "monthly" else (lambda d: f'Week {__import__("datetime").date.fromisoformat(d).isocalendar()[1]}')
     issues = "".join(
-        f'<a class="digest-issue" href="{prefix}digests/{d}.html"><span>Week {__import__("datetime").date.fromisoformat(d).isocalendar()[1]}</span>{html.escape(_long_date(d))}<span aria-hidden="true">→</span></a>'
+        f'<a class="digest-issue" href="{prefix}{folder}{d}.html"><span>{html.escape(label(d))}</span>{html.escape(_long_date(d))}<span aria-hidden="true">→</span></a>'
         for d in archive)
+    switch = (
+        '<nav class="edition-switch" aria-label="Edition">'
+        + "".join(f'<a href="{prefix}{page}"' + (' aria-current="page"' if key == edition else "") + f">{name}</a>"
+                  for key, page, name in (("weekly", "digest.html", "Weekly"), ("monthly", "digest-monthly.html", "Monthly")))
+        + "</nav>")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#001c3d">
@@ -487,11 +573,11 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
 <nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <section class="digest-hero"><div class="wrap digest-hero-inner"><div>
-<p class="eyebrow">THE PUBPULSE NEWSLETTER</p><h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
+<p class="eyebrow">THE PUBPULSE NEWSLETTER</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
 <div class="digest-actions"><a class="button button-dark" href="{prefix}./#subscribe">Get the newsletter <span aria-hidden="true">→</span></a><a href="{prefix}./#publications">Browse all publications</a></div>
 </div></section>
 <main class="digest-content" id="newsletter">
-<div class="digest-preview-heading"><h2>Newsletter preview</h2><p>Weekly research updates</p></div>
+<div class="digest-preview-heading"><h2>Newsletter preview</h2><p>{"Monthly: the weekly newsletters of a month in one email" if edition == "monthly" else "Weekly research updates"}</p></div>
 <div class="digest-preview">{preview}</div>
 {f'<section class="digest-past"><h2>Past issues</h2><div class="digest-issues">{issues}</div></section>' if archive else ''}
 </main>
@@ -527,6 +613,40 @@ def write_digest_pages(pubs: dict, cfg: dict, pending: list[str], dist: Path, di
             page = digest_page(f"Issue of {_long_date(day)}", f"Sent {html.escape(_long_date(day))}.",
                                (folder / f"{day}.html").read_text(encoding="utf-8"), [d for d in archive if d != day], site, prefix="../", version=version)
             (dist / "digests" / f"{day}.html").write_text(page.replace('href="../digests/', 'href="'), encoding="utf-8")
+    write_monthly_pages(pubs, cfg, dist, folder, version)
+
+
+def write_monthly_pages(pubs: dict, cfg: dict, dist: Path, digests_dir: Path, version: str = "") -> None:
+    """dist/digest-monthly.html = the monthly issue being put together (or the last one sent while the next has
+    nothing yet); dist/digests/monthly/<date>.html = every monthly issue that was sent."""
+    site = cfg.get("site_url", "")
+    folder = digests_dir / "monthly"
+    generated = pubs.get("generated") or __import__("datetime").date.today().isoformat()
+    day = next_monthly_day(generated)
+    month = covered_month(day)
+    ongoing = __import__("datetime").date.fromisoformat(generated[:10]).strftime("%B %Y") == month
+    weeks = monthly_weeks(day, digests_dir)
+    queued = build_digest(pubs, cfg, issue_date=day, monthly=weeks)
+    archive = sorted((p.stem for p in folder.glob("*.html")), reverse=True) if folder.exists() else []
+    if queued["new_count"] or not archive:
+        heading = "This month's newsletter" if queued["new_count"] else "The next monthly newsletter"
+        status = (f"Preview of the issue for <b>{html.escape(_long_date(day))}</b>: the weekly newsletters of {html.escape(month)} in one email. "
+                  + ("Weekly issues still to come this month are added." if ongoing else "") if queued["new_count"] else
+                  f"Nothing yet for <b>{html.escape(_long_date(day))}</b>, which collects the weekly newsletters of {html.escape(month)}.")
+        body = queued["html"]
+    else:
+        heading = "This month's newsletter"
+        status = (f"Sent <b>{html.escape(_long_date(archive[0]))}</b>. The next issue, on {html.escape(_long_date(day))}, collects the weekly "
+                  f"newsletters of {html.escape(month)}.")
+        body = (folder / f"{archive[0]}.html").read_text(encoding="utf-8")
+    (dist / "digest-monthly.html").write_text(digest_page(heading, status, body, archive, site, version=version, edition="monthly"), encoding="utf-8")
+    if archive:
+        (dist / "digests" / "monthly").mkdir(parents=True, exist_ok=True)
+        for d in archive:
+            page = digest_page(f"Issue of {_long_date(d)}", f"Sent {html.escape(_long_date(d))}: the weekly newsletters of {html.escape(covered_month(d))}.",
+                               (folder / f"{d}.html").read_text(encoding="utf-8"), [x for x in archive if x != d], site,
+                               prefix="../../", version=version, edition="monthly")
+            (dist / "digests" / "monthly" / f"{d}.html").write_text(page.replace('href="../../digests/monthly/', 'href="'), encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------------------------- run
@@ -548,6 +668,13 @@ def run(config_path: Path | None = None) -> dict:
     (OUT_DIR / "teams.json").write_text(json.dumps(digest["teams"], ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT_DIR / "new_count.txt").write_text(str(digest["new_count"]), encoding="utf-8")
     (OUT_DIR / "pending_count.txt").write_text(str(digest.get("pending_count", digest["new_count"])), encoding="utf-8")
+    (OUT_DIR / "digest_ids.json").write_text(json.dumps(digest["ids"]), encoding="utf-8")
+    # The monthly issue for the first Monday of the month; send-campaign --monthly sends it on that day only.
+    monthly_day = next_monthly_day(pubs.get("generated") or datetime.now(timezone.utc).date().isoformat())
+    monthly = build_digest(pubs, cfg, issue_date=monthly_day, monthly=monthly_weeks(monthly_day))
+    (OUT_DIR / "monthly.html").write_text(monthly["html"], encoding="utf-8")
+    (OUT_DIR / "monthly_subject.txt").write_text(monthly["subject"], encoding="utf-8")
+    (OUT_DIR / "monthly.json").write_text(json.dumps({"day": monthly_day, "count": monthly["new_count"], "ids": monthly["ids"]}), encoding="utf-8")
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)

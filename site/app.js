@@ -649,13 +649,13 @@
       form.classList.add("hidden");
       unsubLink.classList.add("hidden");
       $("digest-note").textContent =
-        "Enter your email, confirm the link we send you, done.";
+        "Enter your email, choose weekly or monthly, confirm the link we send you, done.";
       $("join-note").textContent =
         "Every digest has an unsubscribe link at the bottom. Your address is stored privately and only used for this digest.";
       const frame = document.createElement("iframe");
       frame.className = "signup-frame";
       frame.src = formUrl;
-      frame.title = "Subscribe to the weekly digest";
+      frame.title = "Subscribe to the pubpulse newsletter";
       frame.loading = "lazy";
       frame.setAttribute("allowfullscreen", "");
       $("join-note").before(frame);

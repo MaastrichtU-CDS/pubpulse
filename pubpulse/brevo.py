@@ -20,6 +20,7 @@ log = logging.getLogger(__name__)
 API = "https://api.brevo.com/v3"
 LIST_STATE = DATA_DIR / "brevo_list.json"
 LIST_NAME = "pubpulse weekly"
+MONTHLY_LIST_NAME = "pubpulse monthly"
 
 
 class Brevo:
@@ -90,7 +91,42 @@ def campaign_html(html: str) -> str:
     return html.replace("{{UNSUBSCRIBE_URL}}", "{{ unsubscribe }}")
 
 
-def run() -> int:
+def run_monthly(client: Brevo, dg: dict, today: str | None = None) -> int:
+    """Send the monthly issue (out/monthly.html, built by `build`) to the monthly list, on the first Monday of the month
+    only, once. The list is not created here: it is the one subscribers choose in the Brevo sign-up form."""
+    from .build import DIGESTS_DIR, archive_digest
+    info = json.loads((OUT_DIR / "monthly.json").read_text(encoding="utf-8"))
+    today = today or datetime.now(timezone.utc).date().isoformat()
+    if info["day"] != today:
+        log.info("monthly issue is due on %s, not today: nothing sent", info["day"])
+        return 0
+    if (DIGESTS_DIR / "monthly" / f"{today}.html").exists():
+        log.info("monthly issue of %s was already sent", today)
+        return 0
+    if not info["count"]:
+        log.info("monthly issue of %s has no papers: nothing sent", today)
+        return 0
+    lst = client.find_list(dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME)
+    n = int((client.list_info(lst["id"]).get("uniqueSubscribers") or 0)) if lst else 0
+    if not n:
+        log.info("no monthly subscribers%s: nothing sent", "" if lst else " (no Brevo list '%s' yet)" % (dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME))
+        return 0
+    html = (OUT_DIR / "monthly.html").read_text(encoding="utf-8")
+    subject = (OUT_DIR / "monthly_subject.txt").read_text(encoding="utf-8").strip()
+    camp = client.send_campaign(lst["id"], subject, campaign_html(html), sender(dg), dg.get("from_name") or "pubpulse", reply_to=dg.get("reply_to"))
+    log.info("Brevo monthly campaign %s sent to list %s (%d subscribers)", camp.get("id"), lst["id"], n)
+    archive_digest(html, today, DIGESTS_DIR / "monthly", ids=info["ids"])
+    return 0
+
+
+def sender(dg: dict) -> str:
+    sender_email = os.environ.get("SMTP_FROM") or os.environ.get("BREVO_SENDER") or dg.get("sender_email")
+    if not sender_email:
+        raise SystemExit("no sender address: set SMTP_FROM (a sender verified in Brevo)")
+    return sender_email
+
+
+def run(monthly: bool = False) -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     key = api_key()
     if not key:
@@ -99,6 +135,8 @@ def run() -> int:
     cfg = load_config()
     dg = cfg.get("digest") or {}
     client = Brevo(key)
+    if monthly:
+        return run_monthly(client, dg)
     list_id = ensure_list(client, dg.get("brevo_list_name") or LIST_NAME)
     info = client.list_info(list_id)
     n = int(info.get("uniqueSubscribers") or 0)
@@ -107,12 +145,11 @@ def run() -> int:
         return 0
     subject = (OUT_DIR / "subject.txt").read_text(encoding="utf-8").strip()
     html = campaign_html((OUT_DIR / "digest.html").read_text(encoding="utf-8"))
-    sender_email = os.environ.get("SMTP_FROM") or os.environ.get("BREVO_SENDER") or dg.get("sender_email")
-    if not sender_email:
-        raise SystemExit("no sender address: set SMTP_FROM (a sender verified in Brevo)")
-    camp = client.send_campaign(list_id, subject, html, sender_email, dg.get("from_name") or "pubpulse", reply_to=dg.get("reply_to"))
+    camp = client.send_campaign(list_id, subject, html, sender(dg), dg.get("from_name") or "pubpulse", reply_to=dg.get("reply_to"))
     log.info("Brevo campaign %s sent to list %s (%d subscribers)", camp.get("id"), list_id, n)
     (OUT_DIR / "sent.txt").write_text(f"campaign {camp.get('id')} to {n} subscribers\n", encoding="utf-8")
     from .build import archive_digest
-    archive_digest((OUT_DIR / "digest.html").read_text(encoding="utf-8"), datetime.now(timezone.utc).date().isoformat())
+    ids_path = OUT_DIR / "digest_ids.json"
+    archive_digest((OUT_DIR / "digest.html").read_text(encoding="utf-8"), datetime.now(timezone.utc).date().isoformat(),
+                   ids=json.loads(ids_path.read_text(encoding="utf-8")) if ids_path.exists() else None)
     return 0

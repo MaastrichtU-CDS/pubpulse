@@ -94,6 +94,34 @@
     sans-serif;
   letter-spacing: -1.1px;
 }
+.edition-switch {
+  display: inline-flex;
+  gap: 2px;
+  margin: 0 0 16px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+}
+.edition-switch a {
+  padding: 5px 16px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.edition-switch a:hover {
+  color: var(--navy);
+}
+.edition-switch a[aria-current="page"] {
+  background: var(--navy);
+  color: #fff;
+}
+.edition-switch a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
 .digest-status {
   margin: 0;
   color: var(--muted);
