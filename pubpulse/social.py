@@ -74,7 +74,8 @@ stays "can", a proof of concept stays a proof of concept). Mark anything you are
 
 Source: the abstract below, or the PDF if one is attached (then use its abstract and results, nothing else). If there is
 no abstract and no PDF, or too little text to write from, do not write the post and do not guess from the title: reply
-with one sentence asking me to paste the abstract or attach the PDF.
+with one short sentence asking me to paste the abstract or attach the PDF, and put the paper's DOI link on the next line
+as a plain clickable URL, so I can open the paper with one click.
 
 Write three parts:
 1. post: 110 to 170 words, no links, in short paragraphs. The post is published under the line "New publication:

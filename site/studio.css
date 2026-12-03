@@ -412,6 +412,13 @@
 .se-abstract-box {
   margin: 0 0 14px;
 }
+.se-abstract-open {
+  margin: -2px 0 8px !important;
+  font-size: 12px !important;
+}
+.se-abstract-open a {
+  color: var(--accent);
+}
 .se-abstract-box textarea {
   font-family: inherit;
   font-size: 13px;

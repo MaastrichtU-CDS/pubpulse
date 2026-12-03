@@ -49,7 +49,7 @@
   }
   // A paper without an abstract on record (paywalled conference abstracts, mostly): the person pastes it in the studio or
   // attaches the PDF in the chat, and the prompt tells the chat to ask for it rather than write from the title.
-  const MISSING_ABSTRACT = "(none on record: use the attached PDF if there is one; otherwise ask me to paste the abstract or attach the PDF, and write nothing yet)";
+  const MISSING_ABSTRACT = "(none on record: use the attached PDF if there is one; otherwise ask me to paste the abstract or attach the PDF, give me the DOI link above as a clickable URL, and write nothing yet)";
 
   // The card shows the paper's own title, so a reply needs no headline (one in an older reply is ignored).
   const ANSWER_FIELDS = ["post", "comment", "short"];
@@ -209,6 +209,7 @@
             <p>It already holds the paper and our writing rules. Paste it in a new chat and send.</p>
             ${paper.abstract ? "" : `<div class="se-abstract-box">
               <label class="se-label" for="se-abstract">We have no abstract for this paper <span>Paste it here, or add the PDF in ChatGPT</span></label>
+              <p class="se-abstract-open"><a href="${esc(paper.link)}" target="_blank" rel="noopener">Open the paper to copy its abstract ↗</a></p>
               <textarea class="se-abstract" id="se-abstract" rows="4" placeholder="Paste the abstract here (optional)"></textarea>
             </div>`}
             <div class="se-action-row"><button type="button" class="button button-small button-dark" data-act="copy-prompt">Copy the prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener" class="se-chat-link">Open ChatGPT ↗</a></div>
