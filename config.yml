@@ -129,6 +129,9 @@ digest:
   # Monthly edition: on the first Monday of the month the previous month's weekly newsletters in one email, to this
   # Brevo list (subscribers choose weekly and/or monthly in the sign-up form). Not sent while the list does not exist.
   brevo_monthly_list_name: "pubpulse monthly"
+  # The Brevo sign-up form of the monthly list ("share" link). Set: the website dialog gets a Weekly | Monthly switch
+  # that shows the chosen edition's form. Empty: the dialog offers the weekly form only.
+  subscribe_form_url_monthly: ""
   monthly_list_name: "the pubpulse monthly list"
   list_name: "the pubpulse weekly list"
   from_name: "pubpulse"

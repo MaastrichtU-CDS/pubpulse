@@ -483,6 +483,8 @@
           [
             "#publications",
             "#subscribe",
+            "#subscribe-weekly",
+            "#subscribe-monthly",
             "#subscribed",
             "#unsubscribe",
             "#scholar",
@@ -649,27 +651,50 @@
       form.classList.add("hidden");
       unsubLink.classList.add("hidden");
       $("digest-note").textContent =
-        "Enter your email, choose weekly or monthly, confirm the link we send you, done.";
+        "Enter your email, confirm the link we send you, done.";
       $("join-note").textContent =
-        "Every digest has an unsubscribe link at the bottom. Your address is stored privately and only used for this digest.";
+        "Every issue has an unsubscribe link at the bottom. Your address is stored privately and only used for this newsletter.";
+      // One Brevo form per edition (each signs up to its own list); the switch shows the chosen one.
+      const forms = { weekly: formUrl, monthly: safeLink(list.subscribe_form_url_monthly) };
+      const choice = $("edition-choice");
       const frame = document.createElement("iframe");
       frame.className = "signup-frame";
-      frame.src = formUrl;
-      frame.title = "Subscribe to the pubpulse newsletter";
       frame.loading = "lazy";
       frame.setAttribute("allowfullscreen", "");
       $("join-note").before(frame);
       const fallback = document.createElement("p");
       fallback.className = "join-note";
-      fallback.innerHTML = `Form not showing? <a href="${esc(formUrl)}" target="_blank" rel="noopener">Open it in a new tab ↗</a>`;
       $("join-note").before(fallback);
-      if (["#subscribe", "#subscribed"].includes(initialHash) && !dialog.open) {
+      const pick = (edition) => {
+        if (!forms[edition]) edition = "weekly";
+        choice.querySelectorAll("[data-edition]").forEach((b) =>
+          b.setAttribute("aria-checked", String(b.dataset.edition === edition)),
+        );
+        if (frame.src !== forms[edition]) frame.src = forms[edition];
+        frame.title = `Subscribe to the pubpulse ${edition} newsletter`;
+        fallback.innerHTML = `Form not showing? <a href="${esc(forms[edition])}" target="_blank" rel="noopener">Open it in a new tab ↗</a>`;
+      };
+      if (forms.monthly) {
+        choice.classList.remove("hidden");
+        choice.querySelectorAll("[data-edition]").forEach((b) =>
+          b.addEventListener("click", () => pick(b.dataset.edition)),
+        );
+      }
+      pick(initialHash === "#subscribe-monthly" ? "monthly" : "weekly");
+      window.addEventListener("hashchange", () => {
+        if (["#subscribe-weekly", "#subscribe-monthly"].includes(location.hash)) {
+          pick(location.hash.slice("#subscribe-".length));
+          if (!dialog.open) dialog.showModal();
+        }
+      });
+      if (["#subscribe", "#subscribe-weekly", "#subscribe-monthly", "#subscribed"].includes(initialHash) && !dialog.open) {
         if (initialHash === "#subscribed") {
           $("join-title").innerHTML = "You're on the list.";
           $("join-description").textContent =
-            "The next digest arrives on a Monday when there is something new.";
+            "The next issue arrives on a Monday (weekly) or on the first Monday of the month (monthly), when there is something new.";
           frame.remove();
           fallback.remove();
+          choice.remove();
         }
         dialog.showModal();
       }

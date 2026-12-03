@@ -76,7 +76,7 @@ def test_site_build_uses_current_mailing_list_settings(tmp_path, monkeypatch):
         monkeypatch.setattr(build, "load_config", lambda: {**CFG, "digest": digest})
         build.run()
         result = json.loads((build.DIST_DIR / "data" / "publications.json").read_text())
-        assert result["list"] == {key: digest.get(key, "") for key in ("subscribe_endpoint", "subscribe_form_url", "list_name")}
+        assert result["list"] == {key: digest.get(key, "") for key in ("subscribe_endpoint", "subscribe_form_url", "subscribe_form_url_monthly", "list_name")}
         assert result["works"] == pubs["works"]
         assert (build.DIST_DIR / "assets" / "pubpulse.svg").exists()
     assert pubs["list"]["subscribe_url"] == "https://example.org/old-list"
@@ -270,6 +270,10 @@ def test_digest_pages_switch_between_weekly_and_monthly(tmp_path):
     weekly, monthly = (dist / "digest.html").read_text(), (dist / "digest-monthly.html").read_text()
     assert '<a href="digest.html" aria-current="page">Weekly</a><a href="digest-monthly.html">Monthly</a>' in weekly
     assert '<a href="digest.html">Weekly</a><a href="digest-monthly.html" aria-current="page">Monthly</a>' in monthly
+    # Everything on the page names the edition shown, and the button subscribes to that one.
+    assert "THE PUBPULSE WEEKLY" in weekly and "Weekly newsletter preview" in weekly and 'href="./#subscribe-weekly">Get the weekly newsletter' in weekly
+    assert "THE PUBPULSE MONTHLY" in monthly and "Monthly newsletter preview" in monthly and 'href="./#subscribe-monthly">Get the monthly newsletter' in monthly
+    assert "<h1>Monthly newsletter · November 2026</h1>" in monthly and 'class="digest-page edition-monthly"' in monthly
     assert "Preview of the issue for <b>Monday 7 December 2026</b>: the weekly newsletters of November 2026" in monthly
     assert "still to come" not in monthly  # November is over
     write_digest_pages({**pubs, "generated": "2026-12-08T06:00:00+00:00"}, CFG, [], dist, digests)
@@ -277,7 +281,7 @@ def test_digest_pages_switch_between_weekly_and_monthly(tmp_path):
     assert "Sent <b>Monday 2 November 2026</b>. The next issue, on Monday 4 January 2027, collects the weekly newsletters of December 2026." in page
     assert "Paper 0" in monthly and 'href="digests/monthly/2026-11-02.html"' in monthly and "October 2026" in monthly
     page = (dist / "digests" / "monthly" / "2026-11-02.html").read_text()
-    assert "sent monthly" in page and 'href="../../digest-monthly.html" aria-current="page"' in page
+    assert "sent monthly" in page and 'href="../../digest-monthly.html" aria-current="page"' in page and "Past monthly issues" not in page
     assert 'href="../digest-monthly.html">Monthly' in (dist / "digests" / "2026-11-02.html").read_text()
 
 

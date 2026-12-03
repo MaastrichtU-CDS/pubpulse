@@ -122,6 +122,15 @@
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+.edition-monthly .digest-hero {
+  background: #ebf5ef;
+}
+.edition-monthly .digest-hero .eyebrow {
+  color: #0f6a49;
+}
+.edition-monthly .digest-hero::before {
+  background: #0f6a49;
+}
 .digest-status {
   margin: 0;
   color: var(--muted);

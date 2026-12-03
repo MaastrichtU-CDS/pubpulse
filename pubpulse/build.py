@@ -538,6 +538,16 @@ def build_version(repo_url: str = "") -> str:
     return f'<p class="build-version">Version {commit} · built {when}</p>'
 
 
+EDITIONS = {
+    "weekly": {"name": "Weekly", "page": "digest.html", "when": "Every Monday, when there is something new",
+               "eyebrow": "THE PUBPULSE WEEKLY", "cta": "Get the weekly newsletter", "preview": "Weekly newsletter preview",
+               "about": "New papers of the past week", "past": "Past weekly issues"},
+    "monthly": {"name": "Monthly", "page": "digest-monthly.html", "when": "First Monday of the month: the month's weekly newsletters in one email",
+                "eyebrow": "THE PUBPULSE MONTHLY", "cta": "Get the monthly newsletter", "preview": "Monthly newsletter preview",
+                "about": "A month of new papers in one email", "past": "Past monthly issues"},
+}
+
+
 def digest_page(heading: str, status: str, body: str, archive: list[str], site: str, prefix: str = "", version: str = "",
                 edition: str = "weekly") -> str:
     import hashlib
@@ -553,33 +563,34 @@ def digest_page(heading: str, status: str, body: str, archive: list[str], site: 
     issues = "".join(
         f'<a class="digest-issue" href="{prefix}{folder}{d}.html"><span>{html.escape(label(d))}</span>{html.escape(_long_date(d))}<span aria-hidden="true">→</span></a>'
         for d in archive)
+    ed = EDITIONS[edition]
     switch = (
         '<nav class="edition-switch" aria-label="Edition">'
-        + "".join(f'<a href="{prefix}{page}"' + (' aria-current="page"' if key == edition else "") + f">{name}</a>"
-                  for key, page, name in (("weekly", "digest.html", "Weekly"), ("monthly", "digest-monthly.html", "Monthly")))
+        + "".join(f'<a href="{prefix}{e["page"]}"' + (' aria-current="page"' if key == edition else "") + f'>{e["name"]}</a>'
+                  for key, e in EDITIONS.items())
         + "</nav>")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#001c3d">
-<title>{html.escape(heading)} · pubpulse</title>
+<title>{html.escape(heading)} · {ed["name"]} · pubpulse</title>
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/cds-icon.svg?v=cds-3">
 <link rel="icon" href="{prefix}favicon.ico?v=cds-3">
 <link rel="stylesheet" href="{asset('style.css')}">
 {email_styles}<link rel="stylesheet" href="{asset('digest.css')}"></head>
-<body class="digest-page">
+<body class="digest-page edition-{edition}">
 <a class="skip-link" href="#newsletter">Skip to newsletter</a>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="{prefix}./" aria-label="pubpulse home"><img src="{prefix}assets/cds-icon.svg?v=cds-3" width="36" height="36" alt=""><span>pub<span class="brand-light">pulse</span><small>RESEARCH UPDATES</small></span></a>
 <nav aria-label="Main navigation"><a href="{prefix}./#publications">Publications</a><a href="{prefix}./#stats">Statistics</a><a href="{prefix}social.html">Social posts</a><a href="{prefix}divisions.html">Divisions</a><a class="button button-small" href="{prefix}digest.html" aria-current="page">Newsletter <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <section class="digest-hero"><div class="wrap digest-hero-inner"><div>
-<p class="eyebrow">THE PUBPULSE NEWSLETTER</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
-<div class="digest-actions"><a class="button button-dark" href="{prefix}./#subscribe">Get the newsletter <span aria-hidden="true">→</span></a><a href="{prefix}./#publications">Browse all publications</a></div>
+<p class="eyebrow">{ed["eyebrow"]}</p>{switch}<h1>{html.escape(heading)}</h1><p class="digest-status">{status}</p></div>
+<div class="digest-actions"><a class="button button-dark" href="{prefix}./#subscribe-{edition}">{ed["cta"]} <span aria-hidden="true">→</span></a><a href="{prefix}./#publications">Browse all publications</a></div>
 </div></section>
 <main class="digest-content" id="newsletter">
-<div class="digest-preview-heading"><h2>Newsletter preview</h2><p>{"Monthly: the weekly newsletters of a month in one email" if edition == "monthly" else "Weekly research updates"}</p></div>
+<div class="digest-preview-heading"><h2>{ed["preview"]}</h2><p>{ed["about"]}</p></div>
 <div class="digest-preview">{preview}</div>
-{f'<section class="digest-past"><h2>Past issues</h2><div class="digest-issues">{issues}</div></section>' if archive else ''}
+{f'<section class="digest-past"><h2>{ed["past"]}</h2><div class="digest-issues">{issues}</div></section>' if archive else ''}
 </main>
 <footer class="digest-footer">Clinical Data Science <span aria-hidden="true">·</span> Maastro, Maastricht University &amp; Maastricht UMC+{version}</footer>
 </body></html>
@@ -596,7 +607,7 @@ def write_digest_pages(pubs: dict, cfg: dict, pending: list[str], dist: Path, di
     queued = build_digest({**pubs, "last_run": {**(pubs.get("last_run") or {}), "new_ids": []}}, cfg, pending, issue_date=monday)
     archive = sorted((p.stem for p in folder.glob("*.html")), reverse=True) if folder.exists() else []
     if queued["new_count"] or not archive:
-        heading = "This week's newsletter" if queued["new_count"] else "The next newsletter"
+        heading = "This week's newsletter" if queued["new_count"] else "The next weekly newsletter"
         status = (f"Preview of the issue for <b>{html.escape(_long_date(monday))}</b>. Papers that turn up before then are added; "
                   "nothing is sent when there is nothing new." if queued["new_count"] else
                   f"Nothing queued yet for <b>{html.escape(_long_date(monday))}</b>. New papers appear here as they are found (every weekday).")
@@ -610,7 +621,7 @@ def write_digest_pages(pubs: dict, cfg: dict, pending: list[str], dist: Path, di
     if archive:
         (dist / "digests").mkdir(exist_ok=True)
         for day in archive:
-            page = digest_page(f"Issue of {_long_date(day)}", f"Sent {html.escape(_long_date(day))}.",
+            page = digest_page(f"Weekly issue of {_long_date(day)}", f"Sent {html.escape(_long_date(day))}.",
                                (folder / f"{day}.html").read_text(encoding="utf-8"), [d for d in archive if d != day], site, prefix="../", version=version)
             (dist / "digests" / f"{day}.html").write_text(page.replace('href="../digests/', 'href="'), encoding="utf-8")
     write_monthly_pages(pubs, cfg, dist, folder, version)
@@ -629,13 +640,13 @@ def write_monthly_pages(pubs: dict, cfg: dict, dist: Path, digests_dir: Path, ve
     queued = build_digest(pubs, cfg, issue_date=day, monthly=weeks)
     archive = sorted((p.stem for p in folder.glob("*.html")), reverse=True) if folder.exists() else []
     if queued["new_count"] or not archive:
-        heading = "This month's newsletter" if queued["new_count"] else "The next monthly newsletter"
+        heading = f"Monthly newsletter · {month}" if queued["new_count"] else "The next monthly newsletter"
         status = (f"Preview of the issue for <b>{html.escape(_long_date(day))}</b>: the weekly newsletters of {html.escape(month)} in one email. "
                   + ("Weekly issues still to come this month are added." if ongoing else "") if queued["new_count"] else
                   f"Nothing yet for <b>{html.escape(_long_date(day))}</b>, which collects the weekly newsletters of {html.escape(month)}.")
         body = queued["html"]
     else:
-        heading = "This month's newsletter"
+        heading = f"Monthly newsletter · {covered_month(archive[0])}"
         status = (f"Sent <b>{html.escape(_long_date(archive[0]))}</b>. The next issue, on {html.escape(_long_date(day))}, collects the weekly "
                   f"newsletters of {html.escape(month)}.")
         body = (folder / f"{archive[0]}.html").read_text(encoding="utf-8")
@@ -643,7 +654,7 @@ def write_monthly_pages(pubs: dict, cfg: dict, dist: Path, digests_dir: Path, ve
     if archive:
         (dist / "digests" / "monthly").mkdir(parents=True, exist_ok=True)
         for d in archive:
-            page = digest_page(f"Issue of {_long_date(d)}", f"Sent {html.escape(_long_date(d))}: the weekly newsletters of {html.escape(covered_month(d))}.",
+            page = digest_page(f"Monthly issue of {_long_date(d)}", f"Sent {html.escape(_long_date(d))}: the weekly newsletters of {html.escape(covered_month(d))}.",
                                (folder / f"{d}.html").read_text(encoding="utf-8"), [x for x in archive if x != d], site,
                                prefix="../../", version=version, edition="monthly")
             (dist / "digests" / "monthly" / f"{d}.html").write_text(page.replace('href="../../digests/monthly/', 'href="'), encoding="utf-8")
@@ -683,7 +694,7 @@ def run(config_path: Path | None = None) -> dict:
     # Mailing-list settings may change between syncs; publish the current configuration.
     site_pubs = {
         **pubs,
-        "list": {k: (cfg.get("digest") or {}).get(k) or "" for k in ("subscribe_endpoint", "subscribe_form_url", "list_name")},
+        "list": {k: (cfg.get("digest") or {}).get(k) or "" for k in ("subscribe_endpoint", "subscribe_form_url", "subscribe_form_url_monthly", "list_name")},
         "site": cfg.get("site") or {},
         "pending_ids": load_pending() if NOTIFIED_PATH.exists() else [],
         "recent_days": int((cfg.get("digest") or {}).get("recent_days", 30)),
