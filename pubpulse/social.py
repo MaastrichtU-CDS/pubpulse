@@ -72,6 +72,10 @@ emojis, no "excited to share", no limitations. Use only facts from the abstract:
 "novel" or "breakthrough" unless the abstract says so; never make a claim stronger than the abstract does ("can"
 stays "can", a proof of concept stays a proof of concept). Mark anything you are unsure about with [check].
 
+Source: the abstract below, or the PDF if one is attached (then use its abstract and results, nothing else). If there is
+no abstract and no PDF, or too little text to write from, do not write the post and do not guess from the title: reply
+with one sentence asking me to paste the abstract or attach the PDF.
+
 Write three parts:
 1. post: 110 to 170 words, no links, in short paragraphs. The post is published under the line "New publication:
    <paper title>", which is added automatically: do not write it, and do not repeat or rephrase the title. Then: the

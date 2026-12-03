@@ -510,6 +510,13 @@
   border-left: 1px solid var(--line);
   padding-left: 32px;
 }
+.se-abstract-box {
+  margin: 0 0 14px;
+}
+.se-abstract-box textarea {
+  font-family: inherit;
+  font-size: 13px;
+}
 .se-action-row {
   display: flex;
   flex-wrap: wrap;

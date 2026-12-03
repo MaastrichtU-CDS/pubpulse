@@ -44,9 +44,12 @@
       ...(p.oa_url ? [`Open-access link: ${p.oa_url}`] : []),
       "",
       "Abstract:",
-      p.abstract || "(missing: paste the abstract here before sending)",
+      p.abstract || MISSING_ABSTRACT,
     ].join("\n");
   }
+  // A paper without an abstract on record (paywalled conference abstracts, mostly): the person pastes it in the studio or
+  // attaches the PDF in the chat, and the prompt tells the chat to ask for it rather than write from the title.
+  const MISSING_ABSTRACT = "(none on record: use the attached PDF if there is one; otherwise ask me to paste the abstract or attach the PDF, and write nothing yet)";
 
   // The card shows the paper's own title, so a reply needs no headline (one in an older reply is ignored).
   const ANSWER_FIELDS = ["post", "comment", "short"];
@@ -202,6 +205,10 @@
           <div class="se-prompt-action">
             <h3>Write it with ChatGPT</h3>
             <p>Copy the prompt into a new chat. It includes the paper; the reply comes back as one code block.</p>
+            ${paper.abstract ? "" : `<div class="se-abstract-box">
+              <label class="se-label" for="se-abstract">Abstract <span>none on record: paste it from the PDF or publisher page</span></label>
+              <textarea class="se-answer" id="se-abstract" rows="4" spellcheck="false" placeholder="Paste the abstract here, or leave empty and attach the PDF in the chat"></textarea>
+            </div>`}
             <div class="se-action-row"><button type="button" class="button button-small button-dark" data-act="copy-prompt">Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener" class="se-chat-link">Open ChatGPT ↗</a></div>
           </div>
           <div class="se-import-action">
@@ -391,7 +398,10 @@
       const button = event.target.closest("[data-act]");
       if (!button || button.disabled) return;
       const act = button.dataset.act;
-      if (act === "copy-prompt") await copy(button, buildPrompt(paper, opts.prompt));
+      if (act === "copy-prompt") {
+        const pasted = box.querySelector("#se-abstract")?.value.trim();
+        await copy(button, buildPrompt(pasted ? { ...paper, abstract: pasted } : paper, opts.prompt));
+      }
       else if (act === "paste-import") {
         button.disabled = true;
         try {

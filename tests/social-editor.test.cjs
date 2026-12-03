@@ -69,7 +69,14 @@ test("fallback prompts ask for the four-key JSON code block when shared instruct
   const prompt = buildPrompt({ title: "Paper", authors: [], group_authors: [], link: "https://doi.org/10.1000/paper" });
   const block = prompt.match(/```json\n(.*)\n```/)[1];
   assert.deepEqual(Object.keys(JSON.parse(block)), ["post", "comment", "short"]);
-  assert(prompt.includes("paste the abstract here"));
+  assert(prompt.includes("ask me to paste the abstract or attach the PDF"));
+});
+
+test("a paper without an abstract tells the chat to ask for it instead of writing from the title", () => {
+  const prompt = buildPrompt({ title: "Processing risk", group_authors: [], link: "https://doi.org/10.1016/j.pec.2026.110045" }, "Rules.");
+  assert.match(prompt, /Abstract:\n\(none on record: use the attached PDF if there is one; otherwise ask me/);
+  const pasted = buildPrompt({ title: "Processing risk", group_authors: [], link: "x", abstract: "Pasted text." }, "Rules.");
+  assert(pasted.trim().endsWith("Pasted text."));
 });
 
 test("imports a reply given as a JSON code block with literal line breaks", () => {

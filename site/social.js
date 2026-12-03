@@ -220,7 +220,7 @@
       ` ${draft?.post ? '<span class="badge ready">Draft available</span>' : '<span class="badge">Ready to draft</span>'}</div>` +
       `<h3><a href="${esc(paper.link)}" target="_blank" rel="noopener">${esc(paper.title)}</a></h3>` +
       `<p class="studio-paper-authors">CDS authors: ${esc(paper.group_authors.join(", ") || "none identified in this record")}</p>` +
-      (paper.abstract ? `<details class="studio-paper-context"><summary>Abstract &amp; source details</summary><p>${esc(paper.abstract)}</p><p class="meta">${esc(paper.source)} · ${esc((paper.type || "publication").replace(/-/g, " "))}</p></details>` : '<p class="studio-warn">No abstract was found. Add the abstract in your AI chat before asking it to write the post.</p>') + warn;
+      (paper.abstract ? `<details class="studio-paper-context"><summary>Abstract &amp; source details</summary><p>${esc(paper.abstract)}</p><p class="meta">${esc(paper.source)} · ${esc((paper.type || "publication").replace(/-/g, " "))}</p></details>` : '<p class="studio-warn">No abstract on record (often a paywalled conference abstract). Paste it in step 2, or attach the PDF in your AI chat together with the prompt.</p>') + warn;
     window.PubpulseSocial.mount($("studio-editor"), paper, { draft, shared, prompt: data.social_prompt });
     const url = new URL(location.href);
     url.search = "";
