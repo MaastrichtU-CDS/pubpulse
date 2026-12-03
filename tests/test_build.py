@@ -332,3 +332,9 @@ def test_newsletter_pages_link_to_the_previous_and_next_issue(tmp_path):
     write_digest_pages(_pubs(3), CFG, [], dist, digests)  # nothing queued: the current page is the last sent issue
     assert 'href="digests/2026-11-23.html" rel="prev"' in (dist / "digest.html").read_text()
     assert "issue-next" not in (dist / "digests" / "2026-11-30.html").read_text()
+
+
+def test_every_paper_in_the_newsletter_links_to_its_pubpulse_entry():
+    d = build_digest(_pubs(1), CFG)
+    assert '<a href="https://example.org/pubpulse/#q=W0&amp;verify=all&amp;preprints=1"' in d["html"] and ">On pubpulse</a>" in d["html"]
+    assert "   On pubpulse: https://example.org/pubpulse/#q=W0&verify=all&preprints=1" in d["text"]

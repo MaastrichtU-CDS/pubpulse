@@ -23,6 +23,11 @@ def work_link(w: dict) -> str:
     return w.get("doi") or w.get("landing_url") or w.get("openalex_url")
 
 
+def pubpulse_link(w: dict, site: str) -> str:
+    """The paper on the pubpulse website: the list searched for its id, with nothing hidden by the default view."""
+    return f"{site}#q={w['id']}&verify=all&preprints=1"
+
+
 def new_works(pubs: dict, pending_ids: list[str] | None = None) -> list[dict]:
     """Works to announce: this run's new ids plus anything still pending from earlier runs."""
     last = pubs.get("last_run") or {}
@@ -173,7 +178,7 @@ def _item_html(w: dict, names: dict[str, str], site: str) -> str:
         card = (f'<p style="margin:0 0 18px"><a href="{html.escape(work_link(w))}"><img src="{html.escape(site + d["card"])}" width="628" alt="{html.escape(headline or w["title"])}" '
                 f'style="display:block;width:100%;max-width:628px;height:auto;border:0;border-radius:6px;color:{NAVY};font:14px/20px {SANS}"></a></p>')
     buttons = _button(work_link(w), "Read the paper →", dark=True)
-    secondary = []
+    secondary = [f'<a href="{html.escape(pubpulse_link(w, site))}" style="display:inline-block;margin:0 14px 8px 0;color:{ACCENT};font:600 13px/20px {SANS};text-decoration:underline">On pubpulse</a>']
     if w.get("oa_url"):
         secondary.append(f'<a href="{html.escape(w["oa_url"])}" style="display:inline-block;margin:0 14px 8px 0;color:{ACCENT};font:600 13px/20px {SANS};text-decoration:underline">Full text</a>')
     if d and d.get("post"):
@@ -388,7 +393,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         text_lines += [f"   {w.get('journal') or ''} · {_published(w.get('publication_date'))}", f"   From the group: {members}{flag}"]
         if summary := _summary(w, d):
             text_lines.append(f"   {summary}")
-        text_lines += [f"   {work_link(w)}", ""]
+        text_lines += [f"   {work_link(w)}", f"   On pubpulse: {pubpulse_link(w, site)}", ""]
     text_lines += [f"All publications: {site}", f"Newsletter on the web: {site}{ed['page']}"]
     if review:
         text_lines += ["", f"{len(review)} staff profiles without a confirmed author match: {site}#coverage-notes"]
