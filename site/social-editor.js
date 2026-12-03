@@ -271,7 +271,11 @@
               <canvas class="se-canvas" width="1200" height="627" aria-label="Card image preview"></canvas>
             </div>
             <div class="se-export-actions"><button type="button" class="button button-small button-ghost" data-act="copy-card" disabled>Copy card image</button><button type="button" class="button button-small button-ghost" data-act="download" disabled>Download PNG</button>${canShareFiles() ? '<button type="button" class="button button-small button-ghost" data-act="share" disabled>Share…</button>' : ""}</div>
-            <p class="se-preview-note">Copy the post and add the card image in LinkedIn. Review the draft before publishing.</p>
+            <ul class="se-preview-note">
+              <li>Remove every <code>[check]</code>; the first sentence says no more than the abstract's conclusion.</li>
+              <li>In LinkedIn: paste the post, add the card, tag the co-authors, Maastricht University, Maastro and Maastricht UMC+.</li>
+              <li>Right after posting, add the first comment with the paper link.</li>
+            </ul>
             <div class="se-review">
               <button type="button" class="button button-small button-ghost" data-act="copy-link">Copy review link</button>
               <p>Send it to the co-authors before you post. The link opens this post, comment and card in their browser, where they can edit and send back a new link. The text travels in the link itself; nothing is stored. An added photo is not included.</p>
