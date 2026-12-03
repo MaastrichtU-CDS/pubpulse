@@ -210,6 +210,8 @@
     card.innerHTML = "";
   }
 
+  const andList = (names) => names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+
   // shared: draft fields from a review link (#draft=…), kept in the address so a reload shows the same draft.
   function show(paper, shared = null, sharedCode = "") {
     const draft = drafts[paper.id] || null;
@@ -217,10 +219,11 @@
     $("paper-card").classList.remove("hidden");
     $("paper-card").innerHTML =
       `<div class="studio-paper-top"><p class="meta">${esc(paper.journal || "Publication")} · ${esc(paper.publication_date || "")}</p>` +
-      ` ${draft?.post ? '<span class="badge ready">Draft available</span>' : '<span class="badge">Ready to draft</span>'}</div>` +
+      ` ${draft?.post ? '<span class="badge ready">Draft ready</span>' : ""}</div>` +
       `<h3><a href="${esc(paper.link)}" target="_blank" rel="noopener">${esc(paper.title)}</a></h3>` +
-      `<p class="studio-paper-authors">CDS authors: ${esc(paper.group_authors.join(", ") || "none identified in this record")}</p>` +
-      (paper.abstract ? `<details class="studio-paper-context"><summary>Abstract &amp; source details</summary><p>${esc(paper.abstract)}</p><p class="meta">${esc(paper.source)} · ${esc((paper.type || "publication").replace(/-/g, " "))}</p></details>` : '<p class="studio-warn">No abstract on record (often a paywalled conference abstract). Paste it in step 2, or attach the PDF in your AI chat together with the prompt.</p>') + warn;
+      (paper.group_authors.length ? `<p class="studio-paper-authors">With ${esc(andList(paper.group_authors))}</p>` : "") +
+      (paper.abstract ? `<details class="studio-paper-context"><summary>Read the abstract</summary><p>${esc(paper.abstract)}</p></details>` : "") + warn;
+    $("paper-q").value = paper.title;
     window.PubpulseSocial.mount($("studio-editor"), paper, { draft, shared, prompt: data.social_prompt });
     const url = new URL(location.href);
     url.search = "";

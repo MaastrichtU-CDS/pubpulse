@@ -200,66 +200,66 @@
     const fig = draft?.figure?.path ? draft.figure : null;
     box.innerHTML = `
       <section class="se-step se-ai" aria-labelledby="se-draft-heading">
-        <div class="se-step-heading"><h2 class="se-step-title" id="se-draft-heading"><span>2</span> Create a draft</h2><span class="se-format-label">JSON reply</span></div>
+        <div class="se-step-heading"><h2 class="se-step-title" id="se-draft-heading"><span>2</span> Let ChatGPT write a first version</h2></div>
         <div class="se-ai-grid">
           <div class="se-prompt-action">
-            <h3>Write it with ChatGPT</h3>
-            <p>Copy the prompt into a new chat. It includes the paper; the reply comes back as one code block.</p>
+            <h3>Copy the prompt into ChatGPT</h3>
+            <p>It already holds the paper and our writing rules. Paste it in a new chat and send.</p>
             ${paper.abstract ? "" : `<div class="se-abstract-box">
-              <label class="se-label" for="se-abstract">Abstract <span>none on record: paste it from the PDF or publisher page</span></label>
-              <textarea class="se-answer" id="se-abstract" rows="4" spellcheck="false" placeholder="Paste the abstract here, or leave empty and attach the PDF in the chat"></textarea>
+              <label class="se-label" for="se-abstract">We have no abstract for this paper <span>Paste it here, or add the PDF in ChatGPT</span></label>
+              <textarea class="se-abstract" id="se-abstract" rows="4" placeholder="Paste the abstract here (optional)"></textarea>
             </div>`}
             <div class="se-action-row"><button type="button" class="button button-small button-dark" data-act="copy-prompt">Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener" class="se-chat-link">Open ChatGPT ↗</a></div>
           </div>
           <div class="se-import-action">
-            <h3>Bring the reply back</h3>
-            <p>Use the copy button on the code block in the reply, then import it straight from your clipboard.</p>
-            <button type="button" class="button button-small button-dark" data-act="paste-import">Paste &amp; import</button>
-            <details class="se-manual"><summary>Or paste the JSON manually</summary>
-              <label class="visually-hidden" for="se-answer">JSON reply from your AI chat</label>
-              <textarea class="se-answer" id="se-answer" rows="5" spellcheck="false" aria-describedby="se-import-message" placeholder='{"post":"…","comment":"…","short":"…"}'></textarea>
-              <button type="button" class="button button-small button-ghost" data-act="import">Import JSON</button>
+            <h3>Bring the answer back</h3>
+            <p>Click <i>Copy</i> on ChatGPT's answer, come back here and press the button.</p>
+            <button type="button" class="button button-small button-dark" data-act="paste-import">Use ChatGPT's answer</button>
+            <details class="se-manual"><summary>Button not working? Paste the answer yourself</summary>
+              <label class="visually-hidden" for="se-answer">ChatGPT's answer</label>
+              <textarea class="se-answer" id="se-answer" rows="5" spellcheck="false" aria-describedby="se-import-message" placeholder="Paste ChatGPT's answer here"></textarea>
+              <button type="button" class="button button-small button-ghost" data-act="import">Use this answer</button>
             </details>
           </div>
         </div>
         <p class="se-ai-msg" id="se-import-message" role="status" aria-live="polite"></p>
       </section>
       <section class="se-step se-workspace" data-editor="post" aria-labelledby="se-editor-heading">
-        <div class="se-step-heading"><h2 class="se-step-title" id="se-editor-heading"><span>3</span> Edit &amp; export</h2><span class="se-import-badge${shared ? " is-imported" : ""}">${shared ? "Shared for review" : draft?.post ? "Existing draft" : "Ready to edit"}</span></div>
+        <div class="se-step-heading"><h2 class="se-step-title" id="se-editor-heading"><span>3</span> Check, polish and post</h2><span class="se-import-badge${shared ? " is-imported" : ""}">${shared ? "Shared for review" : draft?.post ? "Draft ready" : "Waiting for a draft"}</span></div>
         <div class="se-grid">
           <div class="se-edit">
             <div class="se-tabs" role="tablist" aria-label="Edit draft">
-              <button type="button" role="tab" id="se-tab-post" aria-controls="se-panel-post" aria-selected="true" data-editor-tab="post">Post text</button>
-              <button type="button" role="tab" id="se-tab-card" aria-controls="se-panel-card" aria-selected="false" tabindex="-1" data-editor-tab="card">Card image</button>
+              <button type="button" role="tab" id="se-tab-post" aria-controls="se-panel-post" aria-selected="true" data-editor-tab="post">Text</button>
+              <button type="button" role="tab" id="se-tab-card" aria-controls="se-panel-card" aria-selected="false" tabindex="-1" data-editor-tab="card">Image</button>
             </div>
             <div id="se-panel-post" role="tabpanel" aria-labelledby="se-tab-post">
               <label class="se-label" for="se-post">LinkedIn post</label>
               <textarea class="se-post se-field" id="se-post" rows="11" spellcheck="true"></textarea>
               <p class="se-count"></p>
-              <label class="se-label" for="se-comment">First comment <span>Paper links go here</span></label>
+              <label class="se-label" for="se-comment">First comment <span>The link to the paper goes here</span></label>
               <textarea class="se-comment se-field" id="se-comment" rows="3"></textarea>
               <div class="se-action-row se-post-actions">
                 <button type="button" class="button button-small button-dark" data-act="copy-post">Copy post</button>
                 <button type="button" class="button button-small button-ghost" data-act="copy-comment">Copy comment</button>
                 <a class="se-open" target="_blank" rel="noopener">Open LinkedIn ↗</a>
               </div>
-              <details class="se-optional"><summary>Short version for other channels</summary>
+              <details class="se-optional"><summary>Short version, for other channels</summary>
                 <label class="visually-hidden" for="se-short">Short version</label>
                 <textarea class="se-short se-field" id="se-short" rows="3"></textarea>
                 <button type="button" class="link" data-act="copy-short">Copy short version</button>
               </details>
-              <button type="button" class="link se-reset" data-act="reset-text">Restore original text</button>
+              <button type="button" class="link se-reset" data-act="reset-text">Undo my changes</button>
             </div>
             <div id="se-panel-card" role="tabpanel" aria-labelledby="se-tab-card" hidden>
               <label class="se-label" for="se-headline">Title on image <span class="se-hcount"></span></label>
               <input class="se-headline se-field" id="se-headline" type="text" />
-              <label class="se-label" for="se-proof">Published line</label>
+              <label class="se-label" for="se-proof">Journal line</label>
               <input class="se-proof se-field" id="se-proof" type="text" />
-              <label class="se-label" for="se-byline">Byline</label>
+              <label class="se-label" for="se-byline">Authors line</label>
               <input class="se-byline se-field" id="se-byline" type="text" />
-              <label class="se-label" for="se-photo">Photo or figure <span>Optional · stays in this tab</span></label>
+              <label class="se-label" for="se-photo">Add a photo or figure <span>Optional</span></label>
               <input class="se-photo" id="se-photo" type="file" accept="image/*" />
-              <button type="button" class="link se-reset" data-act="reset-card">Restore original card</button>
+              <button type="button" class="link se-reset" data-act="reset-card">Undo my changes</button>
             </div>
           </div>
           <aside class="se-preview" aria-label="Live preview">
@@ -270,15 +270,15 @@
               ${fig ? `<figure class="se-figure"><img src="${esc(fig.path)}" alt="${esc(fig.alt || "Figure from the paper")}" loading="lazy" /><figcaption>${esc(fig.credit || "")} <button type="button" class="link" data-act="copy-figure">Copy figure</button> · <a href="${esc(fig.path)}" download>Download figure</a></figcaption></figure>` : ""}
               <canvas class="se-canvas" width="1200" height="627" aria-label="Card image preview"></canvas>
             </div>
-            <div class="se-export-actions"><button type="button" class="button button-small button-ghost" data-act="copy-card" disabled>Copy card image</button><button type="button" class="button button-small button-ghost" data-act="download" disabled>Download PNG</button>${canShareFiles() ? '<button type="button" class="button button-small button-ghost" data-act="share" disabled>Share…</button>' : ""}</div>
+            <div class="se-export-actions"><button type="button" class="button button-small button-ghost" data-act="copy-card" disabled>Copy image</button><button type="button" class="button button-small button-ghost" data-act="download" disabled>Download image</button>${canShareFiles() ? '<button type="button" class="button button-small button-ghost" data-act="share" disabled>Share…</button>' : ""}</div>
             <ul class="se-preview-note">
-              <li>Remove every <code>[check]</code>; the first sentence says no more than the abstract's conclusion.</li>
-              <li>In LinkedIn: paste the post, add the card, tag the co-authors, Maastricht University, Maastro and Maastricht UMC+.</li>
-              <li>Right after posting, add the first comment with the paper link.</li>
+              <li>Fix anything marked <b>[check]</b>, and claim no more than the paper does.</li>
+              <li>On LinkedIn, add the image and tag the co-authors, Maastricht University, Maastro and Maastricht UMC+.</li>
+              <li>Right after posting, add the first comment with the link.</li>
             </ul>
             <div class="se-review">
-              <button type="button" class="button button-small button-ghost" data-act="copy-link">Copy review link</button>
-              <p>Send it to the co-authors before you post. The link opens this post, comment and card in their browser, where they can edit and send back a new link. The text travels in the link itself; nothing is stored. An added photo is not included.</p>
+              <button type="button" class="button button-small button-ghost" data-act="copy-link">Ask co-authors to check</button>
+              <p>Copies a link that opens this draft for them to read and edit. Nothing is stored online.</p>
             </div>
           </aside>
         </div>
@@ -338,7 +338,7 @@
       if (!answer) {
         if (!quiet) {
           q(".se-answer").setAttribute("aria-invalid", "true");
-          message('Could not import. Copy the complete JSON reply with non-empty "post", "comment" and "short" fields. Your draft has been kept.', "error");
+          message("That doesn't look like ChatGPT's full answer. Click Copy on the answer box in ChatGPT and try again. Your draft is kept.", "error");
         }
         return false;
       }
@@ -346,8 +346,8 @@
       for (const key of ANSWER_FIELDS) f[key].value = key === "post" ? withTitle(answer.post, paper.title) : answer[key];
       refreshText(); refreshCard(); setEditor("post");
       const flags = (ANSWER_FIELDS.map(key => answer[key]).join("\n").match(/\[check[^\]]*\]/g) || []).length;
-      message(flags ? `Draft imported. Review ${flags} marked ${flags === 1 ? "claim" : "claims"} before sharing.` : "Draft imported. The post, comment and short version are ready to edit.", "success");
-      q(".se-import-badge").textContent = "JSON imported";
+      message(flags ? `Your draft is ready below. Check the ${flags === 1 ? "sentence" : `${flags} sentences`} marked [check].` : "Your draft is ready below. Read it once, then post.", "success");
+      q(".se-import-badge").textContent = "Draft ready";
       q(".se-import-badge").classList.add("is-imported");
       q(".se-workspace").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
       f.post.focus({ preventScroll: true });
@@ -371,7 +371,7 @@
     };
     setText(); setCard(); refreshText(); refreshCard();
     if (shared) {
-      message("Shared draft for review. Check the post, the first comment and the card against the abstract. To suggest changes, edit here and use Copy review link to send your version back.", "success");
+      message("A colleague asked you to check this post. Edit what you like, then use Ask co-authors to check to send your version back.", "success");
       requestAnimationFrame(() => { if (isCurrent()) workspace.scrollIntoView({ block: "start" }); });
     }
     f.post.addEventListener("input", refreshText);
@@ -417,7 +417,7 @@
           if (!isCurrent()) return;
           q(".se-manual").open = true;
           answerInput.focus();
-          message("Clipboard access is unavailable. Paste the JSON into the field below and choose Import JSON.");
+          message("Your browser blocked pasting. Paste the answer in the box below and choose Use this answer.");
         } finally { button.disabled = false; }
       }
       else if (act === "import") importReply(answerInput.value);

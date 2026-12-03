@@ -440,7 +440,8 @@
   min-height: 32px;
   color: var(--muted);
 }
-.se-answer {
+.se-answer,
+.se-abstract {
   display: block;
   width: 100%;
   padding: 12px;
@@ -549,7 +550,8 @@ input.se-field {
   min-height: 44px;
 }
 .se-field:focus,
-.se-answer:focus {
+.se-answer:focus,
+.se-abstract:focus {
   outline: 3px solid #17699f22;
   border-color: var(--accent);
 }
@@ -866,6 +868,7 @@ input.se-field {
     min-height: 44px;
   }
   .se-answer,
+  .se-abstract,
   .se-field {
     font-size: 16px;
   }
