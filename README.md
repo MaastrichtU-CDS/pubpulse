@@ -132,9 +132,16 @@ For everyone else nothing is dropped, but the export (and the review sheet) has 
 only*: papers where nothing but the name links the group author to the paper. That is where a new namesake shows up
 first.
 
+**Initials-only authors are linked when the affiliation is ours.** Abstracts often list authors as "Fijten R", and
+OpenAlex then makes a new author record without an ORCID, so the paper would not reach that person. When such an
+authorship carries a group affiliation (Maastro, GROW, CDS) and the surname with first initial fits exactly one person
+in `people.yml` (and no full first name on it contradicts: "Jie Zhou" is not Jikai Zhou), it is theirs. Such a record
+is never used to search for more papers.
+
 **ESTRO abstracts are abstracts.** OpenAlex calls the abstracts in the Radiotherapy & Oncology supplement "article";
 pubpulse types an article starting on a supplement page (S2857) as a conference abstract, like abstracts with a
-number in the title ("41P …").
+number in the title ("41P …"). OpenAlex's type "other" in a journal is a conference abstract too (the abstracts in
+Patient Education and Counseling).
 
 **A paper is not mine (same name, different person).**
 A maintainer puts its OpenAlex id (the `W…` shown under the paper) in [`overrides.yml`](overrides.yml) under `reject:`. If it keeps happening, ask a maintainer to set your `openalex_id` in

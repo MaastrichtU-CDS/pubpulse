@@ -202,6 +202,8 @@ def conference_abstract_type(w: dict) -> str | None:
     Oncology)."""
     if w.get("type") not in RETYPABLE:
         return None
+    if w.get("type") == "other" and w.get("source_type") == "journal":
+        return "conference-abstract"  # OpenAlex's "other" in a journal: abstracts (Patient Education and Counseling)
     if w.get("type") != "review" and SUPPLEMENT_PAGE.match(str((w.get("biblio") or {}).get("first_page") or "")):
         return "conference-abstract"
     m = ABSTRACT_CODE.match(w.get("title") or "")
@@ -327,6 +329,48 @@ def middle_name_match(name: str, candidates: list[dict], strict: list) -> dict |
     return found[0] if len(found) == 1 else None
 
 
+def _plain_tokens(name: str) -> list[str]:
+    plain = "".join(c for c in unicodedata.normalize("NFKD", (name or "").casefold()) if not unicodedata.combining(c))
+    return re.findall(r"[^\W_]+", plain)
+
+
+_SURNAME_FIRST = re.compile(r"^(?P<surname>[^,]*?[^\W\d_]{2,}[^,]*?)[ ,]+(?P<initials>[A-Z]{1,3})\.?$")
+_INITIALS_FIRST = re.compile(r"^(?P<initials>(?:[A-Z](?:\.\s*|\s+|-)){1,3})(?P<surname>[^\W\d_]{2,}.*)$")
+
+
+def initials_name_match(author: str, person: str) -> bool:
+    """An abstract-style author name for this person: initials with the surname ("Fijten R", "R. Fijten",
+    "L. Sanchez Gomez", "M Utriainen"), or the first name with part of the surnames ("Prabash Galgane Banduge" for
+    Prabash Darshanapriya Galgane Banduge). The surname must be the end of the person's name; a full first name must
+    be theirs ("Zhiyuan Zhang" is not Zhen Zhang)."""
+    target = _plain_tokens(person)
+    if len(target) < 2:
+        return False
+    author = (author or "").strip()
+    m = _SURNAME_FIRST.match(author) or _INITIALS_FIRST.match(author)
+    if m:
+        first, surname = m.group("initials")[0].casefold(), _plain_tokens(m.group("surname"))
+        same_first = target[0].startswith(first)
+    else:
+        tokens = _plain_tokens(author)
+        if len(tokens) < 2 or len(tokens[0]) < 2:
+            return False
+        surname, same_first = tokens[1:], tokens[0] == target[0]
+    return bool(surname) and same_first and len(surname) < len(target) and target[-len(surname):] == surname
+
+
+def initials_identity(variants: list[str], names: list[str]) -> bool:
+    """The author's names (OpenAlex display name, byline) fit one of the person's names, and none of them contradicts
+    it: "Jie Zhou" with byline "J. Zhou" is not Jikai Zhou."""
+    def fits(v):
+        return any(initials_name_match(v, n) or (author_name_key(v) and author_name_key(v) == author_name_key(n)) for n in names)
+    def full(v):
+        t = _plain_tokens(v)
+        return not (_SURNAME_FIRST.match(v.strip()) or _INITIALS_FIRST.match(v.strip())) and len(t) >= 2 and len(t[0]) > 1
+    variants = [v for v in variants if v]
+    return any(fits(v) for v in variants) and all(fits(v) for v in variants if full(v))
+
+
 def known_author_ids(person: dict) -> list[str]:
     if manual_ids(person):
         return manual_ids(person)
@@ -349,7 +393,8 @@ def enrich_people_from_works(people: list[dict], works, keywords: list[str]) -> 
     for work in works:
         for slug, profile in (work.get("author_profiles") or {}).items():
             person = by_slug.get(slug)
-            if not person:
+            if not person or profile.get("match") == "initials":
+                # An initials-only author record ("J. Zhang") can hold many people's papers: never search it.
                 continue
             confirmed_orcid = (person.get("orcid") or person.get("orcid_discovered") or "").upper()
             same_orcid = bool(confirmed_orcid and confirmed_orcid == (profile.get("orcid") or "").upper())
@@ -572,6 +617,14 @@ def normalise_work(raw: dict, people: list[dict], keywords: list[str] | None = N
             if len(matches) == 1:
                 slug = next(iter(matches))
                 method = "name"
+        if not slug and affiliation_matches(affs, keywords or []):
+            # Abstracts often give initials only ("Fijten R"), and OpenAlex then makes a new author record without an
+            # ORCID. With a group affiliation on this authorship, a name that fits exactly one person is theirs.
+            matches = {p["slug"] for p in people
+                       if initials_identity([name or "", a.get("raw_author_name") or ""], [p["name"], *(p.get("aliases") or [])])}
+            if len(matches) == 1 and not matches & set(members):  # not when already on this paper under their own record
+                slug = next(iter(matches))
+                method = "initials"
         if name:
             authors.append(name)
             author_members.append(slug or None)
@@ -595,6 +648,7 @@ def normalise_work(raw: dict, people: list[dict], keywords: list[str] | None = N
         "type": raw.get("type"),
         "journal": source.get("display_name"),
         "source_id": short_id(source.get("id")),
+        "source_type": source.get("type"),
         # Volume, issue and pages for reference exports (thesis publication lists).
         "biblio": {k: v for k, v in (raw.get("biblio") or {}).items() if k in ("volume", "issue", "first_page", "last_page") and v},
         "landing_url": loc.get("landing_page_url"),
@@ -1025,7 +1079,7 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
         "repo_url": cfg.get("repo_url"),
         "staff_url": cfg.get("staff_url"),
         "since_year": int(cfg.get("since_year", 2024)),
-        "list": {k: (cfg.get("digest") or {}).get(k) or "" for k in ("subscribe_endpoint", "subscribe_form_url", "list_name")},
+        "list": {k: (cfg.get("digest") or {}).get(k) or "" for k in ("subscribe_endpoint", "subscribe_form_url", "subscribe_form_url_monthly", "list_name")},
         "last_run": {k: run_record[k] for k in ("date", "baseline", "new_count", "new_ids", "needs_review", "errors")},
         "people": public_people(people, today, grace),
         "works": works,

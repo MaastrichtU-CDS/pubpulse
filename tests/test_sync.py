@@ -586,3 +586,52 @@ def test_own_publication_lists_read_orcid_and_the_scholar_check(tmp_path):
                                   fetch_orcid=lambda o: {"dois": {"10.1/x"}, "titles": set()} if o.endswith("1") else None)
     assert lists["a"] == {"dois": {"10.1/x"}, "titles": set(), "scholar": ["on scholar"]}
     assert lists["b"] == {"dois": set(), "titles": set(), "scholar": []}  # ORCID unreadable: no ORCID evidence
+
+
+def test_initials_name_match():
+    from pubpulse.sync import initials_name_match
+    for author, person in [("Fijten R", "Rianne Fijten"), ("R. Fijten", "Rianne Fijten"), ("Therrien M", "Madeline Therrien"),
+                           ("L. Sanchez Gomez", "Luis Sánchez Gómez"), ("M Utriainen", "Maija Utriainen"), ("Z.S. Wang", "Zhixiang Wang"),
+                           ("P. Galgane Banduge", "Prabash Darshanapriya Galgane Banduge"),
+                           ("Prabash Galgane Banduge", "Prabash Darshanapriya Galgane Banduge")]:
+        assert initials_name_match(author, person), (author, person)
+    from pubpulse.sync import initials_identity
+    assert not initials_identity(["Jie Zhou", "J. Zhou"], ["Jikai Zhou"])  # the display name contradicts the byline
+    assert initials_identity(["Prabash Galgane Banduge", "P. Galgane Banduge"], ["Prabash Darshanapriya Galgane Banduge"])
+    assert initials_identity(["Fijten R", "Fijten R"], ["Rianne Fijten"])
+    for author, person in [("Zhiyuan Zhang", "Zhen Zhang"), ("Fijten R", "Rianne Fijtena"), ("K. Fijten", "Rianne Fijten"),
+                           ("R", "Rianne Fijten"), ("Leoanrd Wee", "Leonard Wee")]:
+        assert not initials_name_match(author, person), (author, person)
+
+
+def test_initials_only_authors_with_a_group_affiliation_are_linked():
+    people = [{"slug": "rf", "name": "Rianne Fijten", "orcid": "0000-0001-0000-0001"},
+              {"slug": "zz", "name": "Zhen Zhang", "orcid": "0000-0001-0000-0002"},
+              {"slug": "zz2", "name": "Ziyi Zhang", "orcid": "0000-0001-0000-0003"}]
+    maastro = ["Department of Radiation Oncology (Maastro), GROW, Maastricht University Medical Centre+"]
+    raw = _raw(authorships=[
+        {"author": {"id": "https://openalex.org/A9", "display_name": "Fijten R"}, "raw_author_name": "Fijten R",
+         "institutions": [], "raw_affiliation_strings": maastro},
+        {"author": {"id": "https://openalex.org/A8", "display_name": "Z. Zhang"}, "institutions": [], "raw_affiliation_strings": maastro},
+        {"author": {"id": "https://openalex.org/A7", "display_name": "R. Fijten"}, "institutions": [{"display_name": "Elsewhere"}]},
+    ])
+    w = normalise_work(raw, people, ["maastro"])
+    # Z. Zhang fits two people: not linked. The second R. Fijten has no group affiliation: not linked.
+    assert w["author_members"] == ["rf", None, None]
+    assert w["affiliation_status"] == {"rf": "verified"} and w["author_profiles"]["rf"]["match"] == "initials"
+
+    from pubpulse.sync import enrich_people_from_works
+    enrich_people_from_works(people, [w], ["maastro"])
+    assert not people[0].get("publication_author_ids")  # never search an initials-only author record
+    # Ambiguous stays ambiguous, also when one of the two is already on the paper.
+    raw2 = _raw(authorships=[
+        {"author": {"id": "https://openalex.org/A1", "orcid": "https://orcid.org/0000-0001-0000-0002", "display_name": "Zhen Zhang"}, "institutions": [{"display_name": "Maastro"}]},
+        {"author": {"id": "https://openalex.org/A8", "display_name": "Z. Zhang"}, "institutions": [], "raw_affiliation_strings": maastro},
+    ])
+    assert normalise_work(raw2, people, ["maastro"])["author_members"] == ["zz", None]
+
+
+def test_other_in_a_journal_is_a_conference_abstract():
+    from pubpulse.sync import conference_abstract_type
+    assert conference_abstract_type({"type": "other", "title": "Clinician as Translator", "source_type": "journal"}) == "conference-abstract"
+    assert conference_abstract_type({"type": "other", "title": "Master Plan", "source_type": "repository"}) is None
