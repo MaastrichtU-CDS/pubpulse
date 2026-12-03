@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:59:31+00:00",
+ "generated": "2026-12-03T15:33:51+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -257,6 +257,15 @@
    }
   },
   {
+   "name": "Aiara Lobo Gomes",
+   "papers": 2,
+   "unidentified": 0,
+   "divisions": {
+    "Clinical Data Science": 2,
+    "Clinical Research": 1
+   }
+  },
+  {
    "name": "Alberto Traverso",
    "papers": 2,
    "unidentified": 0,
@@ -366,30 +375,12 @@
    "leaders": {}
   },
   {
-   "id": "W7240528804",
-   "doi": "https://doi.org/10.1016/j.radonc.2026.111878",
-   "title": "Radiotherapy quality control and the impact on locoregional recurrences in patients with rectal cancer treated with TNT or chemoradiotherapy in the RAPIDO trial",
-   "publication_date": "2026-11-28",
-   "year": 2026,
-   "type": "article",
-   "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 16,
-   "first_author": "Max D. Tanaka",
-   "last_author": "Alice M. Couwenberg",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7239358834",
    "doi": "https://doi.org/10.1016/j.pec.2026.110040",
    "title": "Clinician as Translator: Patient Communication Needs in AI-Supported Shared Decision-Making",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -437,7 +428,7 @@
    "title": "Making sense of AI in breast cancer decision making: A qualitative study among patients before and after AI’s cultural mainstreaming",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -456,7 +447,7 @@
    "title": "Processing Risk: How Narratives and Health Literacy Influence Reasoning in a Breast Cancer Decision-Aid",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -476,7 +467,7 @@
    "title": "Using 360° VR videos to reduce fear, anxiety and stress in radiotherapy patients",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -495,7 +486,7 @@
    "title": "Developing Shared Decision-Making Interventions Using Participatory Intervention Mapping",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -514,7 +505,7 @@
    "title": "Usability of Three Shared Decision-Making Questionnaires in Radiotherapy",
    "publication_date": "2026-11-24",
    "year": 2026,
-   "type": "article",
+   "type": "other",
    "journal": "Patient Education and Counseling",
    "cited_by_count": 0,
    "is_oa": false,
@@ -1577,6 +1568,31 @@
    "led_by": "Johan van Soest"
   },
   {
+   "id": "W7220966352",
+   "doi": "https://doi.org/10.1016/j.ctro.2026.101307",
+   "title": "Early and late CTCAE and patient-reported outcomes following breast radiotherapy in the REQUITE cohort",
+   "publication_date": "2026-10-07",
+   "year": 2026,
+   "type": "article",
+   "journal": "Clinical and Translational Radiation Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 44,
+   "first_author": "Tina Bockstiegel",
+   "last_author": "Elena Sperk",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
    "id": "W7220851390",
    "doi": "https://doi.org/10.3389/fams.2026.1917462",
    "title": "Navigating the privacy-accuracy tradeoff: federated survival analysis with binning and differential privacy",
@@ -1601,31 +1617,6 @@
     }
    },
    "led_by": "Leonard Wee"
-  },
-  {
-   "id": "W7220966352",
-   "doi": "https://doi.org/10.1016/j.ctro.2026.101307",
-   "title": "Early and late CTCAE and patient-reported outcomes following breast radiotherapy in the REQUITE cohort",
-   "publication_date": "2026-10-07",
-   "year": 2026,
-   "type": "article",
-   "journal": "Clinical and Translational Radiation Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 44,
-   "first_author": "Tina Bockstiegel",
-   "last_author": "Elena Sperk",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
   },
   {
    "id": "W7218933153",
@@ -4541,6 +4532,24 @@
    "leaders": {}
   },
   {
+   "id": "W4411237553",
+   "doi": "https://doi.org/10.3390/cancers18091468",
+   "title": "Itraconazole in the Treatment of Aberrantly Active Hedgehog and/or PI3K Recurrent Ovarian Cancer",
+   "publication_date": "2026-05-02",
+   "year": 2026,
+   "type": "article",
+   "journal": "Cancers",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Cynthia S. E. Hendrikse",
+   "last_author": "Jurgen M.J. Piek",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7160290052",
    "doi": "https://doi.org/10.1016/j.radonc.2026.111554",
    "title": "Prediction of pneumonia following neoadjuvant chemoradiotherapy in patients with oesophageal cancer",
@@ -4711,7 +4720,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Zuhir Bodalal",
@@ -5170,6 +5179,33 @@
    }
   },
   {
+   "id": "W7143413495",
+   "doi": "https://doi.org/10.1111/febs.70522",
+   "title": "Disruption of iron metabolism resulting from Dmt1/Slc11a2 deficiency compromises Notch protein degradation and transcriptional activation",
+   "publication_date": "2026-03-30",
+   "year": 2026,
+   "type": "article",
+   "journal": "FEBS Journal",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Rui Zhang",
+   "last_author": "Marc Vooijs",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Laboratory Research"
+   ],
+   "leaders": {
+    "Laboratory Research": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "Marc Vooijs",
+   "led_by_division": "Laboratory Research"
+  },
+  {
    "id": "W7143055287",
    "doi": "https://doi.org/10.1016/j.phro.2026.100957",
    "title": "Estimation of accumulated dose to organs at risk in head and neck cancer patients treated with scheduled replanning and dose painting in the ARTFORCE trial",
@@ -5265,7 +5301,7 @@
    "year": 2026,
    "type": "review",
    "journal": "AI & Society",
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "is_oa": true,
    "author_count": 4,
    "first_author": "Hannah Piehl",
@@ -5467,7 +5503,6 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [
-    "Clinical Data Science",
     "Clinical Research"
    ],
    "leaders": {
@@ -6390,7 +6425,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Rianne de Jong",
@@ -6695,7 +6730,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 45,
+   "cited_by_count": 47,
    "is_oa": true,
    "author_count": 33,
    "first_author": "ESGAR Rectal Imaging Guideline Group",
@@ -7076,6 +7111,32 @@
    "leaders": {}
   },
   {
+   "id": "W7124178724",
+   "doi": "https://doi.org/10.1200/cci-25-00177",
+   "title": "Knowledge Representation of a Multicenter Adolescent and Young Adult Cancer Infrastructure: Development of the STRONG AYA Knowledge Graph",
+   "publication_date": "2026-01-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "JCO Clinical Cancer Informatics",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Joshi Hogenboom",
+   "last_author": "Aiara Lobo Gomes",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   },
+   "led_by": "Aiara Lobo Gomes"
+  },
+  {
    "id": "W7131264997",
    "doi": "https://doi.org/10.1093/bjrai/ubaf021",
    "title": "Independent validation of the Mosamatic deep learning automated skeletal muscle and adipose tissue segmentation tool in an external Chinese cancer patient cohort",
@@ -7454,7 +7515,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 11,
+   "cited_by_count": 12,
    "is_oa": true,
    "author_count": 32,
    "first_author": "Evert S.M. van Aken",
@@ -9741,14 +9802,14 @@
    "leaders": {}
   },
   {
-   "id": "W4414035571",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
-   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "id": "W4413939355",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
+   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 25,
+   "cited_by_count": 22,
    "is_oa": true,
    "author_count": 51,
    "first_author": "Ling‐Long Tang",
@@ -9759,14 +9820,14 @@
    "leaders": {}
   },
   {
-   "id": "W4413939355",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
-   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "id": "W4414035571",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
+   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 22,
+   "cited_by_count": 25,
    "is_oa": true,
    "author_count": 51,
    "first_author": "Ling‐Long Tang",
@@ -9834,7 +9895,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 264,
+   "cited_by_count": 266,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Alona Zer",
@@ -9877,7 +9938,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Nature Reviews Disease Primers",
-   "cited_by_count": 31,
+   "cited_by_count": 32,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Lodovica Zullo",
@@ -9920,7 +9981,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 1,
+   "cited_by_count": 2,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Jonas Willmann",
@@ -10833,7 +10894,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 44,
+   "cited_by_count": 45,
    "is_oa": true,
    "author_count": 6,
    "first_author": "Lizza E.L. Hendriks",
@@ -11678,7 +11739,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 9,
    "first_author": "Èlia Prades-Sagarra",
@@ -12415,7 +12476,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "led_by": "Aiara Lobo Gomes"
   },
   {
    "id": "W4408488860",
@@ -13109,7 +13171,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Philosophy & Technology",
-   "cited_by_count": 23,
+   "cited_by_count": 24,
    "is_oa": true,
    "author_count": 3,
    "first_author": "Eva Schmidt",
@@ -13326,7 +13388,7 @@
    "year": 2025,
    "type": "review",
    "journal": "BJR|Artificial Intelligence",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Varsha Gouthamchand",
@@ -13663,7 +13725,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Neuro-Oncology",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": true,
    "author_count": 10,
    "first_author": "Rob Colaes",
@@ -13870,7 +13932,7 @@
    "year": 2024,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 96,
+   "cited_by_count": 97,
    "is_oa": false,
    "author_count": 68,
    "first_author": "Icro Meattini",
@@ -15887,7 +15949,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Medical Image Analysis",
-   "cited_by_count": 117,
+   "cited_by_count": 118,
    "is_oa": true,
    "author_count": 59,
    "first_author": "Evi M. C. Huijben",
@@ -16043,7 +16105,7 @@
    "year": 2024,
    "type": "article",
    "journal": "British Journal of Cancer",
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Isabelle Suvaal",
@@ -16357,7 +16419,7 @@
    "year": 2024,
    "type": "article",
    "journal": "New England Journal of Medicine",
-   "cited_by_count": 608,
+   "cited_by_count": 609,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Myriam Chalabi",
@@ -16608,7 +16670,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Diseases of the Colon & Rectum",
-   "cited_by_count": 47,
+   "cited_by_count": 48,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Petra A. Custers",
@@ -17217,7 +17279,7 @@
    "year": 2024,
    "type": "article",
    "journal": "La radiologia medica",
-   "cited_by_count": 20,
+   "cited_by_count": 21,
    "is_oa": true,
    "author_count": 25,
    "first_author": "Ilaria Cicalini",
@@ -17242,7 +17304,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Computers in Biology and Medicine",
-   "cited_by_count": 33,
+   "cited_by_count": 34,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Milad Ahmadian",
@@ -18217,7 +18279,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Insights into Imaging",
-   "cited_by_count": 378,
+   "cited_by_count": 380,
    "is_oa": true,
    "author_count": 60,
    "first_author": "Burak Koçak",

@@ -4131,12 +4131,14 @@ people:
     checked_at: '2026-12-03'
     window_start: '2024-12-03'
     recent_months: 24
-    shared_papers: 2
-    recent_shared_papers: 2
+    shared_papers: 3
+    recent_shared_papers: 3
     last_collaboration_date: '2025-07-29'
     followup_until: '2027-07-29'
     current_coauthors:
     - andre-dekker
+    - anne-lore-bynens
+    - ivan-zhovannik
     - johan-van-soest
     - joshi-hogenboom
     - leonard-wee
@@ -4147,10 +4149,16 @@ people:
   - work: W4410447842
     openalex_id: A5120926234
     orcid: null
+  - work: W4407897666
+    openalex_id: A5114227384
+    orcid: null
   identifier_discovery_checked_at: '2026-10-21'
   resolved_at: '2026-12-03'
   publication_author_ids:
+  - A5114227384
   - A5120926234
+  publication_name_aliases:
+  - L. Sanchez Gomez
 - section: previous
   slug: maija-utriainen
   name: Maija Utriainen

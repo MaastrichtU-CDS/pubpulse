@@ -4,7 +4,7 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-03T05:59:16+00:00</updated>
+<updated>2026-12-03T15:33:36+00:00</updated>
 <entry>
 <title>Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2)</title>
 <link href="https://doi.org/10.48550/arxiv.2603.24633"/>
@@ -145,41 +145,6 @@ PURPOSE: In chronic myeloid leukemia (CML), treatment choices between tyrosine k
 Introduction: Healthcare systems aim for continuous improvement to ensure excellent clinical outcomes, including optimized quality of life. This relies on accurate data and evaluation patient-centered as well as biomedical outcomes. This data increasingly arises from real-world data (RWD). We are using this data across a multi-national European consortium, to create a Learning Healthcare System, improve care, policy, and ultimately patients' outcomes. Methods: STRONG-AYA is an interdisciplinary community, led from the Netherlands Cancer Institute, working across frequent consensus meetings, surveys, questionnaire design, data collection, synthesis and privacy-preserving federated analysis (in Vantage6), to ethically study and apply clinical and patient-centered outcomes data to learn about healthcare systems for Adolescents and Young Adults (AYAs) diagnosed with cancer when aged 15-39. The young people themselves are at the heart of our decision-making, and we work to make our data analyses transparent. Results: A harmonized 'Core Outcome Set' was agreed with all stakeholders. We developed definitions and data science methodological approaches, aligned with Learning Healthcare System practices. We have built AYA cancer data ecosystems, at local, national and European levels, to combine informatics with lived experience, clinical and scientific interpretation, based upon initial 'use cases' of the mental health consequences and cancer survival rates. We are applying those insights in real time individual clinical care, individual patient education and support as well as service level metrics. Conclusions: The Strong-AYA Learning Healthcare System for AYA-onset cancer can empower discovery by health researchers, digital innovation, and innovative insights for patients, clinicians, managers and policymakers who aim for transformational improvements in the quality and outcomes of current clinical practice though the development of a Learning Healthcare System in AYA-onset cancer care. Sustainability is our next major challenge.</summary>
 </entry>
 <entry>
-<title>Multi-Model Transcriptomic Profiling Identifies Core Gene Networks of Prostate Cancer Radioresistance</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)04007-7"/>
-<id>https://openalex.org/W7225600424</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>The interplay between the hypoxic tumour microenvironment and neutrophils in bladder cancer radiotherapy resistance</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03922-8"/>
-<id>https://openalex.org/W7225597830</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Patterns and outcomes of androgen deprivation therapy duration in intermediate-risk prostate cancer</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02632-0"/>
-<id>https://openalex.org/W7225597695</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Impact of immobilisation on patient comfort on the MR Linac: results of a patient experience questionnaire</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)04116-2"/>
-<id>https://openalex.org/W7225596314</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Discovery and validation of whole blood microRNAs associated with late radiation toxicity in breast cancer patients</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03950-2"/>
-<id>https://openalex.org/W7225595358</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
 <title>Vector Space Model and Statistics for Quantifying Multi-Institutional Differences in Radiation Oncology Clinical Practices</title>
 <link href="https://doi.org/10.1016/s0167-8140(26)03682-0"/>
 <id>https://openalex.org/W7225594350</id>
@@ -187,53 +152,11 @@ Introduction: Healthcare systems aim for continuous improvement to ensure excell
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Petros Kalendralis, Andre Dekker</summary>
 </entry>
 <entry>
-<title>A pan-cancer multi-omics meta-analysis unexpectedly associates severe hypoxia with radiotherapy benefit and enhanced extracellular matrix remodelling</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03989-7"/>
-<id>https://openalex.org/W7225593325</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Addition of Tolinapant to standard radical chemoradiotherapy for locally advanced cervical cancer: CRAIN, a phase 1b TiTECRM dose escalation study</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)01746-9"/>
-<id>https://openalex.org/W7225592857</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
 <title>An interpretable multimodal radiopathomics model predicting pCR to neoadjuvant chemoimmunotherapy in esophageal squamous cell carcinoma</title>
 <link href="https://doi.org/10.1016/s0167-8140(26)03810-7"/>
 <id>https://openalex.org/W7225592540</id>
 <updated>2026-11-09T00:00:00Z</updated>
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Andre Dekker, Leonard Wee</summary>
-</entry>
-<entry>
-<title>A blood leucocyte-based radiotherapy transcriptomic prognostic signature in prostate, cervical, and bladder cancer</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03993-9"/>
-<id>https://openalex.org/W7225591633</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Decreased skeletal muscle quantity is associated with inferior overall survival in bladder cancer patients treated with radiotherapy.</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02501-6"/>
-<id>https://openalex.org/W7225590648</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Normal tissue genetically-adjusted radiation dose (NT_GARD) for causal inference models of late toxicity after breast cancer radiotherapy</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03847-8"/>
-<id>https://openalex.org/W7225586306</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Early PSA trajectories as a surrogate biomarker for treatment failure in low and intermediate risk prostate cancer after SBRT and variable use of ADT.</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02527-2"/>
-<id>https://openalex.org/W7225584293</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
 </entry>
 <entry>
 <title>Morphometric Outlier Detection for Automated Quality Assurance of Deep Learning-Segmented Thoracic Structures</title>
@@ -264,27 +187,6 @@ Introduction: Healthcare systems aim for continuous improvement to ensure excell
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Simone Mingels, Anniek van Hienen, Johan van Soest, Andre Dekker, Rianne Fijten</summary>
 </entry>
 <entry>
-<title>Impact of rare genetic variants in muscle repair genes on post-radiotherapy toxicities in patients with breast, lung, and prostate cancers</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03964-2"/>
-<id>https://openalex.org/W7225575262</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Deformable registration-based accumulated dose and patient outcomes for MR-guided liver SABR</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02424-2"/>
-<id>https://openalex.org/W7225574050</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
-<title>Early, Consistent PSA Monitoring After Prostate Radiotherapy predicts Improved Outcomes: A Multicentre Study</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02664-2"/>
-<id>https://openalex.org/W7225572842</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
 <title>PRE-ACT-01: an international, multicenter, randomized study on communicating a personalized AI-based lymphedema risk to breast cancer patients</title>
 <link href="https://doi.org/10.1016/s0167-8140(26)01556-2"/>
 <id>https://openalex.org/W7225572772</id>
@@ -297,13 +199,6 @@ Introduction: Healthcare systems aim for continuous improvement to ensure excell
 <id>https://openalex.org/W7225572297</id>
 <updated>2026-11-09T00:00:00Z</updated>
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Andre Dekker, Leonard Wee</summary>
-</entry>
-<entry>
-<title>Characterising intra and inter-fraction rectal motion for MR guided radiotherapy</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)03511-5"/>
-<id>https://openalex.org/W7225571522</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
 </entry>
 <entry>
 <title>Development &amp; validation of a prospective radiomics-clinical signature for locoregional recurrence in locally advanced head and neck cancer</title>
@@ -320,25 +215,11 @@ Introduction: Healthcare systems aim for continuous improvement to ensure excell
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Petros Kalendralis, Wenjie Liang, Andre Dekker</summary>
 </entry>
 <entry>
-<title>Daily Adaptive MR-Guided RT Improves Urinary Symptoms in Prostate Cancer: A Prospective International Cohort Study (NCT04075305)</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02648-4"/>
-<id>https://openalex.org/W7225565886</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
-</entry>
-<entry>
 <title>4293 from framework to plan: a barrier and facilitator analysis and implementation plan development for AI assistants in radiotherapy workflows</title>
 <link href="https://doi.org/10.1016/s0167-8140(26)02802-1"/>
 <id>https://openalex.org/W7225565170</id>
 <updated>2026-11-09T00:00:00Z</updated>
 <summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Rianne Fijten, Andre Dekker</summary>
-</entry>
-<entry>
-<title>Ultrahypofractionation in prostate radiotherapy -does bladder size matter?</title>
-<link href="https://doi.org/10.1016/s0167-8140(26)02666-6"/>
-<id>https://openalex.org/W7225559926</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<summary>Radiotherapy and Oncology · 2026-05-01 · group authors: Ananya Choudhury</summary>
 </entry>
 <entry>
 <title>Artificial intelligence-assisted semi-automated personal health data curation and reuse for myocardial infarction</title>
@@ -384,5 +265,154 @@ BACKGROUND: The recurrence of thymic epithelial tumours (TETs) following complet
 <summary>bioRxiv (Cold Spring Harbor Laboratory) · 2026-10-29 · group authors: Xuanhe Hou
 
 SUMMARY Complete connectomes now exist for insect nervous systems, but whether a fixed wiring diagram can learn, and what its memories consist of, is unknown. Here, we trained a spiking model of the whole male Drosophila central nervous system, 167,106 neurons with fixed wiring, to plan moves and to remember a visual cue. Spikes write the cue into neuronal adaptation, which holds it silently until the next input reads it out. Cells that hold the trace are enriched for transcripts of a calcium-activated potassium channel in fly cell atlases. The learned readout recalls the trace only in the brain state of learning: the same trace evokes a different response at another delay, and a disease-like loss of potassium current rewrites the trace and changes how it is read. Learning in the new state is spared. Memory failure can arise from a change of state rather than a loss of storage. HIGHLIGHTS A fixed whole-fly connectome learns to plan and to remember a visual cue The cue is held silently in neuronal adaptation and read out by the next input Recall works only in the brain state of learning, at writing and at reading A disease-like lesion rewrites the trace, while learning in the new state is spared IN BRIEF Wang et al. train a spiking model of the whole male fly nervous system to plan and to remember. It holds a visual cue silently in neuronal adaptation and recalls it only in the brain state of learning, so a disease-like lesion removes recall while new learning is spared.</summary>
+</entry>
+<entry>
+<title>The limits of privacy enhancement in healthcare federated learning: a ELSA perspective in the EU context</title>
+<link href="https://doi.org/10.3389/fdata.2026.1910002"/>
+<id>https://openalex.org/W7224493705</id>
+<updated>2026-10-30T00:00:00Z</updated>
+<summary>Frontiers in Big Data · 2026-10-29 · group authors: Marine Jacquemin
+
+Federated Learning (FL) usage is steadily increasing in healthcare. Offering an attractive alternative to centralized data processing, FL is often promoted as a privacy-enhancing technology (PET) because it keeps patient-level data local, exchanging only aggregated data or model updates. As such, it is frequently presented as a means of addressing the ethical, legal and societal challenges associated with the use of sensitive health data. This framing has contributed to growing policy interest in FL within initiatives such as the European Health Data Space (EHDS). This paper examines FL from an ethical, legal and societal (ELSA) perspective in the EU context, focusing on its interaction with the European data protection framework and contemporary debates on health data governance. First, it analyzes the interaction between FL architectures and the General Data Protection regulation (GDPR), showing that questions of controllership, joint responsibility, and identifiability persist despite decentralization, particularly in complex multi-institutional settings. Second, it argues that privacy-centric approaches to health data governance remain ethically insufficient because harmful inferences, discrimination, and collective harms may arise even when data remains formally anonymous. The dominant focus on reidentification risk thus reflects a narrow and individualistic conception of privacy that is poorly adapted to the contemporary data landscape of the EU. It fails to capture broader forms of harm, including group-level discrimination, inferential profiling, and structural power asymmetries. The paper concludes that, despite its framing as a PET, the use of FL alone is not sufficient to guarantee appropriate health data protection. Indeed, FL should also be approached as a distributed data-processing paradigm in which risks and benefits depend on implementation choices, institutional arrangements, and regulatory interpretation. Accordingly, FL should be situated within broader questions of data governance, including how access, accountability, and collaboration are structured and distributed across institutions.</summary>
+</entry>
+<entry>
+<title>Generating patient-friendly radiology reports with a local large language model: expert evaluation of quality and readability</title>
+<link href="https://doi.org/10.1007/s00330-026-12971-0"/>
+<id>https://openalex.org/W7224308387</id>
+<updated>2026-10-30T00:00:00Z</updated>
+<summary>European Radiology · 2026-10-29 · group authors: Sander Puts, Martijn Nobel
+
+OBJECTIVES: To assess the feasibility of using a locally hosted large language model (LLM) to generate patient-friendly radiology reports while avoiding cloud transfer of report text. MATERIALS AND METHODS: In this retrospective study, 360 chest, knee, lumbar spine, and shoulder X-rays, and shoulder and abdominal ultrasound reports from Dutch primary care were included. Main report sections (n = 359) and conclusion sections (n = 350) were translated into patient-friendly versions using Gemma-3 (12B parameters) and assessed for accuracy and completeness on 5-point Likert scales. Readability was evaluated using text length and Flesch-Douma reading ease (FDRE) scores. Hallucinations were systematically documented. Statistical analyses included Kruskal-Wallis, Wilcoxon signed-rank, and paired t-tests. RESULTS: Patient-friendly conclusions achieved higher median accuracy scores than main reports (5 [Q1-Q3 5-5] vs 4 [3-5]), while completeness scores were high for both sections (5 [5-5]). Compared with original reports, patient-friendly reports were longer (median increase 65 words [48-84], p &lt; 0.001) and had higher FDRE scores (mean increase 54.2 ± 18.8, p &lt; 0.001). Overall, 71.0% of main reports and 96.0% of conclusions met predefined quality criteria (accuracy and completeness ≥ 4), while 48.0% of combined main report and conclusion sections met both quality and readability criteria (FDRE score &gt; 60). Clinically relevant hallucinations occurred in 45 reports (12.5%). CONCLUSION: A locally hosted LLM demonstrated feasibility for generating patient-friendly translations of Dutch X-ray and ultrasound reports while avoiding cloud transfer of data, with better performance for conclusion sections than main reports. However, clinically relevant hallucinations remain a safety concern and indicate the need for clinician oversight and further evaluation before clinical implementation. KEY POINTS: Question Can a locally hosted LLM generate patient-friendly radiology reports while preserving data privacy and maintaining acceptable accuracy, completeness, and readability? Findings A locally hosted LLM generated patient-friendly report conclusions with higher quality scores than main reports, while clinically relevant hallucinations remained an important safety concern. Clinical relevance A locally hosted LLM has potential to generate patient-friendly radiology report translations without external cloud data transfer. Report conclusions appear to be the most promising initial application, although clinician oversight and further patient-centered validation remain essential before clinical implementation.</summary>
+</entry>
+<entry>
+<title>IEKB: a comprehensive knowledge base for inner ear genetics integrating curated associations, cochlear interactions, Bayesian candidate prioritisation, explainable dark-gene support relations, and a scientific entity network</title>
+<link href="https://doi.org/10.64898/2026.04.06.716823"/>
+<id>https://openalex.org/W7152462318</id>
+<updated>2026-10-29T00:00:00Z</updated>
+<summary>bioRxiv (Cold Spring Harbor Laboratory) · 2026-04-09 · group authors: Xuanhe Hou
+
+Inner-ear genetics has expanded rapidly, yet the supporting evidence remains dispersed across a vast literature and across resources that typically emphasise loci, variants, or expression data rather than integrated biological interpretation. Here we present the Inner Ear Knowledge Base (IEKB; https://earkb.org), an open database that unifies curated associations, cochlear interaction evidence, candidate prioritisation, explainable support relations, and network exploration for inner-ear research. IEKB was built with an automated agent-assisted curation workflow that combines schema-constrained literature extraction, continuous human monitoring, and final expert review by inner-ear genetics researchers. By systematically analysing 250,696 PubMed-indexed records retrieved across 16,563 screened genes, IEKB curates 6,051 gene–phenotype–disease associations from 2,494 genes across 43 phenotype categories and 4,102 cochlear gene–gene interactions with pathway, cell-type, and experimental context. IEKB further includes a Bayesian “dark matter” module that prioritises 243,071 candidate gene–phenotype associations for 13,229 genes across all 43 phenotypes (global AUC-ROC = 0.8603; global AUC-PR = 0.1674), together with a supervised dark-relation layer that ranks phenotype-specific known-gene support for each candidate and a multi-entity scientific network containing nearly 4,000 entities, 28,616 deterministic edges, and 83,712 literature-derived relational links. The web resource supports interactive search, multi-parameter filtering, gene-detail pages, bibliometric exploration, domain-specific enrichment against IEKB phenotype and disease gene sets, network visualisation, bulk download in CSV, JSON, SQLite, and XLSX formats, and natural-language evidence-grounded question answering through a companion conversational interface (IEKB QA). To our knowledge, IEKB is the first openly accessible inner-ear resource that integrates curated associations, cochlear interactions, probabilistic candidate prioritisation, auditable known-gene support relations for novel candidates, and a multi-entity scientific network within a single database. All data are released without registration under the CC BY 4.0 license.</summary>
+</entry>
+<entry>
+<title>Federated Prediction Models and External Validation for Radiotherapy Outcomes in Head and Neck Cancer using FAIR Clinical and Radiomics Data</title>
+<link href="https://cris.maastrichtuniversity.nl/en/publications/b8bec8cc-2512-4f16-a97a-56ba2d641227"/>
+<id>https://openalex.org/W7223167501</id>
+<updated>2026-10-29T00:00:00Z</updated>
+<summary>Research Publications (Maastricht University) · 2025-05-01 · group authors: Umesh Kumar Baburao Sherkhane, Joshi Hogenboom, Andre Dekker, Johan van Soest, Leonard Wee</summary>
+</entry>
+<entry>
+<title>Brain state locks silent memories in a trained fly connectome: Core data and models</title>
+<link href="https://doi.org/10.5281/zenodo.23629826"/>
+<id>https://openalex.org/W7223572531</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<summary>Zenodo (CERN European Organization for Nuclear Research) · 2026-10-25 · group authors: Xuanhe Hou
+
+Every file that the paper's analysis, renders, figure builds and writing scripts read; the models, configurations, logs and results of every training run and evaluation in Table S3; and the published result tables, figures, videos, figure source data and supplemental tables. Unpack the archives into the code release; MANIFEST.csv lists every file with its SHA-256, and verify_deposit.py checks and unpacks them. See README.md. Funding: This work was supported by the National Natural Science Foundation of China (grant nos. 82160215, 81660174, and 82271169); the Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases (grant no. 2022B1212030003); the Research Startup Funds for High-level Talents in the Affiliated Hospital of Guangdong Medical University (grant no. GCC20220013); the College Students' Innovative Entrepreneurial Training Plan Program (grant no. S202510571025); and the 2025 Artificial Intelligence-Enabled Medical Device Innovation Task (Open Competition Mechanism, project no. 2025-AISJK-02007).</summary>
+</entry>
+<entry>
+<title>Brain state locks silent memories in a trained fly connectome: Extended data and validation records</title>
+<link href="https://doi.org/10.5281/zenodo.23629834"/>
+<id>https://openalex.org/W7223550845</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<summary>Zenodo (CERN European Organization for Nuclear Research) · 2026-10-25 · group authors: Xuanhe Hou
+
+The verification replays, behavior features of every training update and dense recordings that no analysis of the paper reads, completing the run folders of part 1. See README.md. Funding: This work was supported by the National Natural Science Foundation of China (grant nos. 82160215, 81660174, and 82271169); the Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases (grant no. 2022B1212030003); the Research Startup Funds for High-level Talents in the Affiliated Hospital of Guangdong Medical University (grant no. GCC20220013); the College Students' Innovative Entrepreneurial Training Plan Program (grant no. S202510571025); and the 2025 Artificial Intelligence-Enabled Medical Device Innovation Task (Open Competition Mechanism, project no. 2025-AISJK-02007).</summary>
+</entry>
+<entry>
+<title>The impact of digital tools and the expected digital transformation in radiotherapy on Dutch radiation therapists (RTTs)</title>
+<link href="https://doi.org/10.1016/j.tipsro.2025.100319"/>
+<id>https://openalex.org/W4411024156</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<summary>Technical Innovations &amp; Patient Support in Radiation Oncology · 2025-06-01 · group authors: Thijs Ackermans
+
+Background and Purpose: Technological advancements have the potential to mitigate RTT shortages, burnout levels, and turnover rates. However, it is unclear if RTTs currently experience technostress (stress or anxiety from being overwhelmed by technology) and how extensive digital tool usage impacts key job performance indicators (e.g., job engagement, satisfaction, and turnover intentions). This study investigates the impact of digital tools used and expected digital transformation on RTTs' technostress and key job performance indicators. Materials and Methods: A survey was distributed to RTTs across all Dutch radiotherapy centers, resulting in 265 respondents. The survey included validated questionnaires on digital tool use, technostress, job autonomy, innovative work behavior and job performance indicators. Relationships were assessed using linear regression models and paired samples T-tests (p &lt; 0.05). Results: The number of digital tools used had no significant effect (p &lt; 0.05) on key job performance indicators and was not related to technostress. Technostress negatively impacted key job performance indicators, but explained less than 7 % of the variance. Other factors, such as job autonomy, had a greater influence. When presented with a description of the future perspective of their job role after the expected digital transformation, RTTs reported small declines in key job performance indicators. Conclusion: Current RTT performance is not affected by the number of digital tools used, as RTTs are used to working with digital tools. RTTs showed no technostress. After the predicted digital transformation RTTs remained satisfied and engaged. Ensuring RTTs feel skilled and empowered with decision-making authority is crucial before introducing new digital tools.</summary>
+</entry>
+<entry>
+<title>Cross-disease multi-omics integration reveals shared mechanisms driving the breast cancer-rheumatoid arthritis association</title>
+<link href="https://doi.org/10.1016/j.nexres.2026.102285"/>
+<id>https://openalex.org/W7201896454</id>
+<updated>2026-10-23T00:00:00Z</updated>
+<summary>Next research. · 2026-08-07 · group authors: En Hu
+
+Humans, as highly social organisms, maintain health through both physiological homeostasis and interactions within social environments. The immune system is central to this balance, and its dysregulation manifests in diverse pathologies. Breast cancer (BC), the most common malignancy among women, represents disrupted biological order through uncontrolled proliferation and immune escape, whereas rheumatoid arthritis (RA) reflects pathological immune hyperactivation and autoimmunity. Persistent inflammation and functional impairment in RA may influence breast cancer risk and prognosis, while breast cancer onset or treatment may exacerbate immune vulnerability. To elucidate mechanisms underlying these interconnected disease processes, we integrated large-scale genetic association analyses with single-cell and spatial transcriptomics to dissect cross-disease convergence across organ systems, cellular regulation, and molecular networks. Our multimodal framework identified shared risk loci and mapped their regulatory consequences across tissues and cell states, providing mechanistic insights into developmental and immune pathways that may underlie the intrinsic connection between breast cancer and RA.</summary>
+</entry>
+<entry>
+<title>D5.12 Causability Report and Impact on Explainability</title>
+<link href="https://doi.org/10.5281/zenodo.21220925"/>
+<id>https://openalex.org/W7167462435</id>
+<updated>2026-10-23T00:00:00Z</updated>
+<summary>Zenodo (CERN European Organization for Nuclear Research) · 2026-07-06 · group authors: Rutger van Mierlo
+
+This deliverable reports on the explainability/causability-related work done in Task 5.3 of the AIDAVA project. It briefly describes the conceptualisation of the explainability module which served as a blueprint for the explainability features implemented in the AIDAVA G2 prototype. The core emphasis of this deliverable is the formative causability evaluation of the implemented explainability features. The causability evaluation aimed to determine whether explanations were understandable, useful for users’ tasks, and free of missing or misleading information that could impair safe use. To achieve this, controlled user tests (n=6) were carried out in the causability lab using a think‑aloud protocol comprising five task‑based sessions, which covered the main explainability features of AIDAVA G2. Complementing these lab tests, explainability-related feedback was systematically collected via targeted questionnaires from curators/study nurses (n=9) participating in the AIDAVA G2 prototype assessment study in the Netherlands, Estonia, and Austria. Key findingsCausability evaluation results confirmed that the overall concept of the AIDAVA explainability module with layered information design and on-demand progressive disclosure is appropriate —users prefer concise top‑level explanations in lay language with optional deeper detail and tailoring to digital literacy. Identified strengths of the implemented explainability features included explicit “relevant part” text in human-in-the-loop (HITL) dialogues and visual highlighting of related source text which were deemed to be useful and valued when these worked as intended. Major weaknesses were confusing or misleading provenance views for International Patient Summary (IPS) entries, unclear attribution of human contributors in HITL interactions, overly technical and poorly structured descriptions of curation tools/processes, and critical safety messages buried in long global explanations. Perceived importance of explainability features varies by role and task: for test users in the lab tests (who assessed AIDAVA from point of view of patients) the most important explainability feature was the provenance of IPS entries since they wanted to understand curated results, while curators prioritized explanations that pinpoint which input triggered a HITL request and what issue the request aims to resolve since these explanations support their curation work. Recommendations for future developments to improve causability-Improve provenance: make “source” links open the source document and auto-highlight exact excerpt(s); show clear name, role and timestamp where humans entered data.-Simplify and structure explanations: default to brief, lay-language descriptions with clear “more information” links; make technical terms clickable for obtaining concise descriptions of their meaning, and provide expert-level links separately.-Make critical safety and AI-disclosure messages prominent on the pre-login and IPS screens. ConclusionThe AIDAVA G2 explainability module concept establishes a solid, principled foundation—modular, layered, and on-demand explanations—validated by formative testing. The causability evaluation identified clear, actionable improvements (provenance clarity, simplification of technical explanations, and consistent application of the principle of ‘progressive disclosure’ in all explanations) that are essential (future) steps towards a safe, trustworthy application and regulatory alignment.</summary>
+</entry>
+<entry>
+<title>A feasibility study of automating radiotherapy planning with large language model agents</title>
+<link href="https://doi.org/10.1088/1361-6560/adbff1"/>
+<id>https://openalex.org/W4408388242</id>
+<updated>2026-10-23T00:00:00Z</updated>
+<summary>Physics in Medicine and Biology · 2025-03-21 · group authors: Minghua Li, Zhen Zhang
+
+Objective. Radiotherapy planning requires significant expertise to balance tumor control and organ-at-risk (OAR) sparing. Automated planning can improve both efficiency and quality. This study introduces GPT-Plan, a novel multi-agent system powered by the GPT-4 family of large language models (LLMs), for automating the iterative radiotherapy plan optimization.Approach.GPT-Plan uses LLM-driven agents, mimicking the collaborative clinical workflow of a dosimetrist and physicist, to iteratively generate and evaluate text-based radiotherapy plans based on predefined criteria. Supporting tools assist the agents by leveraging historical plans, mitigating LLM hallucinations, and balancing exploration and exploitation. Performance was evaluated on 12 lung (IMRT) and 5 cervical (VMAT) cancer cases, benchmarked against the ECHO auto-planning method and manual plans. The impact of historical plan retrieval on efficiency was also assessed. Results. For IMRT lung cancer cases, GPT-Plan generated high-quality plans, demonstrating superior target coverage and homogeneity compared to ECHO while maintaining comparable or better OAR sparing. For VMAT cervical cancer cases, plan quality was comparable to a senior physicist and consistently superior to a junior physicist, particularly for OAR sparing. Retrieving historical plans significantly reduced the number of required optimization iterations for lung cases (p &lt; 0.01) and yielded iteration counts comparable to those of the senior physicist for cervical cases (p = 0.313). Occasional LLM hallucinations have been mitigated by self-reflection mechanisms. One limitation was the inaccuracy of vision-based LLMs in interpreting dose images.Significance.This pioneering study demonstrates the feasibility of automating radiotherapy planning using LLM-powered agents for complex treatment decision-making tasks. While challenges remain in addressing LLM limitations, ongoing advancements hold potential for further refining and expanding GPT-Plan's capabilities.</summary>
+</entry>
+<entry>
+<title>Cardiac (tele)rehabilitation in routine clinical practice for patients with coronary artery disease: protocol of the REHAB + trial</title>
+<link href="https://doi.org/10.3389/fcvm.2024.1387148"/>
+<id>https://openalex.org/W4401101984</id>
+<updated>2026-10-23T00:00:00Z</updated>
+<summary>Frontiers in Cardiovascular Medicine · 2024-07-29 · group authors: Rutger van Mierlo
+
+Introduction: Cardiac rehabilitation programs face the challenge of suboptimal participation, despite being a level Ia recommendation. Cardiac telerehabilitation, with its potential to engage patients who might otherwise not show interest, necessitates the adaption of existing center-based cardiac rehabilitation programs to facilitate rehabilitation at home. REHAB + is a mobile cardiac telerehabilitation program cocreated with patients and rehabilitation centers, aiming to future-proof cardiac rehabilitation and improve accessibility. The REHAB + application enables users to remotely communicate with their coach, receive on-demand feedback on health goal progression, and reduces the need for frequent in-person meetings at the cardiac rehabilitation center. The REHAB + study seeks to compare patient-related outcomes and characteristics of patients between those offered the option to participate in cardiac telerehabilitation and those attending center-based cardiac rehabilitation over a twelve-month period. Methods: The REHAB + study is a multicenter, prospective, matched controlled, observational study that includes (N)STEMI patients eligible for cardiac rehabilitation. We aim to enroll 300 participants for cardiac telerehabilitation and 600 for center-based cardiac rehabilitation. Participants opting for cardiac telerehabilitation (REHAB+) will be matched with center-based cardiac rehabilitation participants. Additionally, characteristics of patients unwilling to participate in either center-based rehabilitation or telerehabilitation but are willing to share their demographics will be collected. The primary endpoint is quality of life measured with the SF-36 questionnaire at three and twelve months, with patient-related characteristics driving intervention choice as the most important secondary endpoint. Secondary endpoints include physical activity, modifiable risk factors, and digital health experience. The trial is registered at clinicaltrials.gov with registration number NCT05207072. Discussion: The REHAB + trial is unique by offering patients freedom to choose between cardiac telerehabilitation and center-based rehabilitation. The integration of digital components into cardiac rehabilitation has the potential to complement behavioral change strategies for specific patient groups. Offering patients the option of cardiac telerehabilitation next to center-based rehabilitation could enhance overall cardiac rehabilitation participation rates.</summary>
+</entry>
+<entry>
+<title>Data auditing and quality assurance in a federated learning consortium: getting the best of both worlds from cross-institutional and in-house data quality inspection</title>
+<link href="https://doi.org/10.3389/fams.2026.1981705"/>
+<id>https://openalex.org/W7213458335</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary>Frontiers in Applied Mathematics and Statistics · 2026-11-10 · group authors: Joshi Hogenboom, Aiara Lobo Gomes, Andre Dekker, Leonard Wee, Varsha Gouthamchand
+
+Introduction Rare and heterogeneous disease research increasingly relies on privacy-enhancing technologies such as federated learning (FL) to enable cross-institutional collaboration across fragmented datasets. However, data quality assurance in FL can be limited, because individual-level data are not directly accessible to researchers. While schema-dependent inspection offers a partial solution, it requires standardised schemas or resource-intensive frameworks, hindering scalability and collaboration. To address these challenges, we implemented two complementary dashboards and evaluated their interplay. Methodology We adapted a recognised data quality control framework for re-use of electronic health record (EHR) data using breast cancer records from Centre Léon Bérard into two dashboards: (1) an in-house dashboard for intra-clinic quality assessment, and (2) a federated dashboard for inter-clinic quality assessment. To evaluate detection capabilities, artificial inconsistencies were introduced into distributed datasets mirroring the in-house source. Results The in-house dashboard provided granularity and reliability, pinpointing individual-level inconsistencies, while the federated dashboard enabled cross-institutional pattern detection–trade-offs inherent to their designs. The federated system revealed ecosystem-wide trends inaccessible to single-institution tools, whereas the in-house dashboard provided local validation and thoroughness. Discussion Our findings confirm a complementary relationship: FL dashboards provide scalable, collaborative oversight but may require additional quality checks, while in-house tools ensure thoroughness at the cost of scalability. A combined model seemingly offers the optimal balance, accommodating both institution-specific needs and collaborative research requirements in evolving, multi-institutional ecosystems.</summary>
+</entry>
+<entry>
+<title>Strategic cancer-system data for radiation medicine: Value-feasibility gaps in global planning and decision-making from the SUNRISE initiative</title>
+<link href="https://doi.org/10.1016/j.jcpo.2026.100834"/>
+<id>https://openalex.org/W7203935885</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary>Journal of Cancer Policy · 2026-11-10 · group authors: Andre Dekker</summary>
+</entry>
+<entry>
+<title>Construction of personal health knowledge graphs for clinical data harmonization in breast cancer</title>
+<link href="https://doi.org/10.1038/s41523-026-01068-y"/>
+<id>https://openalex.org/W7128449036</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary>npj Breast Cancer · 2026-10-12 · group authors: Wenjie Liang, Rutger van Mierlo, Cecile Wolfs, Andre Dekker, Petros Kalendralis
+
+Integrating heterogeneous personal health data and maintaining clinical registries for breast cancer management is labor-intensive. This study presents an AI-powered virtual assistant transforming identifiable breast cancer patient data into interoperable personal health knowledge graphs for secondary use. The first-generation prototype was deployed across three hospitals to extract and ingest patient data under informed consent, mapped to ontology-compliant knowledge graphs, with SHACL-based structural validation and human-in-the-loop review. Curated data covered demographics, diagnosis, pathology, laboratory results, surgery, therapy, and follow-up, from which local SPARQL queries generated per-site standardized registries. Ingestion and curation results were completed at two sites: ingestion success of 51–94%, curation success of 59–64% and automated curation of 41–47%. Overall, SHACL-based structural data quality was 94.5–96.1% (validity: &gt;98%; completeness: 76–81%). These results demonstrate the feasibility of semi-automated health data harmonization and knowledge graph construction, representing an initial step toward scalable, interoperable registry infrastructure in breast cancer.</summary>
+</entry>
+<entry>
+<title>AI Model Reporting Standards in Health Care: Systematic Review and Consolidation</title>
+<link href="https://doi.org/10.2196/92329"/>
+<id>https://openalex.org/W7221757932</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary>JMIR AI · 2026-10-09 · group authors: Ekaterina Akhmad, Daniel Slob, Aiara Lobo Gomes, Simone Mingels, Andre Dekker, Johan van Soest
+
+Background: AI technologies are currently experiencing significant growth in development and use in health care. The AI model lifecycle includes several stages, all of which should be adequately described. Reporting standards are commonly used for this purpose. However, the plain-text structure of these standards prevents transparent machine-readability of this information. Objective: This systematic review aims to investigate AI model reporting standards from clinical databases and technical documents published since 2016. Methods: The methodological systematic review was conducted according to the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) 2020 guidelines. The inclusion criteria of this systematic review were papers published from 2016 to April 2026 in English and in a peer-reviewed journal with open access. We aimed to include standards for different data types (structured, images, and text-based). The exclusion criteria were specific medical domain, incomplete reports, and reviews. The following libraries have been consulted: Scopus and Web of Science, MEDLINE and Embase, the IEEE Xplore digital library, and the ACM Digital Library. We applied an Automated Systematic Review software tool (Utrecht University) to find relevant papers after records retrieval. Two reviewers (EA, DS) screened relevant papers independently and invited a third reviewer (JvS) to reach a consensus. All included papers were analyzed to extract relevant lifecycle stage, publication type, data type, and reporting questions. The results were presented and synthesized in a consolidated list by grouping questions and ordering them in a logical sequence according to the AI model lifecycle. Results: The total number of included studies was 25 from clinical and technical databases (22 and 3, respectively). The consolidated list includes 134 questions ordered in 7 groups: "Problem identification," "Data collection and processing," "Model development," "Technical validation," "Functional validation," "Operation &amp; Monitoring," and one additional group with "Statements." Groups according to the lifecycle stages contain all relevant information for each stage. Both clinical and technical papers reflect information for "Problem identification" (s=5), "Data collection and processing" (s=25), "Model development" (s=13), "Technical validation" (s=14). While "Functional validation" (s=30) was represented mostly in clinical papers and "Operation &amp; Monitoring" (s=18) in technical ones. In the "Statements" (s=29), all general questions were summarized, describing reusability and reproducibility of the model, and highlighting ethical considerations, such as model fairness, explainability, interpretability, and related risk. It was shown that only 10 out of 15 FAIR (findable, accessible, interoperable, reusable) principles were addressed in the consolidated list, with focus on providing rich metadata (F2) and accurate and relevant descriptions (R1). Conclusions: We furthermore considered the mapping of the consolidated questions with FAIR principles. In future, we aim to incorporate the results of our work into a metadata schema for AI models developed according to FAIR principles.</summary>
+</entry>
+<entry>
+<title>Navigating the privacy-accuracy tradeoff: federated survival analysis with binning and differential privacy</title>
+<link href="https://doi.org/10.3389/fams.2026.1917462"/>
+<id>https://openalex.org/W7220851390</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary>Frontiers in Applied Mathematics and Statistics · 2026-10-07 · group authors: Varsha Gouthamchand, Johan van Soest, Andre Dekker, Leonard Wee
+
+Federated Learning (FL) offers a decentralized approach to model training, allowing for data-driven insights while safeguarding patient privacy across institutions. In the Personal Health Train (PHT) paradigm, it is the local model gradients from each institution, aggregated over a sample size of its own patients that are transmitted to a central server to be globally merged, rather than transmitting the patient data itself. However, certain attacks on a PHT infrastructure may risk compromising sensitive data. This study delves into the privacy-accuracy tradeoff in federated Cox Proportional Hazards (CoxPH) models for survival analysis by assessing two Privacy-Enhancing Techniques (PETs) added on top of the PHT approach. In one, we implemented a Discretized Cox model by grouping event times into finite bins to hide individual time-to-event data points. In another, we explored Local Differential Privacy by introducing noise to local model gradients. Our results show that both strategies can reduce these privacy risks without significantly compromising numerical accuracy, reflected in small variations of the hazard ratios and, more noticeably, in the cumulative baseline hazard curves during late follow-up. Our findings highlight the potential for enhancing privacy-preserving survival analysis within a PHT implementation and suggest practical options for multi-institutional research while reducing the exposure that could enable re-identification.</summary>
+</entry>
+<entry>
+<title>STRATA-FIT: Protocol for a European multicenter real-world cohort study and clinical pilot trial on personalized management of difficult-to-treat rheumatoid arthritis (Preprint)</title>
+<link href="https://doi.org/10.2196/preprints.113359"/>
+<id>https://openalex.org/W7220661096</id>
+<updated>2026-10-21T00:00:00Z</updated>
+<summary> · 2026-10-05 · group authors: Andre Dekker
+
+BACKGROUND Difficult-to-treat (D2T) rheumatoid arthritis (RA) remains a major clinical challenge, with limited tools to personalize management strategies in routine care. OBJECTIVE The STRATA-FIT project aims to develop and validate computational models to identify and stratify D2T RA into clinically meaningful phenotypes, predict which patients are at high risk of developing D2T RA, and evaluate a patient-tailored treatment strategy supported by an artificial intelligence (AI)-based decision aid. METHODS STRATA-FIT (Stratification of Rheumatoid Arthritis: compuTational models to personalize mAnagement strategies for difFIcult-to-Treat disease) is a European multicenter real-world (RW) cohort study using a federated learning (FL) approach complemented with a prospective cross-over clinical pilot study evaluating the developed personalized treatment strategies for D2T RA patients compared to usual care. Six expert rheumatology centers across Europe (Netherlands, Portugal, Germany, Sweden, Austria, Hungary) will contribute to the cohort, using data from electronic health records (EHRs) and two established RA registries. Approximately 14,000 RA patients with up to 15 years of follow-up are included in the RW cohort, while 263 patients with D2T RA will be enrolled in the prospective clinical pilot study. RESULTS For the RW cohort, the primary outcome is identification and phenotypic stratification of D2T RA according to the EULAR definition. For the clinical pilot study, the primary outcome is change in health-related quality of life (EQ-5D-5L) over 12 months; secondary outcomes include feasibility and usability of the AI-based decision aid, disease activity, physical function, radiographic progression, adherence, and work productivity. Stage I establishes a federated RW RA cohort using the privacy-preserving Personal Health Train infrastructure and three computational models. Stage II translates the identification and stratification models into a proof-of-concept decision aid evaluated in ACCESS-STRATA, comprising a 12-month observational and 12-month intervention phase. Biomarker analyses on biobanked samples will further explore mechanisms underlying D2T RA. The federated learning infrastructure has been implemented in five of the six participating centers. As of September 2026, 12 participants have been enrolled. This protocol describes the STRATA-FIT study design, computational modeling strategy, and planned analyses. CONCLUSIONS STRATA-FIT will provide evidence on the use of computational models to identify D2T RA, stratify patients into clinically relevant phenotypes, and predict which patients are at increased risk of developing D2T RA. The prospective ACCESS-STRATA study will provide pilot evidence on the feasibility and potential clinical utility of translating these models into an AI-supported decision aid for personalized management. Findings will inform further model refinement and validation and the design of larger studies evaluating implementation and clinical impact in routine rheumatology care. CLINICALTRIAL NL-OMON58205 (ACCESS-STRATA-I)</summary>
 </entry>
 </feed>

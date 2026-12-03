@@ -2430,12 +2430,14 @@
    "checked_at": "2026-12-03",
    "window_start": "2024-12-03",
    "recent_months": 24,
-   "shared_papers": 2,
-   "recent_shared_papers": 2,
+   "shared_papers": 3,
+   "recent_shared_papers": 3,
    "last_collaboration_date": "2025-07-29",
    "followup_until": "2027-07-29",
    "current_coauthors": [
     "andre-dekker",
+    "anne-lore-bynens",
+    "ivan-zhovannik",
     "johan-van-soest",
     "joshi-hogenboom",
     "leonard-wee"
@@ -2471,6 +2473,19 @@
      ],
      "author_name": "Luis Sanchez Gomez",
      "author_position": 2,
+     "recent": true
+    },
+    {
+     "work": "W4407897666",
+     "title": "DINASTY in NSCLC – a multicenter retrospective study on real-world data using federated analysis",
+     "date": "2025-02-23",
+     "url": "https://doi.org/10.1101/2025.02.22.25321981",
+     "current_coauthors": [
+      "anne-lore-bynens",
+      "ivan-zhovannik"
+     ],
+     "author_name": "L. Sanchez Gomez",
+     "author_position": 17,
      "recent": true
     }
    ]
