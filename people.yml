@@ -4131,11 +4131,12 @@ people:
     checked_at: '2026-12-03'
     window_start: '2024-12-03'
     recent_months: 24
-    shared_papers: 3
-    recent_shared_papers: 3
-    last_collaboration_date: '2025-07-29'
-    followup_until: '2027-07-29'
+    shared_papers: 6
+    recent_shared_papers: 5
+    last_collaboration_date: '2026-11-01'
+    followup_until: '2028-11-01'
     current_coauthors:
+    - ananya-choudhury
     - andre-dekker
     - anne-lore-bynens
     - ivan-zhovannik
@@ -4152,7 +4153,6 @@ people:
   - work: W4407897666
     openalex_id: A5114227384
     orcid: null
-  identifier_discovery_checked_at: '2026-10-21'
   resolved_at: '2026-12-03'
   publication_author_ids:
   - A5114227384

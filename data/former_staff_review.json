@@ -2430,11 +2430,12 @@
    "checked_at": "2026-12-03",
    "window_start": "2024-12-03",
    "recent_months": 24,
-   "shared_papers": 3,
-   "recent_shared_papers": 3,
-   "last_collaboration_date": "2025-07-29",
-   "followup_until": "2027-07-29",
+   "shared_papers": 6,
+   "recent_shared_papers": 5,
+   "last_collaboration_date": "2026-11-01",
+   "followup_until": "2028-11-01",
    "current_coauthors": [
+    "ananya-choudhury",
     "andre-dekker",
     "anne-lore-bynens",
     "ivan-zhovannik",
@@ -2448,6 +2449,30 @@
    "scholar_id": null,
    "identifier_evidence": {},
    "evidence": [
+    {
+     "work": "W7225885787",
+     "title": "148P Privacy-preserving pan-European oncology benchmarking in the DigiONE network using federated real-world data: The DigiACT s",
+     "date": "2026-11-01",
+     "url": "https://doi.org/10.1016/j.esmorw.2026.100965",
+     "current_coauthors": [
+      "andre-dekker"
+     ],
+     "author_name": "L. Sanchez Gomez",
+     "author_position": 10,
+     "recent": true
+    },
+    {
+     "work": "W7129378262",
+     "title": "Abstract PS1-12-19: Disease natural history and care quality assessment of hormone receptor positive / human epidermal growth factor receptor 2 negative metastatic breast cancer (HR+/HER2- mBC) - an international multicentric study",
+     "date": "2026-02-17",
+     "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps1-12-19",
+     "current_coauthors": [
+      "ananya-choudhury"
+     ],
+     "author_name": "L. Sanchez Gomez",
+     "author_position": 16,
+     "recent": true
+    },
     {
      "work": "W7204787670",
      "title": "STRONG AYA Algorithm Review Guidelines",
@@ -2487,6 +2512,19 @@
      "author_name": "L. Sanchez Gomez",
      "author_position": 17,
      "recent": true
+    },
+    {
+     "work": "W4402560604",
+     "title": "1364P Federated analysis of overall survival (OS) by location of metastases (mets) in patients (pts) with metastatic NSCLC (mNSCLC) from the Digital Oncology Network for Europe (DigiONE)",
+     "date": "2024-09-01",
+     "url": "https://doi.org/10.1016/j.annonc.2024.08.1419",
+     "current_coauthors": [
+      "anne-lore-bynens",
+      "ivan-zhovannik"
+     ],
+     "author_name": "L. Sanchez Gomez",
+     "author_position": 17,
+     "recent": false
     }
    ]
   },

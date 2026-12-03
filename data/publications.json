@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:33:36+00:00",
+ "generated": "2026-12-03T15:39:55+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -2776,11 +2776,12 @@
     "checked_at": "2026-12-03",
     "window_start": "2024-12-03",
     "recent_months": 24,
-    "shared_papers": 3,
-    "recent_shared_papers": 3,
-    "last_collaboration_date": "2025-07-29",
-    "followup_until": "2027-07-29",
+    "shared_papers": 6,
+    "recent_shared_papers": 5,
+    "last_collaboration_date": "2026-11-01",
+    "followup_until": "2028-11-01",
     "current_coauthors": [
+     "ananya-choudhury",
      "andre-dekker",
      "anne-lore-bynens",
      "ivan-zhovannik",
@@ -2790,7 +2791,7 @@
     ]
    },
    "tracked": true,
-   "tracked_until": "2027-07-29",
+   "tracked_until": "2028-11-01",
    "needs_review": false
   },
   {
@@ -5919,7 +5920,7 @@
     null,
     null,
     null,
-    null,
+    "luis-sanchez-gomez",
     null,
     null,
     null,
@@ -5944,6 +5945,14 @@
       "Maastro Clinic",
       "Department of Clinical Data Science, Maastro Clinic, Maastricht, Netherlands"
      ]
+    },
+    "luis-sanchez-gomez": {
+     "openalex_id": "A5114227384",
+     "orcid": null,
+     "match": "openalex",
+     "affiliations": [
+      "Department of Clinical Data Science, Medical Data Works, Maastricht, Netherlands"
+     ]
     }
    },
    "author_positions": [
@@ -5965,16 +5974,21 @@
    ],
    "author_count": 15,
    "group_members": [
-    "andre-dekker"
+    "andre-dekker",
+    "luis-sanchez-gomez"
    ],
    "member_affiliations": {
     "andre-dekker": [
      "Maastro Clinic",
      "Department of Clinical Data Science, Maastro Clinic, Maastricht, Netherlands"
+    ],
+    "luis-sanchez-gomez": [
+     "Department of Clinical Data Science, Medical Data Works, Maastricht, Netherlands"
     ]
    },
    "affiliation_status": {
-    "andre-dekker": "verified"
+    "andre-dekker": "verified",
+    "luis-sanchez-gomez": "verified"
    },
    "senior_affiliations": [
     "IRCCS Ospedale San Raffaele",
@@ -5984,7 +5998,8 @@
    "abstract": "Cross-border oncology research is limited by data heterogeneity, governance and centre digital maturity. We assessed whether federated analytics could enable privacy-preserving benchmarking of cancer burden, patient characteristics and diagnosis-to-treatment intervals across European cancer centres.",
    "verified": true,
    "counted_members": [
-    "andre-dekker"
+    "andre-dekker",
+    "luis-sanchez-gomez"
    ],
    "counted": true,
    "listed_elsewhere": false,
@@ -15472,7 +15487,7 @@
     null,
     null,
     "aiara-lobo-gomes",
-    null,
+    "luis-sanchez-gomez",
     null,
     null,
     null,
@@ -15510,6 +15525,14 @@
       "RWTH Aachen University",
       "11Uniklinik, RWTH Aachen, Aachen, GERMANY"
      ]
+    },
+    "luis-sanchez-gomez": {
+     "openalex_id": "A5114227384",
+     "orcid": null,
+     "match": "openalex",
+     "affiliations": [
+      "12Medical Data Works, Medical Data Works BV, Maastricht, NETHERLANDS"
+     ]
     }
    },
    "author_positions": [
@@ -15541,7 +15564,8 @@
    "author_count": 24,
    "group_members": [
     "ananya-choudhury",
-    "varsha-gouthamchand"
+    "varsha-gouthamchand",
+    "luis-sanchez-gomez"
    ],
    "member_affiliations": {
     "ananya-choudhury": [
@@ -15551,11 +15575,15 @@
     "varsha-gouthamchand": [
      "Maastricht University",
      "5Clinical Data Science, Maastricht University, Maastricht, NETHERLANDS"
+    ],
+    "luis-sanchez-gomez": [
+     "12Medical Data Works, Medical Data Works BV, Maastricht, NETHERLANDS"
     ]
    },
    "affiliation_status": {
     "ananya-choudhury": "verified",
-    "varsha-gouthamchand": "verified"
+    "varsha-gouthamchand": "verified",
+    "luis-sanchez-gomez": "verified"
    },
    "senior_affiliations": [
     "Cliniques Universitaires Saint-Luc",
@@ -15566,7 +15594,8 @@
    "verified": true,
    "counted_members": [
     "ananya-choudhury",
-    "varsha-gouthamchand"
+    "varsha-gouthamchand",
+    "luis-sanchez-gomez"
    ],
    "counted": true,
    "listed_elsewhere": false,
@@ -24147,7 +24176,7 @@
    "title": "PREOPERATIVE BODY COMPOSITION PARAMETERS ARE ASSOCIATED WTIH POSTOPERARTIVE COMPLICATIONS AND ENDOSCOPIC POSTOPERATIVE RECURRENCE IN PATIENTS WITH CROHN’S DISEASE",
    "publication_date": "2025-05-01",
    "year": 2025,
-   "type": "article",
+   "type": "conference-abstract",
    "journal": "Gastroenterology",
    "source_id": "S143352558",
    "biblio": {
@@ -26838,7 +26867,7 @@
     "luis-sanchez-gomez": {
      "openalex_id": "A5114227384",
      "orcid": null,
-     "match": "name",
+     "match": "openalex",
      "affiliations": [
       "Federated Learning, Medical Data Works B.V., Maastricht, Netherlands"
      ]
@@ -32143,7 +32172,7 @@
     "aiara-lobo-gomes",
     null,
     null,
-    null,
+    "luis-sanchez-gomez",
     null,
     "ivan-zhovannik",
     null
@@ -32164,6 +32193,14 @@
      "match": "openalex",
      "affiliations": [
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht, Netherlands"
+     ]
+    },
+    "luis-sanchez-gomez": {
+     "openalex_id": "A5114227384",
+     "orcid": null,
+     "match": "openalex",
+     "affiliations": [
+      "Federated Learning, Medical Data Works B.V., Maastricht, Netherlands"
      ]
     },
     "ivan-zhovannik": {
@@ -32201,6 +32238,7 @@
    "group_members": [
     "anne-lore-bynens",
     "aiara-lobo-gomes",
+    "luis-sanchez-gomez",
     "ivan-zhovannik"
    ],
    "member_affiliations": {
@@ -32211,6 +32249,9 @@
     "aiara-lobo-gomes": [
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht, Netherlands"
     ],
+    "luis-sanchez-gomez": [
+     "Federated Learning, Medical Data Works B.V., Maastricht, Netherlands"
+    ],
     "ivan-zhovannik": [
      "Federated Learning, Medical Data Works B.V., Maastricht, Netherlands"
     ]
@@ -32218,6 +32259,7 @@
    "affiliation_status": {
     "anne-lore-bynens": "verified",
     "aiara-lobo-gomes": "verified",
+    "luis-sanchez-gomez": "verified",
     "ivan-zhovannik": "verified"
    },
    "senior_affiliations": [

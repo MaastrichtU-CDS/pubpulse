@@ -4,7 +4,7 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-03T15:33:36+00:00</updated>
+<updated>2026-12-03T15:39:55+00:00</updated>
 <entry>
 <title>Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2)</title>
 <link href="https://doi.org/10.48550/arxiv.2603.24633"/>
@@ -68,7 +68,7 @@ Coronary artery calcification (CAC) is a strong predictor of cardiovascular risk
 <link href="https://doi.org/10.1016/j.esmorw.2026.100965"/>
 <id>https://openalex.org/W7225885787</id>
 <updated>2026-11-26T00:00:00Z</updated>
-<summary>ESMO Real World Data and Digital Oncology · 2026-11-01 · group authors: Andre Dekker
+<summary>ESMO Real World Data and Digital Oncology · 2026-11-01 · group authors: Andre Dekker, Luis Sanchez Gomez
 
 Cross-border oncology research is limited by data heterogeneity, governance and centre digital maturity. We assessed whether federated analytics could enable privacy-preserving benchmarking of cancer burden, patient characteristics and diagnosis-to-treatment intervals across European cancer centres.</summary>
 </entry>
