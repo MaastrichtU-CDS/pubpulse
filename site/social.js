@@ -191,7 +191,8 @@
       if (best) return fromCollection(best.w);
       throw new Error("We couldn't find that paper. Try other words from the title, or paste its DOI.");
     }
-    const r = await fetch(`https://api.openalex.org/works/${encodeURIComponent(key)}?mailto=s.puts@maastrichtuniversity.nl`);
+    // No contact address: this runs in visitors' browsers, and a personal address would sit in public code.
+    const r = await fetch(`https://api.openalex.org/works/${encodeURIComponent(key)}`);
     if (!r.ok) throw new Error(r.status === 404 ? "We couldn't find this DOI. Brand-new papers can take a few days to appear." : "The lookup didn't work this time. Please try again in a moment.");
     return fromOpenAlex(await r.json());
   }

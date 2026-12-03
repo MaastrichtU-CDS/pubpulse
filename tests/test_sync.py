@@ -635,3 +635,11 @@ def test_other_in_a_journal_is_a_conference_abstract():
     from pubpulse.sync import conference_abstract_type
     assert conference_abstract_type({"type": "other", "title": "Clinician as Translator", "source_type": "journal"}) == "conference-abstract"
     assert conference_abstract_type({"type": "other", "title": "Master Plan", "source_type": "repository"}) is None
+
+
+def test_openalex_contact_comes_from_the_environment_not_the_public_config(monkeypatch):
+    from pubpulse.sync import load_config, openalex_contact
+    monkeypatch.delenv("OPENALEX_MAILTO", raising=False)
+    assert "openalex_mailto" not in load_config() and openalex_contact(load_config()) is None
+    monkeypatch.setenv("OPENALEX_MAILTO", "team@example.org")
+    assert openalex_contact({}) == "team@example.org"

@@ -29,9 +29,6 @@ track_sections:
 # Only publications from this year onwards are fetched and shown.
 since_year: 2024
 
-# OpenAlex "polite pool" contact address (faster, more reliable API access). Not used for anything else.
-openalex_mailto: s.puts@maastrichtuniversity.nl
-
 # Affiliation verification. For every publication, each group member's authorship (as recorded by OpenAlex) must
 # mention one of these words (case-insensitive substring). Official strings: "Maastro, Maastricht Radiation Oncology
 # Institute" and "Department of Radiation Oncology, GROW Research Institute for Oncology and Reproduction, Maastricht

@@ -192,6 +192,7 @@ Edit either file in the GitHub web editor and commit to `main`; the workflow run
 | Secret | Purpose |
 | --- | --- |
 | `OPENALEX_API_KEY` | free key from https://openalex.org/settings/api. Strongly recommended: without it OpenAlex shares one small daily budget per IP address (GitHub's runners share addresses) |
+| `OPENALEX_MAILTO` | optional contact address sent to OpenAlex and the university staff pages; keep it out of `config.yml`, which is public |
 | `GMAIL_USER` | Gmail address the digest is sent from |
 | `GMAIL_APP_PASSWORD` | a Gmail [app password](https://myaccount.google.com/apppasswords) (needs 2-step verification on that account) |
 | `DIGEST_TO` | test recipient(s) only: used solely by manual runs with *force_notify* ticked; real sends go to the Brevo list |

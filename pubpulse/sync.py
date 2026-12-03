@@ -5,6 +5,7 @@ from __future__ import annotations
 import difflib
 import json
 import logging
+import os
 import re
 import unicodedata
 from collections import defaultdict
@@ -984,6 +985,12 @@ def public_people(people: list[dict], today: date, grace_months: int = 0) -> lis
 
 # ---------------------------------------------------------------------------------------------- run
 
+def openalex_contact(cfg: dict) -> str | None:
+    """Optional contact address for OpenAlex and staff pages: the OPENALEX_MAILTO environment variable (a GitHub secret),
+    never the public config. The OpenAlex API key already gives the sync its own quota."""
+    return os.environ.get("OPENALEX_MAILTO") or cfg.get("openalex_mailto") or None
+
+
 def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CONFIG_PATH) -> dict:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     cfg = load_config(config_path)
@@ -999,7 +1006,7 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
             scraped = fetch_staff(
                 cfg["staff_url"], track_sections, known={p["slug"]: p for p in people}, today=today,
                 delay=float(cfg.get("scrape_delay_seconds", 1.0)), profile_refresh_days=int(cfg.get("profile_refresh_days", 30)),
-                contact=cfg.get("openalex_mailto"),
+                contact=openalex_contact(cfg),
             )
             people, people_changes = merge_people(
                 people, scraped, track_sections, today, min_people=int(cfg.get("min_people_on_staff_page", 3))
@@ -1009,7 +1016,7 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
             log.error("staff page sync failed, keeping people.yml unchanged: %s", exc)
             people_changes = {"error": str(exc)}
 
-    client = OpenAlex(mailto=cfg.get("openalex_mailto"))
+    client = OpenAlex(mailto=openalex_contact(cfg))
     previous = load_publications()
     from .former import review_former
     review_months = int((cfg.get("former_staff") or {}).get("recent_collaboration_months", 24))
