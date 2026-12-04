@@ -10735,5 +10735,421 @@
   "identity_unconfirmed": 16,
   "people_changes": {},
   "errors": []
+ },
+ {
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T06:40:11+00:00",
+  "baseline": false,
+  "people_active": 61,
+  "people_tracked": 68,
+  "works_total": 281,
+  "unverified_total": 96,
+  "counted_total": 252,
+  "new_count": 0,
+  "new_ids": [],
+  "needs_review": [
+   "alexandra-afanasiuc",
+   "ali-al-zein",
+   "ali-zaila",
+   "andrea-pradas-agujetas",
+   "ayesha-qayyum",
+   "balu-krishna-sasidharan",
+   "ekatarina-kondrateva",
+   "elif-sevim",
+   "farshad-jafarpour",
+   "fiona-zegwaard-gelink",
+   "frederik-behets",
+   "gleb-tsikhanovich",
+   "karlien-schmeetz",
+   "martijn-hector",
+   "meltem-isik",
+   "monique-roos-koekkelkoren",
+   "prabash-darshanapriya-galgane-banduge",
+   "tafadzwa-chaunzwa",
+   "varnita-mathur",
+   "vikram-baliga",
+   "yang-yao",
+   "yemu-katanda",
+   "carlos-santiago-rios"
+  ],
+  "other_affiliation_only": [
+   {
+    "work": "W4410780749",
+    "title": "Advancing breast, lung and prostate cancer research with federated learning. A systematic review",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "Department of Precision Medicine, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands. a.ankolekar@maastrichtuniversity.nl"
+     ]
+    }
+   },
+   {
+    "work": "W4396854099",
+    "title": "Using artificial intelligence and predictive modelling to enable learning healthcare systems (LHS) for pandemic preparedness",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University Medical Centre",
+      "Department of Precision Medicine, GROW School for Oncology, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4408929399",
+    "title": "Impact of Digital Health on Patient-Provider Relationships in Respiratory Secondary Care Based on Qualitative and Quantitative Evidence: Systematic Review",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "The D-Lab, Department of Precision Medicine, GROW - Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4402386352",
+    "title": "Advancing oncology with federated learning: transcending boundaries in breast, lung, and prostate cancer. A systematic review",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "Department of Precision Medicine, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4414109505",
+    "title": "Improving Patient Engagement in Phase 2 Clinical Trials With a Trial-Specific Patient Decision Aid: Development and Usability Study",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "Department of Precision Medicine, Faculty of Health, Medicine and Life Sciences, Maastricht University, Universiteitssingel 40, Maastricht, 6229 ER, The Netherlands, 31 433883549",
+      "Department of Precision Medicine, Faculty of Health, Medicine and Life Sciences, Maastricht University, Maastricht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4393091462",
+    "title": "Improving shared decision making for lung cancer treatment by developing and validating an open-source web based patient decision aid for stage I–II non-small cell lung cancer",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "The D-Lab, Department of Precision Medicine, GROW-School for Oncology, Maastricht University, Maastricht, Netherlands",
+      "The D-Lab, Department of Precision Medicine, GROW-School for Oncology, Maastricht University, Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4404104648",
+    "title": "Impact of digital health on the patient-provider relationship in respiratory secondary care settings: a mixed methods systematic review from IHI DRAGON/CONNECT CRC",
+    "affiliations": {
+     "anshu-ankolekar": [
+      "Maastricht University",
+      "5Department of Precision Medicine, GROW—School for Oncology and Reproduction, Maastricht University, Maastricht, Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7137993139",
+    "title": "41P Safety of concurrent osimertinib (osi) and cranial radiotherapy (RT) in non-small cell lung cancer (NSCLC): Results from the phase IV SATIN trial",
+    "affiliations": {
+     "cecile-wolfs": [
+      "Maastricht University Medical Centre",
+      "Medical Psychology Department, Maastricht University Medical Center (MUMC), Maastricht, Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7213460943",
+    "title": "CancerWatch: accelerating Europe’s cancer intelligence",
+    "affiliations": {
+     "matthijs-sloep": [
+      "Netherlands Comprehensive Cancer Organisation",
+      "Department of Research & Development, Netherlands Comprehensive Cancer Organisation (IKNL), Utrecht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4414138156",
+    "title": "Loss of Skeletal Muscle Mass Is Associated With Reduced Cytotoxic T Cell Abundance and Poor Survival in Advanced Lung Cancer",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University",
+      "Department of Surgery, NUTRIM School of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4410221621",
+    "title": "The role of body composition and pulmonary function in predicting long-term survival after lung cancer surgery",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Department of Surgery, Maastricht University Medical Center, Maastricht, the Netherlands; NUTRIM-School of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4401305645",
+    "title": "Validation of an automated segmentation method for body composition analysis in colorectal cancer patients using diagnostic abdominal computed tomography images",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Department of Surgery, NUTRIM School of Nutrition and Translational Research in Metabolism, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4412822927",
+    "title": "Preoperative Body Composition Parameters Are Associated With Postoperative Outcomes in Patients With Crohn’s Disease",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Department of Surgery, Maastricht University Medical Center+, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4391161867",
+    "title": "Imaging-based preoperative body composition is associated with the risk of postoperative complications and postoperative endoscopic recurrence in patients with Crohn’s disease",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University",
+      "Maastricht University, Research Institute for Nutrition and Translational Research in Metabolism NUTRIM , Maastricht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4406704216",
+    "title": "Preoperative body composition parameters are associated with postoperative complications and endoscopic postoperative recurrence in patients with Crohn’s disease",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Maastricht University Medical Center+, Department of Surgery , Maastricht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7138886965",
+    "title": "Subcutaneous adipose tissue radiation attenuation is associated with chemotoxicity and survival in metastatic colorectal cancer",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University",
+      "Department of Surgery, NUTRIM School of Nutrition and Translational research in Metabolism, Maastricht University, Maastricht, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7147705841",
+    "title": "The association between preoperative computed tomography -determined muscle characteristics and postoperative recovery in physical functioning and physical performance in patients undergoing gastrointestinal or lung cancer surgery",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "NUTRIM School of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands; Maastricht University Medical Center, Department of surgery, Maastricht, The Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7223577526",
+    "title": "A Body Composition-based Formula for Estimating Total Liver Volume",
+    "affiliations": {
+     "ralph-brecheisen": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Maastricht University Medical Center+, Department of Surgery, Maastricht, Netherlands",
+      "Maastricht University, NUTRIM School of Nutrition and Translational Research in Metabolism, Maastricht, Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W7161732140",
+    "title": "Monitoring cardiac symptoms during teleprehabilitation prior to coronary artery bypass grafting: a digital cardiac counselling trial subanalysis",
+    "affiliations": {
+     "rutger-van-mierlo": [
+      "Maastricht University Medical Centre",
+      "Zuyderland Medisch Centrum",
+      "Department of Cardiology, Heart and Vascular Center, Maastricht University Medical Center , Maastricht, the Netherlands",
+      "Department of Cardiology, Zuyderland Medical Center , Heerlen, the Netherlands"
+     ]
+    }
+   },
+   {
+    "work": "W4399730398",
+    "title": "Placement of ilio-sacral screws in fusionless technique for pediatric neuromuscular scoliosis utilizing planning software, in conjunction with intraoperative navigation, results in a safer optimal screw: a CT-based study",
+    "affiliations": {
+     "thijs-ackermans": [
+      "KU Leuven",
+      "Institute for Orthopaedic Research and Training (IORT), Department of Development and Regeneration, KU Leuven, Belgium"
+     ]
+    }
+   },
+   {
+    "work": "W7207779766",
+    "title": "MRI radiomics-based predictive modeling for risk stratification and prognostication in oral tongue carcinoma",
+    "affiliations": {
+     "umesh-kumar-baburao-sherkhane": [
+      "Homi Bhabha National Institute",
+      "Tata Memorial Hospital",
+      "Advanced Centre for Treatment, Research and Education in Cancer",
+      "Advanced Centre for Treatment Research and Education in Cancer, Navi Mumbai, India",
+      "Department of Artificial Intelligence and Machine Learning, Tata Memorial Centre, Homi Bhabha National Institute (HBNI), Mumbai, India"
+     ]
+    }
+   }
+  ],
+  "identity_held": [
+   {
+    "work": "W7237143246",
+    "member": "ananya-choudhury",
+    "title": "Prostate and pelvic nodal stereotactic body radiotherapy (SBRT) versus prostate-only SBRT for high-risk, localised prostate cancer (PACE-NODES): early adverse event results from an international, open-label, phase 3, randomised controlled trial"
+   },
+   {
+    "work": "W7225559926",
+    "member": "ananya-choudhury",
+    "title": "Ultrahypofractionation in prostate radiotherapy -does bladder size matter?"
+   },
+   {
+    "work": "W7225565886",
+    "member": "ananya-choudhury",
+    "title": "Daily Adaptive MR-Guided RT Improves Urinary Symptoms in Prostate Cancer: A Prospective International Cohort Study (NCT04075305)"
+   },
+   {
+    "work": "W7225571522",
+    "member": "ananya-choudhury",
+    "title": "Characterising intra and inter-fraction rectal motion for MR guided radiotherapy"
+   },
+   {
+    "work": "W7225572842",
+    "member": "ananya-choudhury",
+    "title": "Early, Consistent PSA Monitoring After Prostate Radiotherapy predicts Improved Outcomes: A Multicentre Study"
+   },
+   {
+    "work": "W7225574050",
+    "member": "ananya-choudhury",
+    "title": "Deformable registration-based accumulated dose and patient outcomes for MR-guided liver SABR"
+   },
+   {
+    "work": "W7225575262",
+    "member": "ananya-choudhury",
+    "title": "Impact of rare genetic variants in muscle repair genes on post-radiotherapy toxicities in patients with breast, lung, and prostate cancers"
+   },
+   {
+    "work": "W7225584293",
+    "member": "ananya-choudhury",
+    "title": "Early PSA trajectories as a surrogate biomarker for treatment failure in low and intermediate risk prostate cancer after SBRT and variable use of ADT."
+   },
+   {
+    "work": "W7225586306",
+    "member": "ananya-choudhury",
+    "title": "Normal tissue genetically-adjusted radiation dose (NT_GARD) for causal inference models of late toxicity after breast cancer radiotherapy"
+   },
+   {
+    "work": "W7225590648",
+    "member": "ananya-choudhury",
+    "title": "Decreased skeletal muscle quantity is associated with inferior overall survival in bladder cancer patients treated with radiotherapy."
+   },
+   {
+    "work": "W7225591633",
+    "member": "ananya-choudhury",
+    "title": "A blood leucocyte-based radiotherapy transcriptomic prognostic signature in prostate, cervical, and bladder cancer"
+   },
+   {
+    "work": "W7225592857",
+    "member": "ananya-choudhury",
+    "title": "Addition of Tolinapant to standard radical chemoradiotherapy for locally advanced cervical cancer: CRAIN, a phase 1b TiTECRM dose escalation study"
+   },
+   {
+    "work": "W7225593325",
+    "member": "ananya-choudhury",
+    "title": "A pan-cancer multi-omics meta-analysis unexpectedly associates severe hypoxia with radiotherapy benefit and enhanced extracellular matrix remodelling"
+   },
+   {
+    "work": "W7225595358",
+    "member": "ananya-choudhury",
+    "title": "Discovery and validation of whole blood microRNAs associated with late radiation toxicity in breast cancer patients"
+   },
+   {
+    "work": "W7225596314",
+    "member": "ananya-choudhury",
+    "title": "Impact of immobilisation on patient comfort on the MR Linac: results of a patient experience questionnaire"
+   },
+   {
+    "work": "W7225597695",
+    "member": "ananya-choudhury",
+    "title": "Patterns and outcomes of androgen deprivation therapy duration in intermediate-risk prostate cancer"
+   },
+   {
+    "work": "W7225597830",
+    "member": "ananya-choudhury",
+    "title": "The interplay between the hypoxic tumour microenvironment and neutrophils in bladder cancer radiotherapy resistance"
+   },
+   {
+    "work": "W7225600424",
+    "member": "ananya-choudhury",
+    "title": "Multi-Model Transcriptomic Profiling Identifies Core Gene Networks of Prostate Cancer Radioresistance"
+   },
+   {
+    "work": "W7225883181",
+    "member": "ananya-choudhury",
+    "title": "227P Increasing outpatient capacity through electronic patient-reported outcome measure (ePROM) led virtual follow-up in prostate cancer"
+   },
+   {
+    "work": "W7166677609",
+    "member": "matthijs-sloep",
+    "title": "The Essential Components and Critical Conditions for Success in a Learning Health System in Oncology"
+   },
+   {
+    "work": "W4401820505",
+    "member": "matthijs-sloep",
+    "title": "Development and Implementation of Clinical Decision Algorithms for Oncology"
+   },
+   {
+    "work": "W4410447772",
+    "member": "matthijs-sloep",
+    "title": "Integrating Real-World Data and Computational Guidelines: Designing a Dashboard for Nationwide Evaluation of Molecular Diagnostics in Oncology"
+   },
+   {
+    "work": "W4401823322",
+    "member": "matthijs-sloep",
+    "title": "Development and Implementation of Semantic Information Standards for Oncology"
+   },
+   {
+    "work": "W7164664321",
+    "member": "matthijs-sloep",
+    "title": "Beyond classical models: LLM-driven survival analysis for breast cancer prognosis using European cancer registry data"
+   },
+   {
+    "work": "W7207521777",
+    "member": "matthijs-sloep",
+    "title": "Identifying Differences in Cancer Registry Data: A Data-Driven Approach to Analyze Data Comparability"
+   },
+   {
+    "work": "W7207744302",
+    "member": "matthijs-sloep",
+    "title": "Every cancer patient counts: strengthening European population-based cancer registries to improve cancer control"
+   },
+   {
+    "work": "W4411593465",
+    "member": "thijs-ackermans",
+    "title": "Postoperative forward flexion loss in Adolescent Idiopathic Scoliosis: How it relates to the lowest instrumented vertebra and function"
+   },
+   {
+    "work": "W7128700455",
+    "member": "wenjie-liang",
+    "title": "Super-resolution and habitat radiomics based computed tomography machine-learning model for prediction of lung invasive adenocarcinoma: a multi-centre study"
+   },
+   {
+    "work": "W7130567554",
+    "member": "wenjie-liang",
+    "title": "Preoperative prediction of preserved renal parenchymal volume via multilevel CT feature fusion: a proof-of-concept study"
+   },
+   {
+    "work": "W7131799079",
+    "member": "wenjie-liang",
+    "title": "Transforming Histology into Virtual Multiplex Immunofluorescence to Decode Prognostic Spatial Immunity in Hepatocellular Carcinoma"
+   }
+  ],
+  "identity_check_added": [],
+  "identity_unconfirmed": 16,
+  "people_changes": {},
+  "errors": []
  }
 ]
