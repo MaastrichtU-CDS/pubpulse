@@ -4,7 +4,14 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-04T06:40:11+00:00</updated>
+<updated>2026-12-07T17:54:48+00:00</updated>
+<entry>
+<title>Adaptations</title>
+<link href="https://doi.org/10.1016/b978-0-443-13825-6.00360-5"/>
+<id>https://openalex.org/W7128782423</id>
+<updated>2026-12-07T00:00:00Z</updated>
+<summary>Elsevier eBooks · 2026-01-01 · group authors: Ralph Brecheisen</summary>
+</entry>
 <entry>
 <title>Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2)</title>
 <link href="https://doi.org/10.48550/arxiv.2603.24633"/>
@@ -405,14 +412,5 @@ Background: AI technologies are currently experiencing significant growth in dev
 <summary>Frontiers in Applied Mathematics and Statistics · 2026-10-07 · group authors: Varsha Gouthamchand, Johan van Soest, Andre Dekker, Leonard Wee
 
 Federated Learning (FL) offers a decentralized approach to model training, allowing for data-driven insights while safeguarding patient privacy across institutions. In the Personal Health Train (PHT) paradigm, it is the local model gradients from each institution, aggregated over a sample size of its own patients that are transmitted to a central server to be globally merged, rather than transmitting the patient data itself. However, certain attacks on a PHT infrastructure may risk compromising sensitive data. This study delves into the privacy-accuracy tradeoff in federated Cox Proportional Hazards (CoxPH) models for survival analysis by assessing two Privacy-Enhancing Techniques (PETs) added on top of the PHT approach. In one, we implemented a Discretized Cox model by grouping event times into finite bins to hide individual time-to-event data points. In another, we explored Local Differential Privacy by introducing noise to local model gradients. Our results show that both strategies can reduce these privacy risks without significantly compromising numerical accuracy, reflected in small variations of the hazard ratios and, more noticeably, in the cumulative baseline hazard curves during late follow-up. Our findings highlight the potential for enhancing privacy-preserving survival analysis within a PHT implementation and suggest practical options for multi-institutional research while reducing the exposure that could enable re-identification.</summary>
-</entry>
-<entry>
-<title>STRATA-FIT: Protocol for a European multicenter real-world cohort study and clinical pilot trial on personalized management of difficult-to-treat rheumatoid arthritis (Preprint)</title>
-<link href="https://doi.org/10.2196/preprints.113359"/>
-<id>https://openalex.org/W7220661096</id>
-<updated>2026-10-21T00:00:00Z</updated>
-<summary> · 2026-10-05 · group authors: Andre Dekker
-
-BACKGROUND Difficult-to-treat (D2T) rheumatoid arthritis (RA) remains a major clinical challenge, with limited tools to personalize management strategies in routine care. OBJECTIVE The STRATA-FIT project aims to develop and validate computational models to identify and stratify D2T RA into clinically meaningful phenotypes, predict which patients are at high risk of developing D2T RA, and evaluate a patient-tailored treatment strategy supported by an artificial intelligence (AI)-based decision aid. METHODS STRATA-FIT (Stratification of Rheumatoid Arthritis: compuTational models to personalize mAnagement strategies for difFIcult-to-Treat disease) is a European multicenter real-world (RW) cohort study using a federated learning (FL) approach complemented with a prospective cross-over clinical pilot study evaluating the developed personalized treatment strategies for D2T RA patients compared to usual care. Six expert rheumatology centers across Europe (Netherlands, Portugal, Germany, Sweden, Austria, Hungary) will contribute to the cohort, using data from electronic health records (EHRs) and two established RA registries. Approximately 14,000 RA patients with up to 15 years of follow-up are included in the RW cohort, while 263 patients with D2T RA will be enrolled in the prospective clinical pilot study. RESULTS For the RW cohort, the primary outcome is identification and phenotypic stratification of D2T RA according to the EULAR definition. For the clinical pilot study, the primary outcome is change in health-related quality of life (EQ-5D-5L) over 12 months; secondary outcomes include feasibility and usability of the AI-based decision aid, disease activity, physical function, radiographic progression, adherence, and work productivity. Stage I establishes a federated RW RA cohort using the privacy-preserving Personal Health Train infrastructure and three computational models. Stage II translates the identification and stratification models into a proof-of-concept decision aid evaluated in ACCESS-STRATA, comprising a 12-month observational and 12-month intervention phase. Biomarker analyses on biobanked samples will further explore mechanisms underlying D2T RA. The federated learning infrastructure has been implemented in five of the six participating centers. As of September 2026, 12 participants have been enrolled. This protocol describes the STRATA-FIT study design, computational modeling strategy, and planned analyses. CONCLUSIONS STRATA-FIT will provide evidence on the use of computational models to identify D2T RA, stratify patients into clinically relevant phenotypes, and predict which patients are at increased risk of developing D2T RA. The prospective ACCESS-STRATA study will provide pilot evidence on the feasibility and potential clinical utility of translating these models into an AI-supported decision aid for personalized management. Findings will inform further model refinement and validation and the design of larger studies evaluating implementation and clinical impact in routine rheumatology care. CLINICALTRIAL NL-OMON58205 (ACCESS-STRATA-I)</summary>
 </entry>
 </feed>
