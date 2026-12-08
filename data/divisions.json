@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:55:07+00:00",
+ "generated": "2026-12-08T17:31:24+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -862,6 +862,26 @@
    "leaders": {}
   },
   {
+   "id": "W7225989936",
+   "doi": "https://doi.org/10.2196/99117",
+   "title": "Investigating Context in How Clinicians Make Sense of AI: Qualitative Interview Study",
+   "publication_date": "2026-11-13",
+   "year": 2026,
+   "type": "article",
+   "journal": "JMIR Human Factors",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Simone M.B. Mingels",
+   "last_author": "Bart Penders",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {}
+  },
+  {
    "id": "W7226008573",
    "doi": "https://doi.org/10.1093/neuonc/noag284",
    "title": "MGMT Protein Expression and Promoter Methylation in Glioblastoma Survival: a systematic review and meta-analysis",
@@ -887,26 +907,6 @@
    },
    "led_by": "Marc Vooijs",
    "led_by_division": "Laboratory Research"
-  },
-  {
-   "id": "W7225989936",
-   "doi": "https://doi.org/10.2196/99117",
-   "title": "Investigating Context in How Clinicians Make Sense of AI: Qualitative Interview Study",
-   "publication_date": "2026-11-13",
-   "year": 2026,
-   "type": "article",
-   "journal": "JMIR Human Factors",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Simone M.B. Mingels",
-   "last_author": "Bart Penders",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {}
   },
   {
    "id": "W7226009986",
@@ -1167,6 +1167,24 @@
    "led_by_division": "Laboratory Research"
   },
   {
+   "id": "W7225242925",
+   "doi": "https://doi.org/10.1016/j.jgo.2026.104405",
+   "title": "Impact of age on acute and late toxicity after adjuvant radiotherapy or chemoradiation for high-risk endometrial cancer",
+   "publication_date": "2026-11-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Journal of Geriatric Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 21,
+   "first_author": "Famke C. Wakkerman",
+   "last_author": "N. Horeweg",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7225331643",
    "doi": "https://doi.org/10.1016/s2666-1683(26)03470-1",
    "title": "Patient characteristics associated with treatment intensification in metastatic castration-sensitive prostate cancer: Real-world data from 4,218 patients from the Dutch CAPRI-3 registry",
@@ -1258,24 +1276,6 @@
    "author_count": 5,
    "first_author": "Marta Missiaggia",
    "last_author": "Chiara La Tessa",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7225242925",
-   "doi": "https://doi.org/10.1016/j.jgo.2026.104405",
-   "title": "Impact of age on acute and late toxicity after adjuvant radiotherapy or chemoradiation for high-risk endometrial cancer",
-   "publication_date": "2026-11-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Journal of Geriatric Oncology",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 21,
-   "first_author": "Famke C. Wakkerman",
-   "last_author": "N. Horeweg",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -1568,31 +1568,6 @@
    "led_by": "Johan van Soest"
   },
   {
-   "id": "W7220966352",
-   "doi": "https://doi.org/10.1016/j.ctro.2026.101307",
-   "title": "Early and late CTCAE and patient-reported outcomes following breast radiotherapy in the REQUITE cohort",
-   "publication_date": "2026-10-07",
-   "year": 2026,
-   "type": "article",
-   "journal": "Clinical and Translational Radiation Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 44,
-   "first_author": "Tina Bockstiegel",
-   "last_author": "Elena Sperk",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
    "id": "W7220851390",
    "doi": "https://doi.org/10.3389/fams.2026.1917462",
    "title": "Navigating the privacy-accuracy tradeoff: federated survival analysis with binning and differential privacy",
@@ -1617,6 +1592,31 @@
     }
    },
    "led_by": "Leonard Wee"
+  },
+  {
+   "id": "W7220966352",
+   "doi": "https://doi.org/10.1016/j.ctro.2026.101307",
+   "title": "Early and late CTCAE and patient-reported outcomes following breast radiotherapy in the REQUITE cohort",
+   "publication_date": "2026-10-07",
+   "year": 2026,
+   "type": "article",
+   "journal": "Clinical and Translational Radiation Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 44,
+   "first_author": "Tina Bockstiegel",
+   "last_author": "Elena Sperk",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
   },
   {
    "id": "W7218933153",
@@ -1750,6 +1750,24 @@
    }
   },
   {
+   "id": "W7219715940",
+   "doi": "https://doi.org/10.1016/j.ijgc.2026.105620",
+   "title": "SURVIVAL AFTER RELAPSE IN PATIENTS WITH ENDOMETRIAL CANCER IN THE INTERNATIONAL RANDOMISED PORTEC-4A TRIAL",
+   "publication_date": "2026-10-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "International Journal of Gynecological Cancer",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 25,
+   "first_author": "Anne Sophie V M van den Heerik",
+   "last_author": "Nanda Horeweg",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7223188871",
    "doi": "https://doi.org/10.1016/j.radonc.2026.111851",
    "title": "QART or SMART? Expanding quality assurance into the safe Management, assurance and reporting of radiotherapy techniques",
@@ -1766,50 +1784,6 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
-  },
-  {
-   "id": "W7225110994",
-   "doi": "https://doi.org/10.21037/med-26-ab023",
-   "title": "Innovation to maximize insight gained—education committee approach to better clinical decisions",
-   "publication_date": "2026-10-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "Mediastinum",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Frank C. Detterbeck",
-   "last_author": "Fenghao Yu",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7225089561",
-   "doi": "https://doi.org/10.21037/med-26-ab025",
-   "title": "Deep learning model predicts recurrence in thymic epithelial tumours: a multicentre study",
-   "publication_date": "2026-10-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "Mediastinum",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Anna Esteve",
-   "last_author": "Farhan Akram",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science",
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
   },
   {
    "id": "W7225083173",
@@ -1838,18 +1812,44 @@
    }
   },
   {
-   "id": "W7219715940",
-   "doi": "https://doi.org/10.1016/j.ijgc.2026.105620",
-   "title": "SURVIVAL AFTER RELAPSE IN PATIENTS WITH ENDOMETRIAL CANCER IN THE INTERNATIONAL RANDOMISED PORTEC-4A TRIAL",
+   "id": "W7225089561",
+   "doi": "https://doi.org/10.21037/med-26-ab025",
+   "title": "Deep learning model predicts recurrence in thymic epithelial tumours: a multicentre study",
    "publication_date": "2026-10-01",
    "year": 2026,
-   "type": "article",
-   "journal": "International Journal of Gynecological Cancer",
-   "cited_by_count": 1,
-   "is_oa": false,
-   "author_count": 25,
-   "first_author": "Anne Sophie V M van den Heerik",
-   "last_author": "Nanda Horeweg",
+   "type": "conference-abstract",
+   "journal": "Mediastinum",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 14,
+   "first_author": "Anna Esteve",
+   "last_author": "Farhan Akram",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science",
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W7225110994",
+   "doi": "https://doi.org/10.21037/med-26-ab023",
+   "title": "Innovation to maximize insight gained—education committee approach to better clinical decisions",
+   "publication_date": "2026-10-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "Mediastinum",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 14,
+   "first_author": "Frank C. Detterbeck",
+   "last_author": "Fenghao Yu",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -2077,24 +2077,6 @@
    "led_by_division": "Imaging Innovation Research"
   },
   {
-   "id": "W7213554379",
-   "doi": "https://doi.org/10.1186/s41747-026-00802-2",
-   "title": "Automated three-dimensional radiomic body composition analysis enhances survival prediction in resectable non‑small cell lung cancer",
-   "publication_date": "2026-09-18",
-   "year": 2026,
-   "type": "article",
-   "journal": "European Radiology Experimental",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Yilong Huang",
-   "last_author": "Bo He",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7213544650",
    "doi": "https://doi.org/10.1016/j.radonc.2026.111785",
    "title": "Enabling gantry-less radiotherapy through upright patient positioning: Current consensus and future direction",
@@ -2113,18 +2095,18 @@
    "leaders": {}
   },
   {
-   "id": "W7213342106",
-   "doi": "https://doi.org/10.1016/j.radonc.2026.111781",
-   "title": "Lessons learned from the multicentre QA program in SBRT for perihilar cholangiocarcinoma: benchmark-case results from the STRONG II trial",
-   "publication_date": "2026-09-15",
+   "id": "W7213554379",
+   "doi": "https://doi.org/10.1186/s41747-026-00802-2",
+   "title": "Automated three-dimensional radiomic body composition analysis enhances survival prediction in resectable non‑small cell lung cancer",
+   "publication_date": "2026-09-18",
    "year": 2026,
    "type": "article",
-   "journal": "Radiotherapy and Oncology",
+   "journal": "European Radiology Experimental",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 22,
-   "first_author": "Suus Y. van Loosbroek",
-   "last_author": "Alejandra Méndèz Romero",
+   "author_count": 14,
+   "first_author": "Yilong Huang",
+   "last_author": "Bo He",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -2154,6 +2136,24 @@
      "maastricht": true
     }
    }
+  },
+  {
+   "id": "W7213342106",
+   "doi": "https://doi.org/10.1016/j.radonc.2026.111781",
+   "title": "Lessons learned from the multicentre QA program in SBRT for perihilar cholangiocarcinoma: benchmark-case results from the STRONG II trial",
+   "publication_date": "2026-09-15",
+   "year": 2026,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 22,
+   "first_author": "Suus Y. van Loosbroek",
+   "last_author": "Alejandra Méndèz Romero",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W4415275415",
@@ -2262,24 +2262,6 @@
    "led_by": "Petros Kalendralis"
   },
   {
-   "id": "W7208718786",
-   "doi": "https://doi.org/10.1016/j.radonc.2026.111755",
-   "title": "From code to clinic: advancing source code availability in radiation oncology research",
-   "publication_date": "2026-09-04",
-   "year": 2026,
-   "type": "editorial",
-   "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 5,
-   "first_author": "Wouter van Elmpt",
-   "last_author": "Steffen Löck",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7208751802",
    "doi": "https://doi.org/10.1016/j.radonc.2026.111748",
    "title": "Position paper: how to treat more patients per professional without sacrificing job satisfaction and treatment quality",
@@ -2292,6 +2274,24 @@
    "author_count": 6,
    "first_author": "Tomas M. Janssen",
    "last_author": "Steven Petit",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7208718786",
+   "doi": "https://doi.org/10.1016/j.radonc.2026.111755",
+   "title": "From code to clinic: advancing source code availability in radiation oncology research",
+   "publication_date": "2026-09-04",
+   "year": 2026,
+   "type": "editorial",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 5,
+   "first_author": "Wouter van Elmpt",
+   "last_author": "Steffen Löck",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -2316,6 +2316,24 @@
    "leaders": {}
   },
   {
+   "id": "W7214109594",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-117842",
+   "title": "SCOPES-II: short course of preoperative radiotherapy in head and neck, trunk and extremity soft tissue sarcomas – study protocol for a second randomised phase II clinical trial",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "BMJ Open",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 17,
+   "first_author": "Geraldien Florine Foppele",
+   "last_author": "Lisette M. Wiltink",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7221356252",
    "doi": "https://doi.org/10.1016/j.phro.2026.101109",
    "title": "ESTRO-EPTN guidelines for independent dose calculation and log file-based patient-specific quality assurance in scanned particle therapy",
@@ -2328,6 +2346,98 @@
    "author_count": 32,
    "first_author": "Loïc Grevillot",
    "last_author": "Marie Vidal",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7213265062",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101910",
+   "title": "ENHANCING RADIOBIOLOGICAL DAMAGE PREDICTION AND UNDERSTANDING: A NANO AND MICRODOSIMETRY-INFORMED AI MODEL WITH ATTENTION MECHANISM",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 7,
+   "first_author": "Giulio Bordieri",
+   "last_author": "Francesco Cordoni",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7213286782",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101677",
+   "title": "PROTON THERAPY DURING PREGNANCY – EXPERIMENTAL EVALUATION OF PREGDOS, AN OPEN-SOURCE MONTE CARLO TOOL FOR FETAL DOSE ASSESSMENT FROM CLINICAL PLANS",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 8,
+   "first_author": "Marijke De Saint‐Hubert",
+   "last_author": "Niels Bassler",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7213332266",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101361",
+   "title": "CLINICAL EVALUATION OF SYNTHETIC CTS AS AN ALTERNATIVE TO REPEATED CT IMAGING IN PROTON BREAST CANCER TREATMENTS",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 10,
+   "first_author": "Gloria Vilches‐Freixas",
+   "last_author": "Liesbeth Jorinne Boersma",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Liesbeth Jorinne Boersma"
+  },
+  {
+   "id": "W7213337985",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101678",
+   "title": "MACHINE LEARNING-BASED BEAM DELIVERY TIME MODEL FOR MEVION S250I WITH HYPERSCAN TECHNOLOGY",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 4,
+   "first_author": "Giorgio Cartechini",
+   "last_author": "Ilaria Rinaldi",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Ilaria Rinaldi"
+  },
+  {
+   "id": "W7213343043",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101665",
+   "title": "STATUS AND PRACTICE OF PROTON THERAPY FOR PREGNANT PATIENTS IN EUROPE",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Gloria Vilches‐Freixas",
+   "last_author": "Liliana Stolarczyk",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -2352,6 +2462,25 @@
    "leaders": {}
   },
   {
+   "id": "W7213365774",
+   "doi": "https://doi.org/10.1016/j.ijpt.2026.101775",
+   "title": "EVALUATING VOLUMETRIC REPAINTING IN LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED WITH PROTON THERAPY: IS IT WORTH THE EXTRA TIME?",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 15,
+   "first_author": "Giorgio Cartechini",
+   "last_author": "Mirko Unipan",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Mirko Unipan"
+  },
+  {
    "id": "W7213367979",
    "doi": "https://doi.org/10.1016/j.ijpt.2026.101870",
    "title": "CLINICAL IMPACT OF ADAPTIVE PROTON THERAPY IN ESOPHAGEAL CANCER: IMPROVEMENTS IN TARGET ROBUSTNESS AND CARDIAC SPARING",
@@ -2369,6 +2498,44 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Richard A. M. Canters"
+  },
+  {
+   "id": "W7213468931",
+   "doi": "https://doi.org/10.1016/j.phro.2026.101085",
+   "title": "Interplay effect evaluation on lung and esophageal cancer patients treated with compact proton system in free breathing",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Physics and Imaging in Radiation Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 17,
+   "first_author": "Giorgio Cartechini",
+   "last_author": "Ilaria Rinaldi",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Ilaria Rinaldi"
+  },
+  {
+   "id": "W7214307268",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.1628",
+   "title": "Quantitative and Qualitative Evaluation of Advanced Cone-Beam CT Imaging In Lung, Breast, and Head-and-Neck Cancer Patients",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 5,
+   "first_author": "N. Coorens",
+   "last_author": "Wouter van Elmpt",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Wouter van Elmpt"
   },
   {
    "id": "W7214347944",
@@ -2414,6 +2581,24 @@
    }
   },
   {
+   "id": "W7214377005",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.553",
+   "title": "Practice Variation In IMPT Treatment Planning in Oropharyngeal Cancer: Dose Differences and Expected Impact on Toxicity Outcome",
+   "publication_date": "2026-09-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 20,
+   "first_author": "J.A. Langendijk",
+   "last_author": "Antony Lomax",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7219690677",
    "doi": "https://doi.org/10.1016/j.phro.2026.101104",
    "title": "Trigger-based adaptive proton therapy and changes in target coverage and cardiac dose in esophageal cancer",
@@ -2433,63 +2618,6 @@
    "led_by": "Richard A. M. Canters"
   },
   {
-   "id": "W7213468931",
-   "doi": "https://doi.org/10.1016/j.phro.2026.101085",
-   "title": "Interplay effect evaluation on lung and esophageal cancer patients treated with compact proton system in free breathing",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 17,
-   "first_author": "Giorgio Cartechini",
-   "last_author": "Ilaria Rinaldi",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Ilaria Rinaldi"
-  },
-  {
-   "id": "W7213365774",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101775",
-   "title": "EVALUATING VOLUMETRIC REPAINTING IN LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED WITH PROTON THERAPY: IS IT WORTH THE EXTRA TIME?",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 15,
-   "first_author": "Giorgio Cartechini",
-   "last_author": "Mirko Unipan",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Mirko Unipan"
-  },
-  {
-   "id": "W7213332266",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101361",
-   "title": "CLINICAL EVALUATION OF SYNTHETIC CTS AS AN ALTERNATIVE TO REPEATED CT IMAGING IN PROTON BREAST CANCER TREATMENTS",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 10,
-   "first_author": "Gloria Vilches‐Freixas",
-   "last_author": "Liesbeth Jorinne Boersma",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Liesbeth Jorinne Boersma"
-  },
-  {
    "id": "W7221150350",
    "doi": "https://doi.org/10.1016/j.phro.2026.101106",
    "title": "Evidence-based design of a patient-specific quality assurance program through retrospective analysis of pretreatment and in vivo results",
@@ -2507,80 +2635,6 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Sebastiaan M. J. J. G. Nijsten"
-  },
-  {
-   "id": "W7214307268",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.1628",
-   "title": "Quantitative and Qualitative Evaluation of Advanced Cone-Beam CT Imaging In Lung, Breast, and Head-and-Neck Cancer Patients",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 5,
-   "first_author": "N. Coorens",
-   "last_author": "Wouter van Elmpt",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Wouter van Elmpt"
-  },
-  {
-   "id": "W7213337985",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101678",
-   "title": "MACHINE LEARNING-BASED BEAM DELIVERY TIME MODEL FOR MEVION S250I WITH HYPERSCAN TECHNOLOGY",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 4,
-   "first_author": "Giorgio Cartechini",
-   "last_author": "Ilaria Rinaldi",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Ilaria Rinaldi"
-  },
-  {
-   "id": "W7213265062",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101910",
-   "title": "ENHANCING RADIOBIOLOGICAL DAMAGE PREDICTION AND UNDERSTANDING: A NANO AND MICRODOSIMETRY-INFORMED AI MODEL WITH ATTENTION MECHANISM",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 7,
-   "first_author": "Giulio Bordieri",
-   "last_author": "Francesco Cordoni",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7213343043",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101665",
-   "title": "STATUS AND PRACTICE OF PROTON THERAPY FOR PREGNANT PATIENTS IN EUROPE",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Gloria Vilches‐Freixas",
-   "last_author": "Liliana Stolarczyk",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W7213285668",
@@ -2606,24 +2660,6 @@
      "maastricht": true
     }
    }
-  },
-  {
-   "id": "W7213286782",
-   "doi": "https://doi.org/10.1016/j.ijpt.2026.101677",
-   "title": "PROTON THERAPY DURING PREGNANCY – EXPERIMENTAL EVALUATION OF PREGDOS, AN OPEN-SOURCE MONTE CARLO TOOL FOR FETAL DOSE ASSESSMENT FROM CLINICAL PLANS",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 8,
-   "first_author": "Marijke De Saint‐Hubert",
-   "last_author": "Niels Bassler",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W7214287503",
@@ -2656,42 +2692,6 @@
    "author_count": 15,
    "first_author": "J. Zeng",
    "last_author": "Raymond H. Mak",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7214377005",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.553",
-   "title": "Practice Variation In IMPT Treatment Planning in Oropharyngeal Cancer: Dose Differences and Expected Impact on Toxicity Outcome",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 20,
-   "first_author": "J.A. Langendijk",
-   "last_author": "Antony Lomax",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7214109594",
-   "doi": "https://doi.org/10.1136/bmjopen-2026-117842",
-   "title": "SCOPES-II: short course of preoperative radiotherapy in head and neck, trunk and extremity soft tissue sarcomas – study protocol for a second randomised phase II clinical trial",
-   "publication_date": "2026-09-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "BMJ Open",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 17,
-   "first_author": "Geraldien Florine Foppele",
-   "last_author": "Lisette M. Wiltink",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -3111,6 +3111,24 @@
    "leaders": {}
   },
   {
+   "id": "W7161403592",
+   "doi": null,
+   "title": "Dose Reduction of Preoperative Radiotherapy in Myxoid Liposarcoma: The Phase 2 DOREMY Nonrandomized Clinical Trial.",
+   "publication_date": "2026-08-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "PubMed",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 14,
+   "first_author": "Jules Lansu",
+   "last_author": "Rick L. Haas",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7172524431",
    "doi": "https://doi.org/10.1016/j.ijrobp.2026.07.048",
    "title": "Real-World Data on Once or Twice-Daily Radiation Therapy and the Effect of Age in Patients With Limited-Stage Small-Cell Lung Cancer",
@@ -3152,24 +3170,6 @@
      "maastricht": true
     }
    }
-  },
-  {
-   "id": "W7161403592",
-   "doi": null,
-   "title": "Dose Reduction of Preoperative Radiotherapy in Myxoid Liposarcoma: The Phase 2 DOREMY Nonrandomized Clinical Trial.",
-   "publication_date": "2026-08-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "PubMed",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 14,
-   "first_author": "Jules Lansu",
-   "last_author": "Rick L. Haas",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W7171768288",
@@ -3319,6 +3319,26 @@
    "leaders": {}
   },
   {
+   "id": "W7167832811",
+   "doi": "https://doi.org/10.1016/j.ejca.2026.116933",
+   "title": "Prognostic host phenotypes based on body composition and systemic inflammation predict survival in patients with resected pancreatic and periampullary cancer",
+   "publication_date": "2026-07-09",
+   "year": 2026,
+   "type": "article",
+   "journal": "European Journal of Cancer",
+   "cited_by_count": 3,
+   "is_oa": true,
+   "author_count": 34,
+   "first_author": "Nicole D Hildebrand",
+   "last_author": "Steven W.M. Olde Damink",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {}
+  },
+  {
    "id": "W7167817818",
    "doi": "https://doi.org/10.1186/s12913-026-15021-z",
    "title": "Clinical impact of medication reconciliation on physicians’ treatment policies at outpatient clinics: a cross-sectional study",
@@ -3369,26 +3389,6 @@
    "led_by_division": "Clinical Research"
   },
   {
-   "id": "W7167832811",
-   "doi": "https://doi.org/10.1016/j.ejca.2026.116933",
-   "title": "Prognostic host phenotypes based on body composition and systemic inflammation predict survival in patients with resected pancreatic and periampullary cancer",
-   "publication_date": "2026-07-09",
-   "year": 2026,
-   "type": "article",
-   "journal": "European Journal of Cancer",
-   "cited_by_count": 3,
-   "is_oa": true,
-   "author_count": 34,
-   "first_author": "Nicole D Hildebrand",
-   "last_author": "Steven W.M. Olde Damink",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {}
-  },
-  {
    "id": "W7167077313",
    "doi": "https://doi.org/10.1016/j.ctro.2026.101219",
    "title": "Early and late CTCAE and patient-reported outcomes following prostate radiotherapy in the REQUITE cohort",
@@ -3432,6 +3432,33 @@
    "leaders": {}
   },
   {
+   "id": "W7170072264",
+   "doi": "https://doi.org/10.21037/tlcr-2026-1-0017",
+   "title": "Intratumor immune heterogeneity across simulated core biopsy sizes in non-small cell lung cancer: an exploratory study",
+   "publication_date": "2026-07-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Translational Lung Cancer Research",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Shaowen Lyu",
+   "last_author": "Dirk De Ruysscher",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "Dirk De Ruysscher",
+   "led_by_division": "Clinical Research"
+  },
+  {
    "id": "W7171780590",
    "doi": "https://doi.org/10.1016/j.jtho.2026.104111",
    "title": "Bridging Evidence and Practice: International Multidisciplinary Consensus on Non-Metastatic NSCLC",
@@ -3444,6 +3471,31 @@
    "author_count": 90,
    "first_author": "May‐Lucie Meyer",
    "last_author": "Federico Cappuzzo",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W7171858675",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.3067",
+   "title": "Project Optimus for Radiation Therapy–Drug Combinations: Moving Beyond the Maximum Tolerated Dose",
+   "publication_date": "2026-07-01",
+   "year": 2026,
+   "type": "review",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 2,
+   "is_oa": false,
+   "author_count": 25,
+   "first_author": "Alastair Greystoke",
+   "last_author": "Corinne Faivre Finn",
    "last_author_home": false,
    "maastro": true,
    "divisions": [
@@ -3525,58 +3577,6 @@
    "led_by": "Catharina M.L. Zegers"
   },
   {
-   "id": "W7170072264",
-   "doi": "https://doi.org/10.21037/tlcr-2026-1-0017",
-   "title": "Intratumor immune heterogeneity across simulated core biopsy sizes in non-small cell lung cancer: an exploratory study",
-   "publication_date": "2026-07-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Translational Lung Cancer Research",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 12,
-   "first_author": "Shaowen Lyu",
-   "last_author": "Dirk De Ruysscher",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "last",
-     "maastricht": true
-    }
-   },
-   "led_by": "Dirk De Ruysscher",
-   "led_by_division": "Clinical Research"
-  },
-  {
-   "id": "W7171858675",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.3067",
-   "title": "Project Optimus for Radiation Therapy–Drug Combinations: Moving Beyond the Maximum Tolerated Dose",
-   "publication_date": "2026-07-01",
-   "year": 2026,
-   "type": "review",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 2,
-   "is_oa": false,
-   "author_count": 25,
-   "first_author": "Alastair Greystoke",
-   "last_author": "Corinne Faivre Finn",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
    "id": "W7167702846",
    "doi": "https://doi.org/10.1016/j.euo.2026.05.014",
    "title": "MRI-based Response Assessment of Neoadjuvant Systemic Immunotherapy in Muscle-invasive Bladder Cancer: An Analysis of Inter-radiologist Variability and Diagnostic Accuracy in three Prospective Clinical Trials",
@@ -3602,6 +3602,25 @@
    }
   },
   {
+   "id": "W7166532960",
+   "doi": "https://doi.org/10.1016/s1470-2045(26)00216-0",
+   "title": "Tailoring radiotherapy in cT1–2N1 breast cancer to nodal response on primary chemotherapy (RAPCHEM: BOOG 2010-03): 10-year follow-up results of a Dutch, prospective, registry study",
+   "publication_date": "2026-06-29",
+   "year": 2026,
+   "type": "article",
+   "journal": "The Lancet Oncology",
+   "cited_by_count": 2,
+   "is_oa": false,
+   "author_count": 16,
+   "first_author": "Annefleur J W Mauritz",
+   "last_author": "Liesbeth Jorinne Boersma",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Liesbeth Jorinne Boersma"
+  },
+  {
    "id": "W7167038328",
    "doi": "https://doi.org/10.3233/shti260947",
    "title": "Validation of Deep-Learning Models for Autosegmentation of Brain Metastases",
@@ -3621,25 +3640,6 @@
    ],
    "leaders": {},
    "led_by": "Petros Kalendralis"
-  },
-  {
-   "id": "W7166532960",
-   "doi": "https://doi.org/10.1016/s1470-2045(26)00216-0",
-   "title": "Tailoring radiotherapy in cT1–2N1 breast cancer to nodal response on primary chemotherapy (RAPCHEM: BOOG 2010-03): 10-year follow-up results of a Dutch, prospective, registry study",
-   "publication_date": "2026-06-29",
-   "year": 2026,
-   "type": "article",
-   "journal": "The Lancet Oncology",
-   "cited_by_count": 2,
-   "is_oa": false,
-   "author_count": 16,
-   "first_author": "Annefleur J W Mauritz",
-   "last_author": "Liesbeth Jorinne Boersma",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W7166548404",
@@ -3926,6 +3926,24 @@
    "leaders": {}
   },
   {
+   "id": "W7163684480",
+   "doi": "https://doi.org/10.1016/j.breast.2026.104832",
+   "title": "Pathological complete response and postmastectomy radiation therapy after primary systemic therapy: results from the ReSTORE study",
+   "publication_date": "2026-06-05",
+   "year": 2026,
+   "type": "article",
+   "journal": "The Breast",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Liat Mizrahi",
+   "last_author": "Orit Kaidar‐Person",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7163696873",
    "doi": "https://doi.org/10.1111/isj.70049",
    "title": "Strengthening IT Performance in Healthcare Through Digital Transformation: A Case Study",
@@ -3956,24 +3974,6 @@
    },
    "led_by": "André Dekker",
    "led_by_division": "Clinical Data Science"
-  },
-  {
-   "id": "W7163684480",
-   "doi": "https://doi.org/10.1016/j.breast.2026.104832",
-   "title": "Pathological complete response and postmastectomy radiation therapy after primary systemic therapy: results from the ReSTORE study",
-   "publication_date": "2026-06-05",
-   "year": 2026,
-   "type": "article",
-   "journal": "The Breast",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 12,
-   "first_author": "Liat Mizrahi",
-   "last_author": "Orit Kaidar‐Person",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W7163393172",
@@ -4020,24 +4020,6 @@
    "led_by": "Rianne Fijten"
   },
   {
-   "id": "W7166882842",
-   "doi": "https://doi.org/10.1136/bmjoq-2026-qsho.228",
-   "title": "228 Humans and automation: a powerful collaboration or risky tension? Implementing an automated plan check in a high-volume radiotherapy department: adoption, integration, and impact",
-   "publication_date": "2026-06-01",
-   "year": 2026,
-   "type": "conference-paper",
-   "journal": null,
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 18,
-   "first_author": "Steffie Schouenberg",
-   "last_author": "Marta Bogowicz",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7164735127",
    "doi": "https://doi.org/10.1016/j.bjoms.2026.03.019",
    "title": "Textbook Outcome follow up: bridging short-term success and long-term outcomes in head and neck cancer",
@@ -4051,6 +4033,24 @@
    "first_author": "Dominique V.C. de Jel",
    "last_author": "Ludi E. Smeele",
    "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7166882842",
+   "doi": "https://doi.org/10.1136/bmjoq-2026-qsho.228",
+   "title": "228 Humans and automation: a powerful collaboration or risky tension? Implementing an automated plan check in a high-volume radiotherapy department: adoption, integration, and impact",
+   "publication_date": "2026-06-01",
+   "year": 2026,
+   "type": "conference-paper",
+   "journal": null,
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 18,
+   "first_author": "Steffie Schouenberg",
+   "last_author": "Marta Bogowicz",
+   "last_author_home": true,
    "maastro": true,
    "divisions": [],
    "leaders": {}
@@ -4659,24 +4659,6 @@
    "leaders": {}
   },
   {
-   "id": "W7160119945",
-   "doi": "https://doi.org/10.1016/j.ejca.2026.116769",
-   "title": "Evolving treatment strategies and the impact of centralization on outcomes in thymic epithelial tumors: A nationwide population-based study from the Netherlands",
-   "publication_date": "2026-04-30",
-   "year": 2026,
-   "type": "article",
-   "journal": "European Journal of Cancer",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 13,
-   "first_author": "Marlou M. Dimmers",
-   "last_author": "Daphne W. Dumoulin",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7160090049",
    "doi": "https://doi.org/10.1016/j.ejca.2026.116774",
    "title": "Prognostic value for overall survival of the EORTC QLQ-C30 Summary Score: An analysis of 5 closed EORTC trials",
@@ -4689,6 +4671,24 @@
    "author_count": 21,
    "first_author": "Josien C C Scheepens",
    "last_author": "Johannes Maria Giesinger",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7160119945",
+   "doi": "https://doi.org/10.1016/j.ejca.2026.116769",
+   "title": "Evolving treatment strategies and the impact of centralization on outcomes in thymic epithelial tumors: A nationwide population-based study from the Netherlands",
+   "publication_date": "2026-04-30",
+   "year": 2026,
+   "type": "article",
+   "journal": "European Journal of Cancer",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 13,
+   "first_author": "Marlou M. Dimmers",
+   "last_author": "Daphne W. Dumoulin",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -4874,7 +4874,7 @@
    "year": 2026,
    "type": "preprint",
    "journal": "arXiv",
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "is_oa": true,
    "author_count": 84,
    "first_author": "Asbjørn Munk",
@@ -5785,27 +5785,6 @@
    "led_by_division": "Clinical Data Science"
   },
   {
-   "id": "W7134113797",
-   "doi": "https://doi.org/10.1016/j.pecinn.2026.100468",
-   "title": "In their own words: A qualitative study of patient narratives on daily life after breast cancer radiotherapy",
-   "publication_date": "2026-03-07",
-   "year": 2026,
-   "type": "article",
-   "journal": "PEC Innovation",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 8,
-   "first_author": "Madeline Therrien",
-   "last_author": "Liesbeth Jorinne Boersma",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {},
-   "led_by": "Liesbeth Jorinne Boersma"
-  },
-  {
    "id": "W7134177334",
    "doi": "https://doi.org/10.64898/2026.03.04.709701",
    "title": "Longitudinal tumor ecosystem mapping defines glioblastoma treatment trajectories",
@@ -5829,6 +5808,27 @@
      "maastricht": true
     }
    }
+  },
+  {
+   "id": "W7134113797",
+   "doi": "https://doi.org/10.1016/j.pecinn.2026.100468",
+   "title": "In their own words: A qualitative study of patient narratives on daily life after breast cancer radiotherapy",
+   "publication_date": "2026-03-07",
+   "year": 2026,
+   "type": "article",
+   "journal": "PEC Innovation",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 8,
+   "first_author": "Madeline Therrien",
+   "last_author": "Liesbeth Jorinne Boersma",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {},
+   "led_by": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W7133841230",
@@ -5910,6 +5910,24 @@
    "leaders": {}
   },
   {
+   "id": "W7141483836",
+   "doi": "https://doi.org/10.1016/j.ejca.2026.116304",
+   "title": "The relevance of a boost in the current era of systemic therapy after breast-conserving surgery and radiotherapy",
+   "publication_date": "2026-03-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "European Journal of Cancer",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 8,
+   "first_author": "Eline E. F. Verreck",
+   "last_author": "Femke E. Froklage",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7141525040",
    "doi": "https://doi.org/10.1016/j.ejca.2026.116300",
    "title": "Long term results of Radiation therapy de-escalation in cT1-2N1 breast cancer After Primary CHEMotherapy (RAPCHEM: BOOG 2010-03): 10-year follow-up results of a Dutch, prospective, registry study",
@@ -5947,24 +5965,6 @@
    "leaders": {}
   },
   {
-   "id": "W7141483836",
-   "doi": "https://doi.org/10.1016/j.ejca.2026.116304",
-   "title": "The relevance of a boost in the current era of systemic therapy after breast-conserving surgery and radiotherapy",
-   "publication_date": "2026-03-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "European Journal of Cancer",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 8,
-   "first_author": "Eline E. F. Verreck",
-   "last_author": "Femke E. Froklage",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7140998880",
    "doi": "https://doi.org/10.1016/j.ejca.2026.116346",
    "title": "Optimising Contrast-Enhanced Mammography protocols to predict pathological (complete) response after neoadjuvant chemotherapy in breast cancer",
@@ -5990,7 +5990,7 @@
    "year": 2026,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "is_oa": true,
    "author_count": 16,
    "first_author": "Antonio Angrisani",
@@ -6078,18 +6078,18 @@
    }
   },
   {
-   "id": "W7131658556",
-   "doi": "https://doi.org/10.1016/j.esmoop.2026.106076",
-   "title": "ESMO-ESTRO consensus statements on the safety of combining radiotherapy with EGFR, ALK, or BRAF/MEK inhibitors",
+   "id": "W7131620467",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.02.238",
+   "title": "Pretreatment Risk Model for Radiation-Induced Lymphopenia Is Associated With Adjuvant Durvalumab Efficacy in Patients With Unresectable Stage III NSCLC",
    "publication_date": "2026-02-26",
    "year": 2026,
    "type": "article",
-   "journal": "ESMO Open",
-   "cited_by_count": 6,
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 11,
    "is_oa": true,
-   "author_count": 31,
-   "first_author": "Evert S.M. van Aken",
-   "last_author": "Arsela Prelaj",
+   "author_count": 14,
+   "first_author": "Peter S.N. van Rossum",
+   "last_author": "Steven Hsesheng Lin",
    "last_author_home": false,
    "maastro": true,
    "divisions": [
@@ -6103,18 +6103,18 @@
    }
   },
   {
-   "id": "W7131620467",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2026.02.238",
-   "title": "Pretreatment Risk Model for Radiation-Induced Lymphopenia Is Associated With Adjuvant Durvalumab Efficacy in Patients With Unresectable Stage III NSCLC",
+   "id": "W7131658556",
+   "doi": "https://doi.org/10.1016/j.esmoop.2026.106076",
+   "title": "ESMO-ESTRO consensus statements on the safety of combining radiotherapy with EGFR, ALK, or BRAF/MEK inhibitors",
    "publication_date": "2026-02-26",
    "year": 2026,
    "type": "article",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 11,
+   "journal": "ESMO Open",
+   "cited_by_count": 7,
    "is_oa": true,
-   "author_count": 14,
-   "first_author": "Peter S.N. van Rossum",
-   "last_author": "Steven Hsesheng Lin",
+   "author_count": 31,
+   "first_author": "Evert S.M. van Aken",
+   "last_author": "Arsela Prelaj",
    "last_author_home": false,
    "maastro": true,
    "divisions": [
@@ -6276,7 +6276,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 53,
    "first_author": "KS. Saini",
@@ -6292,6 +6292,24 @@
      "maastricht": true
     }
    }
+  },
+  {
+   "id": "W7129686455",
+   "doi": "https://doi.org/10.1158/1557-3265.sabcs25-gs2-11",
+   "title": "Abstract GS2-11: Omission of sentinel lymph node biopsy in clinically T1-2 node-negative breast cancer patients treated with breast-conserving therapy: results of the Dutch BOOG 2013-08 randomized controlled trial after a median follow-up of 5 years",
+   "publication_date": "2026-02-17",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "Clinical Cancer Research",
+   "cited_by_count": 18,
+   "is_oa": false,
+   "author_count": 43,
+   "first_author": "Robert‐Jan Schipper",
+   "last_author": "BOOG 2013-08 Study Group",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W7129065760",
@@ -6364,24 +6382,6 @@
    "led_by": "Liesbeth Jorinne Boersma"
   },
   {
-   "id": "W7128441089",
-   "doi": "https://doi.org/10.1371/journal.pone.0342337",
-   "title": "Study protocol for a multicenter phase II prospective externally controlled non-inferiority trial of hypofractionated re-irradiation in patients with recurrent high-grade glioma (RISinG)",
-   "publication_date": "2026-02-09",
-   "year": 2026,
-   "type": "article",
-   "journal": "PLoS ONE",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 19,
-   "first_author": "A. M. de Jong",
-   "last_author": "Joost J.C. Verhoeff",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7128421104",
    "doi": "https://doi.org/10.64898/2026.02.06.26345335",
    "title": "Deep Learning-Based Screening for POLE mutations on Histopathology Slides in Endometrial Cancer",
@@ -6394,6 +6394,24 @@
    "author_count": 31,
    "first_author": "Nikki van den Berg",
    "last_author": "Tjalling Bosse",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7128441089",
+   "doi": "https://doi.org/10.1371/journal.pone.0342337",
+   "title": "Study protocol for a multicenter phase II prospective externally controlled non-inferiority trial of hypofractionated re-irradiation in patients with recurrent high-grade glioma (RISinG)",
+   "publication_date": "2026-02-09",
+   "year": 2026,
+   "type": "article",
+   "journal": "PLoS ONE",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 19,
+   "first_author": "A. M. de Jong",
+   "last_author": "Joost J.C. Verhoeff",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -6572,42 +6590,6 @@
    }
   },
   {
-   "id": "W7129750947",
-   "doi": "https://doi.org/10.1016/j.ijgc.2025.104438",
-   "title": "Prognostic role of LVSI quantification assessed prospectively; results from the PORTEC-4a trial",
-   "publication_date": "2026-02-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "International Journal of Gynecological Cancer",
-   "cited_by_count": 1,
-   "is_oa": false,
-   "author_count": 20,
-   "first_author": "Anne Sophie V M van den Heerik",
-   "last_author": "Tjalling Bosse",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W7129604516",
-   "doi": "https://doi.org/10.1016/j.ijgc.2025.102890",
-   "title": "No prognostic role for FIGO grading in mismatch repair deficient endometrial carcinomas",
-   "publication_date": "2026-02-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "International Journal of Gynecological Cancer",
-   "cited_by_count": 1,
-   "is_oa": false,
-   "author_count": 20,
-   "first_author": "Famke C. Wakkerman",
-   "last_author": "Tjalling Bosse",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7129300163",
    "doi": "https://doi.org/10.1016/j.ijgc.2025.104436",
    "title": "POLARIX: POLE-mutation analysis by rapid image-based screening in endometrial cancer",
@@ -6638,6 +6620,42 @@
    "author_count": 5,
    "first_author": "Mélanie Machiels",
    "last_author": "Philip M. Poortmans",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7129604516",
+   "doi": "https://doi.org/10.1016/j.ijgc.2025.102890",
+   "title": "No prognostic role for FIGO grading in mismatch repair deficient endometrial carcinomas",
+   "publication_date": "2026-02-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "International Journal of Gynecological Cancer",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 20,
+   "first_author": "Famke C. Wakkerman",
+   "last_author": "Tjalling Bosse",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7129750947",
+   "doi": "https://doi.org/10.1016/j.ijgc.2025.104438",
+   "title": "Prognostic role of LVSI quantification assessed prospectively; results from the PORTEC-4a trial",
+   "publication_date": "2026-02-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "International Journal of Gynecological Cancer",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 20,
+   "first_author": "Anne Sophie V M van den Heerik",
+   "last_author": "Tjalling Bosse",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -6712,7 +6730,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 47,
+   "cited_by_count": 48,
    "is_oa": true,
    "author_count": 33,
    "first_author": "ESGAR Rectal Imaging Guideline Group",
@@ -6857,6 +6875,24 @@
    }
   },
   {
+   "id": "W7119482320",
+   "doi": "https://doi.org/10.4251/wjgo.v18.i1.113440",
+   "title": "Efficacy and safety of immune checkpoint inhibitors plus chemotherapy in esophageal cancer patients with liver metastases",
+   "publication_date": "2026-01-15",
+   "year": 2026,
+   "type": "article",
+   "journal": "World Journal of Gastrointestinal Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 10,
+   "first_author": "En-Hui Dai",
+   "last_author": "Wei Feng",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7124239660",
    "doi": "https://doi.org/10.5281/zenodo.18259274",
    "title": "Open Science Community Maastricht Master Plan",
@@ -6876,24 +6912,6 @@
    ],
    "leaders": {},
    "led_by": "Rianne Fijten"
-  },
-  {
-   "id": "W7119482320",
-   "doi": "https://doi.org/10.4251/wjgo.v18.i1.113440",
-   "title": "Efficacy and safety of immune checkpoint inhibitors plus chemotherapy in esophageal cancer patients with liver metastases",
-   "publication_date": "2026-01-15",
-   "year": 2026,
-   "type": "article",
-   "journal": "World Journal of Gastrointestinal Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 10,
-   "first_author": "En-Hui Dai",
-   "last_author": "Wei Feng",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W7123926908",
@@ -7119,6 +7137,49 @@
    "led_by": "Aiara Lobo Gomes"
   },
   {
+   "id": "W7125369829",
+   "doi": "https://doi.org/10.1136/bmjopen-2025-112705",
+   "title": "Decisional needs among patients and physicians in the treatment of chronic myeloid leukaemia: a qualitative analysis in the Netherlands",
+   "publication_date": "2026-01-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "BMJ Open",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 9,
+   "first_author": "Simone M.B. Mingels",
+   "last_author": "Corien C G Kromkamp",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W7135036030",
+   "doi": "https://doi.org/10.2139/ssrn.6309138",
+   "title": "Expert trained AI-models as a paradigm shift for disseminating radiotherapy contouring guidelines: The EPTN consensus atlas for CT- and MR-based neuro-oncology contouring",
+   "publication_date": "2026-01-01",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "SSRN Electronic Journal",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 13,
+   "first_author": "Ana María Barragán Montero",
+   "last_author": "Catharina M.L. Zegers",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W7131264997",
    "doi": "https://doi.org/10.1093/bjrai/ubaf021",
    "title": "Independent validation of the Mosamatic deep learning automated skeletal muscle and adipose tissue segmentation tool in an external Chinese cancer patient cohort",
@@ -7211,49 +7272,6 @@
    "leaders": {}
   },
   {
-   "id": "W7125369829",
-   "doi": "https://doi.org/10.1136/bmjopen-2025-112705",
-   "title": "Decisional needs among patients and physicians in the treatment of chronic myeloid leukaemia: a qualitative analysis in the Netherlands",
-   "publication_date": "2026-01-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "BMJ Open",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 9,
-   "first_author": "Simone M.B. Mingels",
-   "last_author": "Corien C G Kromkamp",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
-   "id": "W7135036030",
-   "doi": "https://doi.org/10.2139/ssrn.6309138",
-   "title": "Expert trained AI-models as a paradigm shift for disseminating radiotherapy contouring guidelines: The EPTN consensus atlas for CT- and MR-based neuro-oncology contouring",
-   "publication_date": "2026-01-01",
-   "year": 2026,
-   "type": "preprint",
-   "journal": "SSRN Electronic Journal",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 13,
-   "first_author": "Ana María Barragán Montero",
-   "last_author": "Catharina M.L. Zegers",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7117708698",
    "doi": "https://doi.org/10.1016/j.compbiomed.2025.111438",
    "title": "Vulnerabilities of feature clustering in EIT radiomics",
@@ -7281,7 +7299,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 15,
+   "cited_by_count": 16,
    "is_oa": true,
    "author_count": 42,
    "first_author": "Francesco Fracchiolla",
@@ -7411,24 +7429,6 @@
    "leaders": {}
   },
   {
-   "id": "W7116849844",
-   "doi": "https://doi.org/10.1200/jco-24-02679",
-   "title": "Automated Lymph Node and Extranodal Extension Assessment Improves Risk Stratification in Oropharyngeal Carcinoma",
-   "publication_date": "2025-12-23",
-   "year": 2025,
-   "type": "article",
-   "journal": "Journal of Clinical Oncology",
-   "cited_by_count": 7,
-   "is_oa": true,
-   "author_count": 21,
-   "first_author": "Zezhong Ye",
-   "last_author": "Benjamin Harris Kann",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7116870583",
    "doi": "https://doi.org/10.1016/s1470-2045(25)00614-x",
    "title": "Concurrent and adjuvant temozolomide for 1p/19q non-co-deleted anaplastic glioma (CATNON; EORTC study 26053-22054): final and exploratory analyses of a randomised, open-label, phase 3 trial",
@@ -7442,6 +7442,24 @@
    "first_author": "Martin J. van den Bent",
    "last_author": "Brigitta G. Baumert",
    "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7116849844",
+   "doi": "https://doi.org/10.1200/jco-24-02679",
+   "title": "Automated Lymph Node and Extranodal Extension Assessment Improves Risk Stratification in Oropharyngeal Carcinoma",
+   "publication_date": "2025-12-23",
+   "year": 2025,
+   "type": "article",
+   "journal": "Journal of Clinical Oncology",
+   "cited_by_count": 7,
+   "is_oa": true,
+   "author_count": 21,
+   "first_author": "Zezhong Ye",
+   "last_author": "Benjamin Harris Kann",
+   "last_author_home": false,
    "maastro": true,
    "divisions": [],
    "leaders": {}
@@ -7497,7 +7515,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 12,
+   "cited_by_count": 13,
    "is_oa": true,
    "author_count": 32,
    "first_author": "Evert S.M. van Aken",
@@ -7721,24 +7739,6 @@
    }
   },
   {
-   "id": "W4417298915",
-   "doi": "https://doi.org/10.1002/mp.70199",
-   "title": "Multi‐institutional survey of source modeling parameters for proton pencil beam scanning treatment planning system commissioning",
-   "publication_date": "2025-12-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Medical Physics",
-   "cited_by_count": 6,
-   "is_oa": false,
-   "author_count": 38,
-   "first_author": "Serdar Charyyev",
-   "last_author": "Xuanfeng Ding",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4417539109",
    "doi": "https://doi.org/10.1136/jitc-2025-013840",
    "title": "Interpretable multimodal radiopathomics model predicting pathological complete response to neoadjuvant chemoimmunotherapy in esophageal squamous cell carcinoma",
@@ -7768,6 +7768,24 @@
     }
    },
    "led_by": "Zhen Zhang"
+  },
+  {
+   "id": "W4417298915",
+   "doi": "https://doi.org/10.1002/mp.70199",
+   "title": "Multi‐institutional survey of source modeling parameters for proton pencil beam scanning treatment planning system commissioning",
+   "publication_date": "2025-12-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Medical Physics",
+   "cited_by_count": 6,
+   "is_oa": false,
+   "author_count": 38,
+   "first_author": "Serdar Charyyev",
+   "last_author": "Xuanfeng Ding",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W4417079160",
@@ -7831,7 +7849,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Health and Quality of Life Outcomes",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 40,
    "first_author": "Elke Rammant",
@@ -7892,11 +7910,29 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 32,
+   "cited_by_count": 33,
    "is_oa": true,
    "author_count": 16,
    "first_author": "Ane Lindegaard Appelt",
    "last_author": "Marija Popović",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4416591652",
+   "doi": "https://doi.org/10.1016/j.ijpt.2025.101084",
+   "title": "UPRIGHT PATIENT POSITIONING FOR RADIOTHERAPY: KEY INSIGHTS FROM THE ESTRO PHYSICS WORKSHOP 2024",
+   "publication_date": "2025-11-25",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 20,
+   "first_author": "Lennart Volz",
+   "last_author": "Ye Zhang",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -7958,37 +7994,18 @@
    "leaders": {}
   },
   {
-   "id": "W4416594072",
-   "doi": "https://doi.org/10.1016/j.ijpt.2025.100802",
-   "title": "IS THE INTERPLAY EFFECT ALWAYS IMPACTING THE TREATMENT OF LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED IN FREE-BREATHING WITH PROTONS?",
-   "publication_date": "2025-11-25",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 11,
-   "first_author": "Giorgio Cartechini",
-   "last_author": "Ilaria Rinaldi",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Ilaria Rinaldi"
-  },
-  {
-   "id": "W4416594109",
-   "doi": "https://doi.org/10.1016/j.ijpt.2025.100926",
-   "title": "TOWARDS A CONSENSUS ON MEASUREMENT-LESS PATIENT-SPECIFIC QA IN PROTON THERAPY",
+   "id": "W4416594007",
+   "doi": "https://doi.org/10.1016/j.ijpt.2025.100894",
+   "title": "FRED: A FAST AND ACCURATE MONTE-CARLO SIMULATION PLATFORM FOR PARTICLE THERAPY",
    "publication_date": "2025-11-25",
    "year": 2025,
    "type": "article",
    "journal": "International Journal of Particle Therapy",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 15,
-   "first_author": "Marie Vidal",
-   "last_author": "Sairos Safai",
+   "author_count": 12,
+   "first_author": "A. Schiavi",
+   "last_author": "V. Patera",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -8014,40 +8031,23 @@
    "led_by": "Sebastiaan M. J. J. G. Nijsten"
   },
   {
-   "id": "W4416594007",
-   "doi": "https://doi.org/10.1016/j.ijpt.2025.100894",
-   "title": "FRED: A FAST AND ACCURATE MONTE-CARLO SIMULATION PLATFORM FOR PARTICLE THERAPY",
-   "publication_date": "2025-11-25",
-   "year": 2025,
-   "type": "article",
-   "journal": "International Journal of Particle Therapy",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 12,
-   "first_author": "A. Schiavi",
-   "last_author": "V. Patera",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4416591652",
-   "doi": "https://doi.org/10.1016/j.ijpt.2025.101084",
-   "title": "UPRIGHT PATIENT POSITIONING FOR RADIOTHERAPY: KEY INSIGHTS FROM THE ESTRO PHYSICS WORKSHOP 2024",
+   "id": "W4416594072",
+   "doi": "https://doi.org/10.1016/j.ijpt.2025.100802",
+   "title": "IS THE INTERPLAY EFFECT ALWAYS IMPACTING THE TREATMENT OF LUNG AND ESOPHAGEAL CANCER PATIENTS TREATED IN FREE-BREATHING WITH PROTONS?",
    "publication_date": "2025-11-25",
    "year": 2025,
    "type": "conference-abstract",
    "journal": "International Journal of Particle Therapy",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 20,
-   "first_author": "Lennart Volz",
-   "last_author": "Ye Zhang",
-   "last_author_home": false,
+   "author_count": 11,
+   "first_author": "Giorgio Cartechini",
+   "last_author": "Ilaria Rinaldi",
+   "last_author_home": true,
    "maastro": true,
    "divisions": [],
-   "leaders": {}
+   "leaders": {},
+   "led_by": "Ilaria Rinaldi"
   },
   {
    "id": "W4416594074",
@@ -8062,6 +8062,24 @@
    "author_count": 20,
    "first_author": "Elena Fogazzi",
    "last_author": "Francesco Tommasino",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4416594109",
+   "doi": "https://doi.org/10.1016/j.ijpt.2025.100926",
+   "title": "TOWARDS A CONSENSUS ON MEASUREMENT-LESS PATIENT-SPECIFIC QA IN PROTON THERAPY",
+   "publication_date": "2025-11-25",
+   "year": 2025,
+   "type": "article",
+   "journal": "International Journal of Particle Therapy",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 15,
+   "first_author": "Marie Vidal",
+   "last_author": "Sairos Safai",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -8450,36 +8468,18 @@
    "leaders": {}
   },
   {
-   "id": "W4416139909",
-   "doi": "https://doi.org/10.1093/neuonc/noaf201.1524",
-   "title": "Patient Reported Outcome Measures and Quality of Life from a randomized clinical trial for hypofractionated versus normofractionated chemoradiation for glioblastoma",
+   "id": "W4416019062",
+   "doi": "https://doi.org/10.1016/j.ijgc.2025.102733",
+   "title": "TOXICITY, HEALTH-RELATED-QUALITY-OF-LIFE AND SEXUAL-HEALTH FOLLOWING MOLECULAR-BASED ADJUVANT TREATMENT IN THE INTERNATIONAL RANDOMISED PORTEC-4A TRIAL",
    "publication_date": "2025-11-01",
    "year": 2025,
-   "type": "conference-abstract",
-   "journal": "Neuro-Oncology",
+   "type": "article",
+   "journal": "International Journal of Gynecological Cancer",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 22,
-   "first_author": "Anouk de Jong",
-   "last_author": "Joost J.C. Verhoeff",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4416188097",
-   "doi": "https://doi.org/10.1016/s2666-1683(25)01566-6",
-   "title": "Reliability of PSMA-PET imaging and impact of prostate biopsy strategy – template versus targeted – in salvage HDR brachytherapy planning and oncological outcomes",
-   "publication_date": "2025-11-01",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "European Urology Open Science",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Iris E W G Laven",
-   "last_author": "Evert Jan Van Limbergen",
+   "author_count": 30,
+   "first_author": "Anne Sophie V M van den Heerik",
+   "last_author": "Nanda Horeweg",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -8504,18 +8504,54 @@
    "leaders": {}
   },
   {
-   "id": "W4416019062",
-   "doi": "https://doi.org/10.1016/j.ijgc.2025.102733",
-   "title": "TOXICITY, HEALTH-RELATED-QUALITY-OF-LIFE AND SEXUAL-HEALTH FOLLOWING MOLECULAR-BASED ADJUVANT TREATMENT IN THE INTERNATIONAL RANDOMISED PORTEC-4A TRIAL",
+   "id": "W4416139909",
+   "doi": "https://doi.org/10.1093/neuonc/noaf201.1524",
+   "title": "Patient Reported Outcome Measures and Quality of Life from a randomized clinical trial for hypofractionated versus normofractionated chemoradiation for glioblastoma",
    "publication_date": "2025-11-01",
    "year": 2025,
-   "type": "article",
-   "journal": "International Journal of Gynecological Cancer",
+   "type": "conference-abstract",
+   "journal": "Neuro-Oncology",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 30,
-   "first_author": "Anne Sophie V M van den Heerik",
-   "last_author": "Nanda Horeweg",
+   "author_count": 22,
+   "first_author": "Anouk de Jong",
+   "last_author": "Joost J.C. Verhoeff",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4416188121",
+   "doi": "https://doi.org/10.1016/s2666-1683(25)01572-1",
+   "title": "Salvage high-dose-rate brachytherapy for prostate cancer (SHARP study): Effect of pre-salvage template biopsies and fraction scheme on oncological and toxicity outcomes",
+   "publication_date": "2025-11-01",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "European Urology Open Science",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 15,
+   "first_author": "W. Martens",
+   "last_author": "Evert Jan Van Limbergen",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4416188097",
+   "doi": "https://doi.org/10.1016/s2666-1683(25)01566-6",
+   "title": "Reliability of PSMA-PET imaging and impact of prostate biopsy strategy – template versus targeted – in salvage HDR brachytherapy planning and oncological outcomes",
+   "publication_date": "2025-11-01",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "European Urology Open Science",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 14,
+   "first_author": "Iris E W G Laven",
+   "last_author": "Evert Jan Van Limbergen",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -8645,24 +8681,6 @@
    "leaders": {}
   },
   {
-   "id": "W4415596417",
-   "doi": "https://doi.org/10.1016/j.brachy.2025.09.008",
-   "title": "Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: A single institutional experience",
-   "publication_date": "2025-10-27",
-   "year": 2025,
-   "type": "article",
-   "journal": "Brachytherapy",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Henna Kärkkäinen",
-   "last_author": "Maarit A Anttila",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4415595861",
    "doi": "https://doi.org/10.1016/j.radonc.2025.111236",
    "title": "ESTRO recommendations on preoperative radiation therapy in breast cancer: current and future perspectives – Endorsed by ASTRO",
@@ -8675,6 +8693,24 @@
    "author_count": 24,
    "first_author": "Alice Zamagni",
    "last_author": "Philip M. Poortmans",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4415596417",
+   "doi": "https://doi.org/10.1016/j.brachy.2025.09.008",
+   "title": "Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: A single institutional experience",
+   "publication_date": "2025-10-27",
+   "year": 2025,
+   "type": "article",
+   "journal": "Brachytherapy",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Henna Kärkkäinen",
+   "last_author": "Maarit A Anttila",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -9051,24 +9087,6 @@
    "leaders": {}
   },
   {
-   "id": "W4414693977",
-   "doi": "https://doi.org/10.1016/j.phro.2025.100845",
-   "title": "A phantom study of internal target volume and mid-position accuracy in adaptive and conventional four-dimensional computed tomography across regular and irregular motion",
-   "publication_date": "2025-10-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 6,
-   "first_author": "Bart Kremers",
-   "last_author": "Rob H.N. Tijssen",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4416460775",
    "doi": "https://doi.org/10.1016/j.phro.2025.100863",
    "title": "A machine learning approach for radiation pneumonitis prediction in elderly esophageal cancer patients by integrating baseline computed tomography radiomics, dosiomics, and clinical characteristics",
@@ -9081,6 +9099,24 @@
    "author_count": 16,
    "first_author": "Zhunhao Zheng",
    "last_author": "Wencheng Zhang",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4414693977",
+   "doi": "https://doi.org/10.1016/j.phro.2025.100845",
+   "title": "A phantom study of internal target volume and mid-position accuracy in adaptive and conventional four-dimensional computed tomography across regular and irregular motion",
+   "publication_date": "2025-10-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Physics and Imaging in Radiation Oncology",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Bart Kremers",
+   "last_author": "Rob H.N. Tijssen",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -9189,7 +9225,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 36,
+   "cited_by_count": 37,
    "is_oa": true,
    "author_count": 28,
    "first_author": "Evert S.M. van Aken",
@@ -9462,6 +9498,60 @@
    "led_by": "Lizza E.L. Hendriks"
   },
   {
+   "id": "W4414035571",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
+   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "The Lancet Oncology",
+   "cited_by_count": 25,
+   "is_oa": true,
+   "author_count": 51,
+   "first_author": "Ling‐Long Tang",
+   "last_author": "Jun Ma",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4413939355",
+   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
+   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "The Lancet Oncology",
+   "cited_by_count": 22,
+   "is_oa": true,
+   "author_count": 51,
+   "first_author": "Ling‐Long Tang",
+   "last_author": "Jun Ma",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4414052128",
+   "doi": "https://doi.org/10.1016/j.esmorw.2025.100179",
+   "title": "Establishing standards: harmonising coding principles for a minimal cancer dataset in the OMOP Common Data Model",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "ESMO Real World Data and Digital Oncology",
+   "cited_by_count": 6,
+   "is_oa": true,
+   "author_count": 14,
+   "first_author": "Adil Ajmal",
+   "last_author": "Xosé M. Fernández",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4414617961",
    "doi": "https://doi.org/10.21037/med-25-34",
    "title": "Artificial intelligence for diagnosis and prognosis of thymic epithelial tumors: a systematic review",
@@ -9499,6 +9589,24 @@
    "author_count": 11,
    "first_author": "Daniel Y. Song",
    "last_author": "Z. Shawn",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4414557540",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2025.06.2522",
+   "title": "Breast Reconstruction and Radiotherapy: A Nationwide Cohort Study on Care Evaluation and Optimization (CONRAD study)",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 3,
+   "first_author": "Liesbeth Jorinne Boersma",
+   "last_author": "Jean Simons",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -9592,6 +9700,49 @@
    "led_by": "Stéphanie Peeters"
   },
   {
+   "id": "W4414570250",
+   "doi": "https://doi.org/10.21037/med-25-ab034",
+   "title": "Weakly supervised artificial intelligence-based subtyping of thymic epithelial tumors using H&E whole slide images",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "Mediastinum",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 7,
+   "first_author": "Anna Esteve",
+   "last_author": "Jan H. von der Thüsen",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W4414574754",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2025.06.1175",
+   "title": "Ultra-Hypofractionated Stereotactic Ablative Body Radiotherapy (SABR) for Primary Renal Cell Carcinoma: Pooled Outcomes from the FASTRACK and FASTRACK II Clinical Trials",
+   "publication_date": "2025-09-01",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 20,
+   "first_author": "Shankar Siva",
+   "last_author": "David I. Pryor",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4415940351",
    "doi": "https://doi.org/10.1016/j.annonc.2025.08.3392",
    "title": "2781P Prognostic and predictive value of CD8 intratumoral density in relation to transcriptional subtype and spatial transcriptomics in SCLC",
@@ -9669,79 +9820,18 @@
    "led_by_division": "Clinical Research"
   },
   {
-   "id": "W4414557540",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2025.06.2522",
-   "title": "Breast Reconstruction and Radiotherapy: A Nationwide Cohort Study on Care Evaluation and Optimization (CONRAD study)",
+   "id": "W4415941679",
+   "doi": "https://doi.org/10.1016/j.annonc.2025.08.3127",
+   "title": "2513P Treatment patterns and survival outcomes for metastatic castration sensitive prostate cancer: real-world evidence from four European countries",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "journal": "Annals of Oncology",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 3,
-   "first_author": "Liesbeth Jorinne Boersma",
-   "last_author": "Jean Simons",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4414052128",
-   "doi": "https://doi.org/10.1016/j.esmorw.2025.100179",
-   "title": "Establishing standards: harmonising coding principles for a minimal cancer dataset in the OMOP Common Data Model",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "ESMO Real World Data and Digital Oncology",
-   "cited_by_count": 6,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Adil Ajmal",
-   "last_author": "Xosé M. Fernández",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4414570250",
-   "doi": "https://doi.org/10.21037/med-25-ab034",
-   "title": "Weakly supervised artificial intelligence-based subtyping of thymic epithelial tumors using H&E whole slide images",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "Mediastinum",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 7,
-   "first_author": "Anna Esteve",
-   "last_author": "Jan H. von der Thüsen",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
-   "id": "W4414570392",
-   "doi": "https://doi.org/10.21037/med-25-ab036",
-   "title": "Trends in thymic epithelial tumor patients in the Netherlands: a population-based study",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "Mediastinum",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 11,
-   "first_author": "Marlou M. Dimmers",
-   "last_author": "Daphne W. Dumoulin",
+   "author_count": 20,
+   "first_author": "Chiara Barigazzi",
+   "last_author": "Irene Moreno Candilejo",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -9766,72 +9856,18 @@
    "leaders": {}
   },
   {
-   "id": "W4414574754",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2025.06.1175",
-   "title": "Ultra-Hypofractionated Stereotactic Ablative Body Radiotherapy (SABR) for Primary Renal Cell Carcinoma: Pooled Outcomes from the FASTRACK and FASTRACK II Clinical Trials",
+   "id": "W4414570392",
+   "doi": "https://doi.org/10.21037/med-25-ab036",
+   "title": "Trends in thymic epithelial tumor patients in the Netherlands: a population-based study",
    "publication_date": "2025-09-01",
    "year": 2025,
    "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "journal": "Mediastinum",
    "cited_by_count": 0,
    "is_oa": true,
-   "author_count": 20,
-   "first_author": "Shankar Siva",
-   "last_author": "David I. Pryor",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4415941679",
-   "doi": "https://doi.org/10.1016/j.annonc.2025.08.3127",
-   "title": "2513P Treatment patterns and survival outcomes for metastatic castration sensitive prostate cancer: real-world evidence from four European countries",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "Annals of Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 20,
-   "first_author": "Chiara Barigazzi",
-   "last_author": "Irene Moreno Candilejo",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4413939355",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00326-2",
-   "title": "Primary target volume delineation for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "The Lancet Oncology",
-   "cited_by_count": 22,
-   "is_oa": true,
-   "author_count": 51,
-   "first_author": "Ling‐Long Tang",
-   "last_author": "Jun Ma",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4414035571",
-   "doi": "https://doi.org/10.1016/s1470-2045(25)00327-4",
-   "title": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
-   "publication_date": "2025-09-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "The Lancet Oncology",
-   "cited_by_count": 25,
-   "is_oa": true,
-   "author_count": 51,
-   "first_author": "Ling‐Long Tang",
-   "last_author": "Jun Ma",
+   "author_count": 11,
+   "first_author": "Marlou M. Dimmers",
+   "last_author": "Daphne W. Dumoulin",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -9895,7 +9931,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 271,
+   "cited_by_count": 272,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Alona Zer",
@@ -10348,6 +10384,25 @@
    }
   },
   {
+   "id": "W4412555721",
+   "doi": "https://doi.org/10.1016/j.ctrv.2025.102995",
+   "title": "De-escalation strategies with targeted therapies in non-small cell lung cancer",
+   "publication_date": "2025-07-17",
+   "year": 2025,
+   "type": "review",
+   "journal": "Cancer Treatment Reviews",
+   "cited_by_count": 5,
+   "is_oa": true,
+   "author_count": 13,
+   "first_author": "Martina Bortolot",
+   "last_author": "Lizza E.L. Hendriks",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Lizza E.L. Hendriks"
+  },
+  {
    "id": "W4412855829",
    "doi": "https://doi.org/10.3389/fonc.2025.1625212",
    "title": "The prognostic and predictive value of peripheral immune-related proteins in patients with lung cancer treated with radiotherapy",
@@ -10406,23 +10461,23 @@
    "led_by": "Iñigo Bermejo"
   },
   {
-   "id": "W4412555721",
-   "doi": "https://doi.org/10.1016/j.ctrv.2025.102995",
-   "title": "De-escalation strategies with targeted therapies in non-small cell lung cancer",
-   "publication_date": "2025-07-17",
+   "id": "W4412467777",
+   "doi": "https://doi.org/10.20517/evcna.2025.21",
+   "title": "Extracellular vesicles: cargo loading, degradation and secretory pathways, and their intersection with autophagy",
+   "publication_date": "2025-07-16",
    "year": 2025,
    "type": "review",
-   "journal": "Cancer Treatment Reviews",
-   "cited_by_count": 5,
+   "journal": "Extracellular Vesicles and Circulating Nucleic Acids",
+   "cited_by_count": 31,
    "is_oa": true,
-   "author_count": 13,
-   "first_author": "Martina Bortolot",
-   "last_author": "Lizza E.L. Hendriks",
+   "author_count": 5,
+   "first_author": "Jinzhe Ju",
+   "last_author": "Kasper M. A. Rouschop",
    "last_author_home": true,
    "maastro": true,
    "divisions": [],
    "leaders": {},
-   "led_by": "Lizza E.L. Hendriks"
+   "led_by": "Kasper M. A. Rouschop"
   },
   {
    "id": "W4412447233",
@@ -10448,25 +10503,6 @@
      "maastricht": true
     }
    }
-  },
-  {
-   "id": "W4412467777",
-   "doi": "https://doi.org/10.20517/evcna.2025.21",
-   "title": "Extracellular vesicles: cargo loading, degradation and secretory pathways, and their intersection with autophagy",
-   "publication_date": "2025-07-16",
-   "year": 2025,
-   "type": "review",
-   "journal": "Extracellular Vesicles and Circulating Nucleic Acids",
-   "cited_by_count": 31,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Jinzhe Ju",
-   "last_author": "Kasper M. A. Rouschop",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Kasper M. A. Rouschop"
   },
   {
    "id": "W4412392144",
@@ -10512,31 +10548,6 @@
    }
   },
   {
-   "id": "W4412041683",
-   "doi": "https://doi.org/10.3389/fnume.2025.1611823",
-   "title": "Positron emission tomography imaging biomarker and artificial intelligence for the characterization of solitary pulmonary nodule",
-   "publication_date": "2025-07-04",
-   "year": 2025,
-   "type": "article",
-   "journal": "Frontiers in Nuclear Medicine",
-   "cited_by_count": 3,
-   "is_oa": true,
-   "author_count": 6,
-   "first_author": "Ashish Kumar Jha",
-   "last_author": "Venkatesh Rangarajan",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": false
-    }
-   }
-  },
-  {
    "id": "W4412026651",
    "doi": "https://doi.org/10.1016/j.radonc.2025.110998",
    "title": "Selection of patients for proton therapy to reduce risk of second primary lung and breast cancer",
@@ -10572,6 +10583,31 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Liesbeth Jorinne Boersma"
+  },
+  {
+   "id": "W4412041683",
+   "doi": "https://doi.org/10.3389/fnume.2025.1611823",
+   "title": "Positron emission tomography imaging biomarker and artificial intelligence for the characterization of solitary pulmonary nodule",
+   "publication_date": "2025-07-04",
+   "year": 2025,
+   "type": "article",
+   "journal": "Frontiers in Nuclear Medicine",
+   "cited_by_count": 3,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Ashish Kumar Jha",
+   "last_author": "Venkatesh Rangarajan",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": false
+    }
+   }
   },
   {
    "id": "W4411961075",
@@ -10720,6 +10756,32 @@
    "leaders": {}
   },
   {
+   "id": "W4412033158",
+   "doi": "https://doi.org/10.2147/jhl.s516923",
+   "title": "Change in Organizational Structure Influences Perceived Leadership in a Dutch Radiotherapy Center",
+   "publication_date": "2025-07-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Journal of Healthcare Leadership",
+   "cited_by_count": 3,
+   "is_oa": true,
+   "author_count": 4,
+   "first_author": "Rachelle Swart",
+   "last_author": "Liesbeth Jorinne Boersma",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Innovation Implementation Research"
+   ],
+   "leaders": {
+    "Innovation Implementation Research": {
+     "position": "middle",
+     "maastricht": false
+    }
+   },
+   "led_by": "Liesbeth Jorinne Boersma"
+  },
+  {
    "id": "W4412708299",
    "doi": "https://doi.org/10.1136/bmjopen-2024-095123",
    "title": "The Economic and societal burden associated with drug-resistant epilepsy in the Netherlands: an AIM@EPILEPSY burden-of-disease study protocol",
@@ -10773,32 +10835,6 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
-  },
-  {
-   "id": "W4412033158",
-   "doi": "https://doi.org/10.2147/jhl.s516923",
-   "title": "Change in Organizational Structure Influences Perceived Leadership in a Dutch Radiotherapy Center",
-   "publication_date": "2025-07-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Journal of Healthcare Leadership",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 4,
-   "first_author": "Rachelle Swart",
-   "last_author": "Liesbeth Jorinne Boersma",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Innovation Implementation Research"
-   ],
-   "leaders": {
-    "Innovation Implementation Research": {
-     "position": "middle",
-     "maastricht": false
-    }
-   },
-   "led_by": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W4411966145",
@@ -10976,6 +11012,24 @@
    "led_by_division": "Clinical Research"
   },
   {
+   "id": "W4411329299",
+   "doi": "https://doi.org/10.1016/j.radonc.2025.110991",
+   "title": "Neoadjuvant radiotherapy and immediate breast reconstruction: A systematic review of literature of the last decade",
+   "publication_date": "2025-06-16",
+   "year": 2025,
+   "type": "review",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 7,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Sophie H. Nelissen",
+   "last_author": "Wiesje Maarse",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4411328565",
    "doi": "https://doi.org/10.1093/europace/euaf122",
    "title": "Excellent interobserver agreement and steep learning curve for target volume delineation for stereotactic arrhythmia radioablation using a commercial software",
@@ -11006,24 +11060,6 @@
    "author_count": 13,
    "first_author": "Rachel Weinrib",
    "last_author": "Zdravko P. Vassilev",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4411329299",
-   "doi": "https://doi.org/10.1016/j.radonc.2025.110991",
-   "title": "Neoadjuvant radiotherapy and immediate breast reconstruction: A systematic review of literature of the last decade",
-   "publication_date": "2025-06-16",
-   "year": 2025,
-   "type": "review",
-   "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 7,
-   "is_oa": true,
-   "author_count": 6,
-   "first_author": "Sophie H. Nelissen",
-   "last_author": "Wiesje Maarse",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -11234,6 +11270,24 @@
    }
   },
   {
+   "id": "W4410711842",
+   "doi": "https://doi.org/10.1136/jnis-2025-023054",
+   "title": "Arterial collateral status and treatment effect of intravenous alteplase thrombolysis prior to endovascular treatment in patients with anterior circulation large vessel occlusion: prespecified analysis of the MR CLEAN-NO IV trial",
+   "publication_date": "2025-05-24",
+   "year": 2025,
+   "type": "article",
+   "journal": "Journal of NeuroInterventional Surgery",
+   "cited_by_count": 3,
+   "is_oa": true,
+   "author_count": 20,
+   "first_author": "Wenjin Yang",
+   "last_author": "Charles B.L.M. Majoie",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4410711590",
    "doi": "https://doi.org/10.1016/j.radonc.2025.110955",
    "title": "Second primary cancer risks in seminoma patients treated with current and previous radiotherapy protocols: a systematic literature review",
@@ -11251,24 +11305,6 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Liesbeth Jorinne Boersma"
-  },
-  {
-   "id": "W4410711842",
-   "doi": "https://doi.org/10.1136/jnis-2025-023054",
-   "title": "Arterial collateral status and treatment effect of intravenous alteplase thrombolysis prior to endovascular treatment in patients with anterior circulation large vessel occlusion: prespecified analysis of the MR CLEAN-NO IV trial",
-   "publication_date": "2025-05-24",
-   "year": 2025,
-   "type": "article",
-   "journal": "Journal of NeuroInterventional Surgery",
-   "cited_by_count": 3,
-   "is_oa": true,
-   "author_count": 20,
-   "first_author": "Wenjin Yang",
-   "last_author": "Charles B.L.M. Majoie",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W4410595790",
@@ -11652,7 +11688,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 39,
+   "cited_by_count": 40,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Evert S.M. van Aken",
@@ -11677,7 +11713,7 @@
    "year": 2025,
    "type": "article",
    "journal": "British journal of surgery",
-   "cited_by_count": 14,
+   "cited_by_count": 15,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Veerle Marieke Wintraecken",
@@ -11894,7 +11930,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Practical Radiation Oncology",
-   "cited_by_count": 12,
+   "cited_by_count": 13,
    "is_oa": true,
    "author_count": 11,
    "first_author": "Julie Lippens",
@@ -12047,24 +12083,6 @@
    }
   },
   {
-   "id": "W4409149532",
-   "doi": "https://doi.org/10.1016/j.ctro.2025.100948",
-   "title": "Multidisciplinary approach to target volume delineation in locally recurrent rectal cancer: An explorative study",
-   "publication_date": "2025-04-04",
-   "year": 2025,
-   "type": "article",
-   "journal": "Clinical and Translational Radiation Oncology",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 28,
-   "first_author": "Floor Piqeur",
-   "last_author": "Heike M. U. Peulen",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4409148726",
    "doi": "https://doi.org/10.1016/j.brachy.2025.02.006",
    "title": "The use of Monte Carlo simulation techniques in brachytherapy: A comprehensive literature review",
@@ -12077,6 +12095,24 @@
    "author_count": 8,
    "first_author": "Tirthraj Adhikari",
    "last_author": "Clara Ferreira",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4409149532",
+   "doi": "https://doi.org/10.1016/j.ctro.2025.100948",
+   "title": "Multidisciplinary approach to target volume delineation in locally recurrent rectal cancer: An explorative study",
+   "publication_date": "2025-04-04",
+   "year": 2025,
+   "type": "article",
+   "journal": "Clinical and Translational Radiation Oncology",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 28,
+   "first_author": "Floor Piqeur",
+   "last_author": "Heike M. U. Peulen",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -12417,6 +12453,36 @@
    }
   },
   {
+   "id": "W4408488860",
+   "doi": "https://doi.org/10.1136/jitc-2024-011149",
+   "title": "Voxel-level radiomics and deep learning for predicting pathologic complete response in esophageal squamous cell carcinoma after neoadjuvant immunotherapy and chemotherapy",
+   "publication_date": "2025-03-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Journal for ImmunoTherapy of Cancer",
+   "cited_by_count": 78,
+   "is_oa": true,
+   "author_count": 16,
+   "first_author": "Zhen Zhang",
+   "last_author": "Yongling Ji",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science",
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    },
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
    "id": "W4408980485",
    "doi": "https://doi.org/10.21037/map-25-ab089",
    "title": "SOH25_AB_124. Magnetic resonance-derived radiomics to predict post-exenteration disease recurrence in advanced rectal cancer: a multi-institutional analysis",
@@ -12480,36 +12546,6 @@
    "led_by": "Aiara Lobo Gomes"
   },
   {
-   "id": "W4408488860",
-   "doi": "https://doi.org/10.1136/jitc-2024-011149",
-   "title": "Voxel-level radiomics and deep learning for predicting pathologic complete response in esophageal squamous cell carcinoma after neoadjuvant immunotherapy and chemotherapy",
-   "publication_date": "2025-03-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Journal for ImmunoTherapy of Cancer",
-   "cited_by_count": 78,
-   "is_oa": true,
-   "author_count": 16,
-   "first_author": "Zhen Zhang",
-   "last_author": "Yongling Ji",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science",
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": true
-    },
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
    "id": "W4408072888",
    "doi": "https://doi.org/10.1016/j.oraloncology.2025.107224",
    "title": "Evaluation of a comprehensive set of normal tissue complication probability models for patients with head and neck cancer in an international cohort",
@@ -12517,7 +12553,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Oral Oncology",
-   "cited_by_count": 18,
+   "cited_by_count": 19,
    "is_oa": true,
    "author_count": 19,
    "first_author": "Suzanne P.M. de Vette",
@@ -13425,6 +13461,24 @@
    "led_by": "Sebastiaan M. J. J. G. Nijsten"
   },
   {
+   "id": "W4411782253",
+   "doi": "https://doi.org/10.1177/23814683251349473",
+   "title": "Decision Making about Localized Esophageal Cancer Treatment: An Observational Study on Variation in Clinicians’ Communication Behavior",
+   "publication_date": "2025-01-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "MDM Policy & Practice",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 14,
+   "first_author": "Loïs F van de Water",
+   "last_author": "Ellen M. A. Smets",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4408919395",
    "doi": "https://doi.org/10.26481/dis.20250408rs",
    "title": "Driving innovation in radiotherapy with implementation science",
@@ -13596,24 +13650,6 @@
    "led_by": "Rianne Fijten"
   },
   {
-   "id": "W4411782253",
-   "doi": "https://doi.org/10.1177/23814683251349473",
-   "title": "Decision Making about Localized Esophageal Cancer Treatment: An Observational Study on Variation in Clinicians’ Communication Behavior",
-   "publication_date": "2025-01-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "MDM Policy & Practice",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 14,
-   "first_author": "Loïs F van de Water",
-   "last_author": "Ellen M. A. Smets",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4405950794",
    "doi": "https://doi.org/10.1007/s00330-024-11321-2",
    "title": "Generalizability, robustness, and correction bias of segmentations of thoracic organs at risk in CT images",
@@ -13639,6 +13675,24 @@
    }
   },
   {
+   "id": "W4405311885",
+   "doi": "https://doi.org/10.1088/1361-6560/ad9e7c",
+   "title": "Investigating the impact of the effective point of measurement for plane-parallel ionization chambers in clinical proton beams",
+   "publication_date": "2024-12-27",
+   "year": 2024,
+   "type": "article",
+   "journal": "Physics in Medicine and Biology",
+   "cited_by_count": 4,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Kilian‐Simon Baumann",
+   "last_author": "Hugo Palmans",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4405835655",
    "doi": "https://doi.org/10.1016/j.lungcan.2024.108072",
    "title": "Professional-patient discrepancies in assessing lung cancer radiotherapy symptoms: An international multicentre study",
@@ -13662,24 +13716,6 @@
      "maastricht": true
     }
    }
-  },
-  {
-   "id": "W4405311885",
-   "doi": "https://doi.org/10.1088/1361-6560/ad9e7c",
-   "title": "Investigating the impact of the effective point of measurement for plane-parallel ionization chambers in clinical proton beams",
-   "publication_date": "2024-12-27",
-   "year": 2024,
-   "type": "article",
-   "journal": "Physics in Medicine and Biology",
-   "cited_by_count": 4,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Kilian‐Simon Baumann",
-   "last_author": "Hugo Palmans",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W4405751649",
@@ -13870,7 +13906,7 @@
    "year": 2024,
    "type": "review",
    "journal": "Clinical and Translational Radiation Oncology",
-   "cited_by_count": 16,
+   "cited_by_count": 17,
    "is_oa": true,
    "author_count": 9,
    "first_author": "John M.J. Paulissen",
@@ -14173,7 +14209,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 18,
+   "cited_by_count": 19,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Dirk Wagenaar",
@@ -14348,25 +14384,6 @@
    "led_by": "Zhen Zhang"
   },
   {
-   "id": "W4404308944",
-   "doi": "https://doi.org/10.1007/s12672-024-01544-6",
-   "title": "Understanding serine and glycine metabolism in cancer: a path towards precision medicine to improve patient’s outcomes",
-   "publication_date": "2024-11-13",
-   "year": 2024,
-   "type": "review",
-   "journal": "Discover Oncology",
-   "cited_by_count": 18,
-   "is_oa": true,
-   "author_count": 2,
-   "first_author": "Anaís Sánchez‐Castillo",
-   "last_author": "Kim Rosalie Kampen",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {},
-   "led_by": "Kim Rosalie Kampen"
-  },
-  {
    "id": "W4404310522",
    "doi": "https://doi.org/10.1038/s41389-024-00540-3",
    "title": "Sertraline/chloroquine combination therapy to target hypoxic and immunosuppressive serine/glycine synthesis-dependent glioblastomas",
@@ -14390,6 +14407,25 @@
      "maastricht": true
     }
    },
+   "led_by": "Kim Rosalie Kampen"
+  },
+  {
+   "id": "W4404308944",
+   "doi": "https://doi.org/10.1007/s12672-024-01544-6",
+   "title": "Understanding serine and glycine metabolism in cancer: a path towards precision medicine to improve patient’s outcomes",
+   "publication_date": "2024-11-13",
+   "year": 2024,
+   "type": "review",
+   "journal": "Discover Oncology",
+   "cited_by_count": 18,
+   "is_oa": true,
+   "author_count": 2,
+   "first_author": "Anaís Sánchez‐Castillo",
+   "last_author": "Kim Rosalie Kampen",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
    "led_by": "Kim Rosalie Kampen"
   },
   {
@@ -14454,7 +14490,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Nature Communications",
-   "cited_by_count": 131,
+   "cited_by_count": 132,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Yuan Gao",
@@ -14809,7 +14845,7 @@
    "year": 2024,
    "type": "conference-paper",
    "journal": "Lecture notes in computer science",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 5,
    "first_author": "Aniek Eijpe",
@@ -14961,6 +14997,24 @@
    "led_by": "Gabriel Paiva Fonseca"
   },
   {
+   "id": "W4403847688",
+   "doi": "https://doi.org/10.1016/j.phro.2024.100658",
+   "title": "Proton dose calculation on cone-beam computed tomography using unsupervised 3D deep learning networks",
+   "publication_date": "2024-10-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Physics and Imaging in Radiation Oncology",
+   "cited_by_count": 14,
+   "is_oa": true,
+   "author_count": 7,
+   "first_author": "Casper Dueholm Vestergaard",
+   "last_author": "Vicki Trier Taasti",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4403814500",
    "doi": "https://doi.org/10.1093/eurheartj/ehae666.691",
    "title": "3D target definition and initial results from the electroanatomic substrate-guided stereotactic ablative radiotherapy for refractory ventricular tachycardia (ELSTAR-VT)",
@@ -14986,24 +15040,6 @@
    }
   },
   {
-   "id": "W4403847688",
-   "doi": "https://doi.org/10.1016/j.phro.2024.100658",
-   "title": "Proton dose calculation on cone-beam computed tomography using unsupervised 3D deep learning networks",
-   "publication_date": "2024-10-01",
-   "year": 2024,
-   "type": "article",
-   "journal": "Physics and Imaging in Radiation Oncology",
-   "cited_by_count": 14,
-   "is_oa": true,
-   "author_count": 7,
-   "first_author": "Casper Dueholm Vestergaard",
-   "last_author": "Vicki Trier Taasti",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4402963550",
    "doi": "https://doi.org/10.1093/ehjcr/ytae541",
    "title": "3D-targeted, electrocardiographic imaging-aided stereotactic radioablation for ventricular tachycardia storm: a case report",
@@ -15019,26 +15055,6 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4402906842",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2024.07.1451",
-   "title": "Physicians’ Views on Explainable Artificial Intelligence Models to Predict the Risk of Toxicity Following Breast Radiotherapy",
-   "publication_date": "2024-09-27",
-   "year": 2024,
-   "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 17,
-   "first_author": "Y. Liang",
-   "last_author": "Francesca Fracasso",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
    "leaders": {}
   },
   {
@@ -15075,6 +15091,26 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4402906842",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2024.07.1451",
+   "title": "Physicians’ Views on Explainable Artificial Intelligence Models to Predict the Risk of Toxicity Following Breast Radiotherapy",
+   "publication_date": "2024-09-27",
+   "year": 2024,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 17,
+   "first_author": "Y. Liang",
+   "last_author": "Francesca Fracasso",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
    "leaders": {}
   },
   {
@@ -15243,7 +15279,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Nature Medicine",
-   "cited_by_count": 157,
+   "cited_by_count": 158,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Peter de Gooyer",
@@ -15311,7 +15347,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Acta Radiologica",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Pengfei Sun",
@@ -15424,24 +15460,6 @@
    }
   },
   {
-   "id": "W4402560322",
-   "doi": "https://doi.org/10.1016/j.annonc.2024.08.1497",
-   "title": "1431P Assessing pathological complete response to neoadjuvant chemotherapy combined with immunotherapy in esophageal squamous cell carcinoma: A deep learning approach with voxel-level radiomics",
-   "publication_date": "2024-09-01",
-   "year": 2024,
-   "type": "conference-abstract",
-   "journal": "Annals of Oncology",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 2,
-   "first_author": "Youxin Ji",
-   "last_author": "Zhe Zhang",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4402560604",
    "doi": "https://doi.org/10.1016/j.annonc.2024.08.1419",
    "title": "1364P Federated analysis of overall survival (OS) by location of metastases (mets) in patients (pts) with metastatic NSCLC (mNSCLC) from the Digital Oncology Network for Europe (DigiONE)",
@@ -15459,6 +15477,24 @@
    "divisions": [
     "Clinical Data Science"
    ],
+   "leaders": {}
+  },
+  {
+   "id": "W4402560322",
+   "doi": "https://doi.org/10.1016/j.annonc.2024.08.1497",
+   "title": "1431P Assessing pathological complete response to neoadjuvant chemotherapy combined with immunotherapy in esophageal squamous cell carcinoma: A deep learning approach with voxel-level radiomics",
+   "publication_date": "2024-09-01",
+   "year": 2024,
+   "type": "conference-abstract",
+   "journal": "Annals of Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 2,
+   "first_author": "Youxin Ji",
+   "last_author": "Zhe Zhang",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
    "leaders": {}
   },
   {
@@ -15526,7 +15562,7 @@
   {
    "id": "W4402019649",
    "doi": "https://doi.org/10.1002/ijc.35131",
-   "title": "Survivorship program including long‐term toxicities and quality‐of‐life development over 10 years in a randomized trial in operable stage III non‐small‐cell lung cancer ( ESPATUE )",
+   "title": "Survivorship program including long‐term toxicities and quality‐of‐life development over 10 years in a randomized trial in operable stage III non‐small‐cell lung cancer (ESPATUE)",
    "publication_date": "2024-08-28",
    "year": 2024,
    "type": "article",
@@ -15825,7 +15861,7 @@
    "year": 2024,
    "type": "article",
    "journal": "BMC Women s Health",
-   "cited_by_count": 19,
+   "cited_by_count": 18,
    "is_oa": true,
    "author_count": 15,
    "first_author": "Zhixiang Wang",
@@ -15850,7 +15886,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 10,
+   "cited_by_count": 11,
    "is_oa": true,
    "author_count": 8,
    "first_author": "Jesús Rojo-Santiago",
@@ -15924,24 +15960,6 @@
    "leaders": {}
   },
   {
-   "id": "W4400720213",
-   "doi": "https://doi.org/10.1016/j.radonc.2024.110429",
-   "title": "Reporting breast cancer radiation therapy details in studies and daily practice: Nice-to-have or a must-have?",
-   "publication_date": "2024-07-17",
-   "year": 2024,
-   "type": "editorial",
-   "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 3,
-   "first_author": "Liesbeth Jorinne Boersma",
-   "last_author": "Marcel R. Stam",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4400722191",
    "doi": "https://doi.org/10.1016/j.media.2024.103276",
    "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2023 challenge report",
@@ -15960,6 +15978,24 @@
    "leaders": {}
   },
   {
+   "id": "W4400720213",
+   "doi": "https://doi.org/10.1016/j.radonc.2024.110429",
+   "title": "Reporting breast cancer radiation therapy details in studies and daily practice: Nice-to-have or a must-have?",
+   "publication_date": "2024-07-17",
+   "year": 2024,
+   "type": "editorial",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 3,
+   "first_author": "Liesbeth Jorinne Boersma",
+   "last_author": "Marcel R. Stam",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4400589103",
    "doi": "https://doi.org/10.1007/s00330-024-10890-6",
    "title": "Diagnostic performance of ADC and ADCratio in MRI-based prostate cancer assessment: A systematic review and meta-analysis",
@@ -15967,7 +16003,7 @@
    "year": 2024,
    "type": "review",
    "journal": "European Radiology",
-   "cited_by_count": 24,
+   "cited_by_count": 25,
    "is_oa": true,
    "author_count": 8,
    "first_author": "Georgios Agrotis",
@@ -16269,7 +16305,7 @@
    "year": 2024,
    "type": "article",
    "journal": "JNCI Journal of the National Cancer Institute",
-   "cited_by_count": 14,
+   "cited_by_count": 15,
    "is_oa": true,
    "author_count": 12,
    "first_author": "Tom van den Ende",
@@ -16419,7 +16455,7 @@
    "year": 2024,
    "type": "article",
    "journal": "New England Journal of Medicine",
-   "cited_by_count": 614,
+   "cited_by_count": 615,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Myriam Chalabi",
@@ -16607,7 +16643,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Physics in Medicine and Biology",
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "is_oa": true,
    "author_count": 10,
    "first_author": "Gloria Vilches‐Freixas",
@@ -16689,6 +16725,24 @@
    "led_by": "Monique Maas"
   },
   {
+   "id": "W4396567881",
+   "doi": "https://doi.org/10.1016/j.radonc.2024.110318",
+   "title": "Treatment planning and delivery practice of lung SBRT: Results of the 2022 ESTRO physics survey",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 2,
+   "is_oa": true,
+   "author_count": 13,
+   "first_author": "Antony Carver",
+   "last_author": "N. Jornet",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
    "id": "W4396592229",
    "doi": "https://doi.org/10.1016/j.ejso.2024.108216",
    "title": "Development of an ai prediction model for arm lymphoedema following breast cancer surgery and radiotherapy",
@@ -16712,24 +16766,6 @@
      "maastricht": true
     }
    }
-  },
-  {
-   "id": "W4396567881",
-   "doi": "https://doi.org/10.1016/j.radonc.2024.110318",
-   "title": "Treatment planning and delivery practice of lung SBRT: Results of the 2022 ESTRO physics survey",
-   "publication_date": "2024-05-01",
-   "year": 2024,
-   "type": "article",
-   "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 2,
-   "is_oa": true,
-   "author_count": 13,
-   "first_author": "Antony Carver",
-   "last_author": "N. Jornet",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
   },
   {
    "id": "W4399143705",
@@ -16928,7 +16964,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "is_oa": true,
    "author_count": 19,
    "first_author": "Cai Grau",
@@ -17099,7 +17135,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Neuro-Oncology",
-   "cited_by_count": 15,
+   "cited_by_count": 16,
    "is_oa": true,
    "author_count": 10,
    "first_author": "Fariba Tohidinezhad",
@@ -17210,24 +17246,6 @@
    }
   },
   {
-   "id": "W4398150293",
-   "doi": "https://doi.org/10.5114/jcb.2024.139280",
-   "title": "A unified strategy to focal brachytherapy incorporating transperineal biopsy, image fusion, and real-time implantation with and without rectal spacer simulated in prostate phantoms",
-   "publication_date": "2024-04-01",
-   "year": 2024,
-   "type": "article",
-   "journal": "Journal of Contemporary Brachytherapy",
-   "cited_by_count": 1,
-   "is_oa": true,
-   "author_count": 12,
-   "first_author": "Ben G. L. Vanneste",
-   "last_author": "Nelson Neal Stone",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4394675167",
    "doi": "https://doi.org/10.1093/bjs/znae077",
    "title": "De-escalation of axillary treatment in the event of a positive sentinel lymph node biopsy in cT1–2 N0 breast cancer treated with mastectomy: nationwide registry study (BOOG 2013-07)",
@@ -17245,6 +17263,24 @@
    "divisions": [],
    "leaders": {},
    "led_by": "Marjolein L. Smidt"
+  },
+  {
+   "id": "W4398150293",
+   "doi": "https://doi.org/10.5114/jcb.2024.139280",
+   "title": "A unified strategy to focal brachytherapy incorporating transperineal biopsy, image fusion, and real-time implantation with and without rectal spacer simulated in prostate phantoms",
+   "publication_date": "2024-04-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Journal of Contemporary Brachytherapy",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Ben G. L. Vanneste",
+   "last_author": "Nelson Neal Stone",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W4393321679",
@@ -17304,7 +17340,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Computers in Biology and Medicine",
-   "cited_by_count": 34,
+   "cited_by_count": 33,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Milad Ahmadian",
@@ -17519,29 +17555,22 @@
    }
   },
   {
-   "id": "W4393065168",
-   "doi": "https://doi.org/10.1016/j.ejca.2024.113820",
-   "title": "Breast cancer patients’ communication needs and wishes for an explainable Artificial Intelligence prediction model for lymphedema",
+   "id": "W4392631780",
+   "doi": "https://doi.org/10.1136/ijgc-2024-esgo.932",
+   "title": "Randomised trial of a nurse-led sexual rehabilitation intervention after radiotherapy for women with gynaecological cancers",
    "publication_date": "2024-03-01",
    "year": 2024,
-   "type": "article",
-   "journal": "European Journal of Cancer",
+   "type": "conference-abstract",
+   "journal": "International Journal of Gynecological Cancer",
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 20,
-   "first_author": "Cheryl Roumen",
-   "last_author": "Francesca Fracasso",
+   "first_author": "Isabelle Suvaal",
+   "last_author": "Moniek M. ter Kuile",
    "last_author_home": false,
    "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W4393078875",
@@ -17638,6 +17667,31 @@
    }
   },
   {
+   "id": "W4393065168",
+   "doi": "https://doi.org/10.1016/j.ejca.2024.113820",
+   "title": "Breast cancer patients’ communication needs and wishes for an explainable Artificial Intelligence prediction model for lymphedema",
+   "publication_date": "2024-03-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "European Journal of Cancer",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 20,
+   "first_author": "Cheryl Roumen",
+   "last_author": "Francesca Fracasso",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
    "id": "W4393078738",
    "doi": "https://doi.org/10.1016/j.ejca.2024.113617",
    "title": "Invasive recurrence after breast conserving treatment of ductal carcinoma in situ of the breast in the Netherlands between 1989 and 2021: Time trends and the association with tumour grade",
@@ -17687,24 +17741,6 @@
    "author_count": 7,
    "first_author": "Coen Hurkmans",
    "last_author": "Nicolaus H. Andratschke",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
-   "id": "W4392631780",
-   "doi": "https://doi.org/10.1136/ijgc-2024-esgo.932",
-   "title": "Randomised trial of a nurse-led sexual rehabilitation intervention after radiotherapy for women with gynaecological cancers",
-   "publication_date": "2024-03-01",
-   "year": 2024,
-   "type": "conference-abstract",
-   "journal": "International Journal of Gynecological Cancer",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 20,
-   "first_author": "Isabelle Suvaal",
-   "last_author": "Moniek M. ter Kuile",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -17772,24 +17808,6 @@
    "leaders": {}
   },
   {
-   "id": "W4391996917",
-   "doi": "https://doi.org/10.3390/cancers16050856",
-   "title": "Skull-Base Chondrosarcoma: A Systematic Review of the Role of Postoperative Radiotherapy",
-   "publication_date": "2024-02-21",
-   "year": 2024,
-   "type": "review",
-   "journal": "Cancers",
-   "cited_by_count": 13,
-   "is_oa": true,
-   "author_count": 7,
-   "first_author": "Pawan Kishore Ravindran",
-   "last_author": "Yasin Temel",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4392012924",
    "doi": "https://doi.org/10.1371/journal.pone.0294442",
    "title": "The effect of mHealth on childhood vaccination in Africa: A systematic review and meta-analysis",
@@ -17814,6 +17832,24 @@
     }
    },
    "led_by": "Rianne Fijten"
+  },
+  {
+   "id": "W4391996917",
+   "doi": "https://doi.org/10.3390/cancers16050856",
+   "title": "Skull-Base Chondrosarcoma: A Systematic Review of the Role of Postoperative Radiotherapy",
+   "publication_date": "2024-02-21",
+   "year": 2024,
+   "type": "review",
+   "journal": "Cancers",
+   "cited_by_count": 13,
+   "is_oa": true,
+   "author_count": 7,
+   "first_author": "Pawan Kishore Ravindran",
+   "last_author": "Yasin Temel",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W4391998734",
@@ -17941,6 +17977,32 @@
    "led_by": "Rianne Fijten"
   },
   {
+   "id": "W4391657914",
+   "doi": "https://doi.org/10.1371/journal.pone.0295539",
+   "title": "The role of mHealth intervention to improve maternal and child health: A provider-based qualitative study in Southern Ethiopia",
+   "publication_date": "2024-02-08",
+   "year": 2024,
+   "type": "article",
+   "journal": "PLoS ONE",
+   "cited_by_count": 15,
+   "is_oa": true,
+   "author_count": 3,
+   "first_author": "Girma Gilano",
+   "last_author": "Rianne Fijten",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   },
+   "led_by": "Rianne Fijten"
+  },
+  {
    "id": "W4391647573",
    "doi": "https://doi.org/10.1016/j.adro.2024.101454",
    "title": "Innovative Education Method for a More Effective, Faster, and Valued Training in Radiation Therapy Treatment Planning",
@@ -17966,32 +18028,6 @@
    },
    "led_by": "Maria Jacobs",
    "led_by_division": "Innovation Implementation Research"
-  },
-  {
-   "id": "W4391657914",
-   "doi": "https://doi.org/10.1371/journal.pone.0295539",
-   "title": "The role of mHealth intervention to improve maternal and child health: A provider-based qualitative study in Southern Ethiopia",
-   "publication_date": "2024-02-08",
-   "year": 2024,
-   "type": "article",
-   "journal": "PLoS ONE",
-   "cited_by_count": 15,
-   "is_oa": true,
-   "author_count": 3,
-   "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": true
-    }
-   },
-   "led_by": "Rianne Fijten"
   },
   {
    "id": "W4391514506",
@@ -18279,7 +18315,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Insights into Imaging",
-   "cited_by_count": 382,
+   "cited_by_count": 377,
    "is_oa": true,
    "author_count": 60,
    "first_author": "Burak Koçak",
@@ -18515,7 +18551,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Journal for ImmunoTherapy of Cancer",
-   "cited_by_count": 66,
+   "cited_by_count": 65,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Junyi Li",
@@ -18550,6 +18586,31 @@
     }
    },
    "led_by": "Wouter van Elmpt"
+  },
+  {
+   "id": "W4391006695",
+   "doi": "https://doi.org/10.1136/fmch-2023-002340",
+   "title": "Development and validation of multicentre study on novel Artificial Intelligence-based Cardiovascular Risk Score (AICVD)",
+   "publication_date": "2024-01-01",
+   "year": 2024,
+   "type": "conference-abstract",
+   "journal": "Family Medicine and Community Health",
+   "cited_by_count": 21,
+   "is_oa": true,
+   "author_count": 5,
+   "first_author": "Shiv Kumar Jalepalli",
+   "last_author": "Sujoy Kar",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
   },
   {
    "id": "W4392556699",
@@ -18673,31 +18734,6 @@
    "leaders": {}
   },
   {
-   "id": "W4391006695",
-   "doi": "https://doi.org/10.1136/fmch-2023-002340",
-   "title": "Development and validation of multicentre study on novel Artificial Intelligence-based Cardiovascular Risk Score (AICVD)",
-   "publication_date": "2024-01-01",
-   "year": 2024,
-   "type": "conference-abstract",
-   "journal": "Family Medicine and Community Health",
-   "cited_by_count": 21,
-   "is_oa": true,
-   "author_count": 5,
-   "first_author": "Shiv Kumar Jalepalli",
-   "last_author": "Sujoy Kar",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Data Science"
-   ],
-   "leaders": {
-    "Clinical Data Science": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
-  },
-  {
    "id": "W4403306420",
    "doi": "https://doi.org/10.5137/1019-5149.jtn.46381-24.1",
    "title": "Tumour shrinkage and good facial nerve function after planned partial resection and gamma knife radiosurgery in koos 4 vestibular schwannoma",
@@ -18723,7 +18759,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Palliative Care and Social Practice",
-   "cited_by_count": 32,
+   "cited_by_count": 34,
    "is_oa": true,
    "author_count": 68,
    "first_author": "Judith A C Rietjens",
