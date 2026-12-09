@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:31:24+00:00",
+ "generated": "2026-12-09T19:48:42+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -369,6 +369,24 @@
    "author_count": 17,
    "first_author": "Jenneke I. de Jong",
    "last_author": "Mischa S. Hoogeman",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7241595261",
+   "doi": "https://doi.org/10.48550/arxiv.2611.37458",
+   "title": "Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging",
+   "publication_date": "2026-11-27",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "arXiv",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 16,
+   "first_author": "Luu Le",
+   "last_author": "Ulaş Bağcı",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -1387,9 +1405,9 @@
    "led_by": "Gloria Vilches‐Freixas"
   },
   {
-   "id": "W7223550845",
-   "doi": "https://doi.org/10.5281/zenodo.23629834",
-   "title": "Brain state locks silent memories in a trained fly connectome: Extended data and validation records",
+   "id": "W7223572531",
+   "doi": "https://doi.org/10.5281/zenodo.23629826",
+   "title": "Brain state locks silent memories in a trained fly connectome: Core data and models",
    "publication_date": "2026-10-25",
    "year": 2026,
    "type": "dataset",
@@ -1407,9 +1425,9 @@
    "leaders": {}
   },
   {
-   "id": "W7223572531",
-   "doi": "https://doi.org/10.5281/zenodo.23629826",
-   "title": "Brain state locks silent memories in a trained fly connectome: Core data and models",
+   "id": "W7223550845",
+   "doi": "https://doi.org/10.5281/zenodo.23629834",
+   "title": "Brain state locks silent memories in a trained fly connectome: Extended data and validation records",
    "publication_date": "2026-10-25",
    "year": 2026,
    "type": "dataset",
@@ -1881,7 +1899,7 @@
    "year": 2026,
    "type": "article",
    "journal": "The Lancet",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": false,
    "author_count": 23,
    "first_author": "Myriam Chalabi",
@@ -2885,7 +2903,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Modern Pathology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 21,
    "first_author": "Nikki van den Berg",
@@ -2982,7 +3000,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 23,
    "first_author": "Anouk M. de Jong",
@@ -3111,6 +3129,31 @@
    "leaders": {}
   },
   {
+   "id": "W7203668878",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2026.08.026",
+   "title": "Prediction of Side Effects from Breast Radiation Therapy—Integration of Clinical and Genomic Data",
+   "publication_date": "2026-08-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 33,
+   "first_author": "A. Al Janapy",
+   "last_author": "Chris J. Talbot",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Research"
+   ],
+   "leaders": {
+    "Clinical Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
    "id": "W7161403592",
    "doi": null,
    "title": "Dose Reduction of Preoperative Radiotherapy in Myxoid Liposarcoma: The Phase 2 DOREMY Nonrandomized Clinical Trial.",
@@ -3145,31 +3188,6 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
-  },
-  {
-   "id": "W7203668878",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2026.08.026",
-   "title": "Prediction of Side Effects from Breast Radiation Therapy—Integration of Clinical and Genomic Data",
-   "publication_date": "2026-08-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 33,
-   "first_author": "A. Al Janapy",
-   "last_author": "Chris J. Talbot",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [
-    "Clinical Research"
-   ],
-   "leaders": {
-    "Clinical Research": {
-     "position": "middle",
-     "maastricht": true
-    }
-   }
   },
   {
    "id": "W7171768288",
@@ -4246,7 +4264,7 @@
    "year": 2026,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 10,
+   "cited_by_count": 11,
    "is_oa": false,
    "author_count": 23,
    "first_author": "Shankar Siva",
@@ -4290,7 +4308,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Diana Ivonne Rodríguez Sánchez",
@@ -4611,6 +4629,31 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
+  },
+  {
+   "id": "W7225566754",
+   "doi": "https://doi.org/10.1016/s0167-8140(26)03802-8",
+   "title": "Integrating Clinical, Radiomics, and Deep Learning Features for 12-Month Overall Survival Prediction in NSCLC Patients Treated with Radiotherapy",
+   "publication_date": "2026-05-01",
+   "year": 2026,
+   "type": "conference-abstract",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 9,
+   "first_author": "Hemalatha Kanakarajan",
+   "last_author": "Margriet Maria Sitskoorn",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
   },
   {
    "id": "W7163381064",
@@ -6301,7 +6344,7 @@
    "year": 2026,
    "type": "conference-abstract",
    "journal": "Clinical Cancer Research",
-   "cited_by_count": 18,
+   "cited_by_count": 19,
    "is_oa": false,
    "author_count": 43,
    "first_author": "Robert‐Jan Schipper",
@@ -6540,9 +6583,9 @@
    }
   },
   {
-   "id": "W7127131484",
-   "doi": "https://doi.org/10.5281/zenodo.18455401",
-   "title": "Test case 4: Single source centered in a shielded applicator",
+   "id": "W7127133071",
+   "doi": "https://doi.org/10.5281/zenodo.18454897",
+   "title": "Test case 3 - Single source offset in a small water cube",
    "publication_date": "2026-02-02",
    "year": 2026,
    "type": "dataset",
@@ -6550,7 +6593,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 17,
-   "first_author": "Yunzhi Ma",
+   "first_author": "Facundo Ballester",
    "last_author": "Luc Beaulieu",
    "last_author_home": false,
    "maastro": true,
@@ -6565,9 +6608,9 @@
    }
   },
   {
-   "id": "W7127133071",
-   "doi": "https://doi.org/10.5281/zenodo.18454897",
-   "title": "Test case 3 - Single source offset in a small water cube",
+   "id": "W7127131484",
+   "doi": "https://doi.org/10.5281/zenodo.18455401",
+   "title": "Test case 4: Single source centered in a shielded applicator",
    "publication_date": "2026-02-02",
    "year": 2026,
    "type": "dataset",
@@ -6575,7 +6618,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 17,
-   "first_author": "Facundo Ballester",
+   "first_author": "Yunzhi Ma",
    "last_author": "Luc Beaulieu",
    "last_author_home": false,
    "maastro": true,
@@ -6921,7 +6964,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Journal of Imaging Informatics in Medicine",
-   "cited_by_count": 4,
+   "cited_by_count": 5,
    "is_oa": true,
    "author_count": 9,
    "first_author": "Hemalatha Kanakarajan",
@@ -7270,6 +7313,31 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
+  },
+  {
+   "id": "W7163792009",
+   "doi": null,
+   "title": "Preserving Ordinality in Diabetic Retinopathy Grading through a Distribution-Based Loss Function",
+   "publication_date": "2026-01-01",
+   "year": 2026,
+   "type": "conference-paper",
+   "journal": "Proceedings of Machine Learning Research",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 9,
+   "first_author": "Lena Stelter",
+   "last_author": "Sub Biology AI Technology For Life",
+   "last_author_home": false,
+   "maastro": false,
+   "divisions": [
+    "Imaging Innovation Research"
+   ],
+   "leaders": {
+    "Imaging Innovation Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
   },
   {
    "id": "W7117708698",
@@ -7831,7 +7899,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "is_oa": true,
    "author_count": 13,
    "first_author": "Dieuwke R. Mink van der Molen",
@@ -8299,7 +8367,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Physics in Medicine and Biology",
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Didier Lustermans",
@@ -9992,7 +10060,7 @@
    "year": 2025,
    "type": "review",
    "journal": "European Radiology",
-   "cited_by_count": 20,
+   "cited_by_count": 21,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Jona Shkurti",
@@ -10974,7 +11042,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 38,
+   "cited_by_count": 39,
    "is_oa": true,
    "author_count": 6,
    "first_author": "Lizza E.L. Hendriks",
@@ -11252,7 +11320,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Journal of the American Medical Informatics Association",
-   "cited_by_count": 23,
+   "cited_by_count": 24,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Melda Yeghaian",
@@ -11359,7 +11427,7 @@
    "year": 2025,
    "type": "book-chapter",
    "journal": "Studies in health technology and informatics",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 4,
    "first_author": "Johan van Soest",
@@ -11661,6 +11729,51 @@
    "leaders": {}
   },
   {
+   "id": "W4410559267",
+   "doi": "https://doi.org/10.1016/s0167-8140(25)02045-6",
+   "title": "Nationwide photon radiotherapy planning study for oesophageal cancer",
+   "publication_date": "2025-05-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 15,
+   "first_author": "Sabine Visser",
+   "last_author": "Christina T. Muijs",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4410559269",
+   "doi": "https://doi.org/10.1016/s0167-8140(25)02014-6",
+   "title": "Decoding AI-adoption in radiotherapy: A multi-case qualitative comparative analysis",
+   "publication_date": "2025-05-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 5,
+   "first_author": "Martijn Vroegindeweij",
+   "last_author": "Maria Jacobs",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Innovation Implementation Research"
+   ],
+   "leaders": {
+    "Innovation Implementation Research": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "Maria Jacobs",
+   "led_by_division": "Innovation Implementation Research"
+  },
+  {
    "id": "W4410559299",
    "doi": "https://doi.org/10.1016/j.ctro.2026.101163",
    "title": "3848 Outcomes after (chemo)radiotherapy for anal cancer – a nationwide cohort study",
@@ -11678,6 +11791,24 @@
    "divisions": [
     "Clinical Data Science"
    ],
+   "leaders": {}
+  },
+  {
+   "id": "W4410561788",
+   "doi": "https://doi.org/10.1016/s0167-8140(25)00347-0",
+   "title": "Radiotherapy quality assurance in PROTECT – a European randomised phase III-trial comparing proton and photon therapy in oesophageal cancer patients.",
+   "publication_date": "2025-05-01",
+   "year": 2025,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 17,
+   "first_author": "Camilla Skinnerup Byskov",
+   "last_author": "Lone Hoffmann",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
    "leaders": {}
   },
   {
@@ -11732,7 +11863,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Expert Systems with Applications",
-   "cited_by_count": 1,
+   "cited_by_count": 2,
    "is_oa": false,
    "author_count": 11,
    "first_author": "Xuewei Kang",
@@ -12764,7 +12895,7 @@
    "year": 2025,
    "type": "article",
    "journal": "JMIR Formative Research",
-   "cited_by_count": 31,
+   "cited_by_count": 33,
    "is_oa": true,
    "author_count": 4,
    "first_author": "Sander Puts",
@@ -13098,7 +13229,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Journal of Clinical Oncology",
-   "cited_by_count": 33,
+   "cited_by_count": 34,
    "is_oa": true,
    "author_count": 13,
    "first_author": "Jordi Remón",
@@ -13854,7 +13985,7 @@
    "year": 2024,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 9,
    "first_author": "Itske Fraterman",
@@ -13968,7 +14099,7 @@
    "year": 2024,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 101,
+   "cited_by_count": 102,
    "is_oa": false,
    "author_count": 68,
    "first_author": "Icro Meattini",
@@ -14209,7 +14340,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 19,
+   "cited_by_count": 20,
    "is_oa": true,
    "author_count": 18,
    "first_author": "Dirk Wagenaar",
@@ -15114,24 +15245,6 @@
    "leaders": {}
   },
   {
-   "id": "W4402907501",
-   "doi": "https://doi.org/10.1016/j.ijrobp.2024.07.2203",
-   "title": "Deep Learning Based Facial Age Phenotyping in a Large-Scale, Real-World Cancer Patient Population",
-   "publication_date": "2024-09-27",
-   "year": 2024,
-   "type": "conference-abstract",
-   "journal": "International Journal of Radiation Oncology*Biology*Physics",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 13,
-   "first_author": "Gavin Lee",
-   "last_author": "Raymond H. Mak",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4402909057",
    "doi": "https://doi.org/10.1016/j.ijrobp.2024.07.1858",
    "title": "Deep Learning Based Estimation of Facial Age for Prognostication in Patients with Early-Stage Non-Small Cell Lung Cancer Undergoing Definitive Stereotactic Body Radiotherapy",
@@ -15143,6 +15256,24 @@
    "is_oa": true,
    "author_count": 12,
    "first_author": "G. Lee",
+   "last_author": "Raymond H. Mak",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4402907501",
+   "doi": "https://doi.org/10.1016/j.ijrobp.2024.07.2203",
+   "title": "Deep Learning Based Facial Age Phenotyping in a Large-Scale, Real-World Cancer Patient Population",
+   "publication_date": "2024-09-27",
+   "year": 2024,
+   "type": "conference-abstract",
+   "journal": "International Journal of Radiation Oncology*Biology*Physics",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 13,
+   "first_author": "Gavin Lee",
    "last_author": "Raymond H. Mak",
    "last_author_home": false,
    "maastro": true,
@@ -15279,7 +15410,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Nature Medicine",
-   "cited_by_count": 158,
+   "cited_by_count": 159,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Peter de Gooyer",
@@ -16455,7 +16586,7 @@
    "year": 2024,
    "type": "article",
    "journal": "New England Journal of Medicine",
-   "cited_by_count": 615,
+   "cited_by_count": 619,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Myriam Chalabi",
@@ -16706,7 +16837,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Diseases of the Colon & Rectum",
-   "cited_by_count": 51,
+   "cited_by_count": 52,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Petra A. Custers",
@@ -16743,6 +16874,66 @@
    "leaders": {}
   },
   {
+   "id": "W4402044246",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)02882-2",
+   "title": "Trust in Artificial Intelligence in Radiotherapy: A Survey",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 1,
+   "is_oa": true,
+   "author_count": 6,
+   "first_author": "Luca M. Heising",
+   "last_author": "Maria Jacobs",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Clinical Data Science",
+    "Innovation Implementation Research",
+    "Physics Research"
+   ],
+   "leaders": {
+    "Physics Research": {
+     "position": "middle",
+     "maastricht": false
+    },
+    "Innovation Implementation Research": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "Maria Jacobs",
+   "led_by_division": "Innovation Implementation Research"
+  },
+  {
+   "id": "W4402036811",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)01192-7",
+   "title": "Enhancing Patient Participation in Healthcare: Comprehensive Approach at a Leading Radiation Clinic",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "conference-abstract",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 4,
+   "first_author": "Claudia J.W. Offermann",
+   "last_author": "Maria Jacobs",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [
+    "Innovation Implementation Research"
+   ],
+   "leaders": {
+    "Innovation Implementation Research": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "Maria Jacobs",
+   "led_by_division": "Innovation Implementation Research"
+  },
+  {
    "id": "W4396592229",
    "doi": "https://doi.org/10.1016/j.ejso.2024.108216",
    "title": "Development of an ai prediction model for arm lymphoedema following breast cancer surgery and radiotherapy",
@@ -16757,6 +16948,108 @@
    "last_author": "Chris J. Talbot",
    "last_author_home": false,
    "maastro": true,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W4402036321",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)01410-5",
+   "title": "Guidelines for dosimetric tracking using reference points in radiation oncology information systems",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 25,
+   "first_author": "Alon Witztum",
+   "last_author": "Charles S. Mayo",
+   "last_author_home": false,
+   "maastro": false,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W4402045107",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)02116-9",
+   "title": "Patients' perspectives on AI and decision making in cancer care",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 1,
+   "is_oa": false,
+   "author_count": 6,
+   "first_author": "Rianne Fijten",
+   "last_author": "Cheryl Roumen",
+   "last_author_home": false,
+   "maastro": false,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
+  },
+  {
+   "id": "W4402037646",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)00979-4",
+   "title": "External validation of an AI tool for the detection of radiotherapy errors- A multicentric study",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 8,
+   "first_author": "Petros Kalendralis",
+   "last_author": "Andre L.A.J. Dekker",
+   "last_author_home": true,
+   "maastro": false,
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {
+    "Clinical Data Science": {
+     "position": "last",
+     "maastricht": true
+    }
+   },
+   "led_by": "André Dekker",
+   "led_by_division": "Clinical Data Science"
+  },
+  {
+   "id": "W4402037750",
+   "doi": "https://doi.org/10.1016/s0167-8140(24)01347-1",
+   "title": "Development of an explainable AI Model for OS prediction in LA-NSCLC patients receiving RT",
+   "publication_date": "2024-05-01",
+   "year": 2024,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 5,
+   "first_author": "Zhen Zhang",
+   "last_author": "Lujun Zhao",
+   "last_author_home": false,
+   "maastro": false,
    "divisions": [
     "Clinical Data Science"
    ],
@@ -17055,7 +17348,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Multiple Sclerosis and Related Disorders",
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "is_oa": true,
    "author_count": 9,
    "first_author": "Jalal Dahham",
@@ -17458,7 +17751,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Clinical Oncology",
-   "cited_by_count": 22,
+   "cited_by_count": 23,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Matthew Field",
@@ -17537,7 +17830,7 @@
    "year": 2024,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 26,
+   "cited_by_count": 27,
    "is_oa": true,
    "author_count": 8,
    "first_author": "Laurens Topff",
@@ -17797,7 +18090,7 @@
    "year": 2024,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 144,
+   "cited_by_count": 146,
    "is_oa": false,
    "author_count": 35,
    "first_author": "Shankar Siva",
@@ -17859,7 +18152,7 @@
    "year": 2024,
    "type": "review",
    "journal": "npj Precision Oncology",
-   "cited_by_count": 38,
+   "cited_by_count": 39,
    "is_oa": true,
    "author_count": 12,
    "first_author": "Marta Ligero",
@@ -18315,7 +18608,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Insights into Imaging",
-   "cited_by_count": 377,
+   "cited_by_count": 378,
    "is_oa": true,
    "author_count": 60,
    "first_author": "Burak Koçak",
