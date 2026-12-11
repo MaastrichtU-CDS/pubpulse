@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:43:31+00:00",
+ "generated": "2026-12-11T22:44:02+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -12,7 +12,7 @@
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "baseline": false,
   "new_count": 0,
   "new_ids": [],
@@ -1273,8 +1273,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1304,8 +1304,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 19,
     "recent_shared_papers": 15,
@@ -1352,8 +1352,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 17,
     "recent_shared_papers": 3,
@@ -1385,8 +1385,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -1419,8 +1419,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -1452,11 +1452,11 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
-    "shared_papers": 5,
-    "recent_shared_papers": 4,
+    "shared_papers": 4,
+    "recent_shared_papers": 3,
     "last_collaboration_date": "2025-07-04",
     "followup_until": "2027-07-04",
     "current_coauthors": [
@@ -1486,8 +1486,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1514,8 +1514,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -1544,8 +1544,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -1574,8 +1574,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1602,8 +1602,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1630,8 +1630,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1658,8 +1658,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1686,8 +1686,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1716,8 +1716,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 2,
@@ -1747,8 +1747,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1775,8 +1775,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1803,8 +1803,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1831,8 +1831,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1859,8 +1859,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1887,8 +1887,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1917,8 +1917,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 9,
     "recent_shared_papers": 3,
@@ -1952,8 +1952,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 0,
@@ -1982,8 +1982,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 5,
@@ -2019,8 +2019,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2047,8 +2047,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2075,8 +2075,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2105,8 +2105,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2136,8 +2136,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2164,8 +2164,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2194,8 +2194,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -2225,8 +2225,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2253,8 +2253,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2281,8 +2281,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2311,8 +2311,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 0,
@@ -2343,8 +2343,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2377,8 +2377,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -2410,8 +2410,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2438,8 +2438,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2466,8 +2466,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2494,8 +2494,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2522,8 +2522,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2550,8 +2550,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2578,8 +2578,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2606,8 +2606,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2634,8 +2634,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2662,8 +2662,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2690,8 +2690,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2720,8 +2720,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2753,8 +2753,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2784,8 +2784,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 6,
     "recent_shared_papers": 5,
@@ -2823,8 +2823,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2858,8 +2858,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2890,8 +2890,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 5,
@@ -2924,8 +2924,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2954,8 +2954,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 1,
@@ -2984,8 +2984,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3014,8 +3014,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -3044,8 +3044,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3072,8 +3072,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3100,8 +3100,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3128,8 +3128,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3156,8 +3156,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3187,10 +3187,10 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
-    "shared_papers": 6,
+    "shared_papers": 5,
     "recent_shared_papers": 4,
     "last_collaboration_date": "2026-01-20",
     "followup_until": "2028-01-20",
@@ -3217,8 +3217,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3245,8 +3245,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3273,8 +3273,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3301,8 +3301,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3331,8 +3331,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3363,8 +3363,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3391,8 +3391,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3419,8 +3419,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3447,8 +3447,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3477,8 +3477,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3507,8 +3507,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3538,8 +3538,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3566,8 +3566,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3594,8 +3594,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3622,8 +3622,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3650,8 +3650,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3678,8 +3678,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3706,8 +3706,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3736,11 +3736,11 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
-    "shared_papers": 12,
-    "recent_shared_papers": 10,
+    "shared_papers": 11,
+    "recent_shared_papers": 9,
     "last_collaboration_date": "2026-11-10",
     "followup_until": "2028-11-10",
     "current_coauthors": [
@@ -3778,8 +3778,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3810,8 +3810,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3840,8 +3840,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 0,
@@ -3871,8 +3871,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -3904,10 +3904,10 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
-    "shared_papers": 22,
+    "shared_papers": 21,
     "recent_shared_papers": 15,
     "last_collaboration_date": "2026-07-01",
     "followup_until": "2028-07-01",
@@ -3945,10 +3945,10 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
-    "shared_papers": 8,
+    "shared_papers": 7,
     "recent_shared_papers": 4,
     "last_collaboration_date": "2026-01-06",
     "followup_until": "2028-01-06",
@@ -3979,8 +3979,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-10",
-    "window_start": "2024-12-10",
+    "checked_at": "2026-12-11",
+    "window_start": "2024-12-11",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 3,
@@ -8204,7 +8204,7 @@
     "Mass General Brigham",
     "Department of Radiation Oncology, Mass General Brigham Cancer Institute, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA, USA; Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA. Electronic address: rmak@partners.org"
    ],
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "abstract": "BACKGROUND: Facial appearance offers a non-invasive window into health. We built Foundation Artificial Intelligence for Health Recognition-Face (FAHR-Face), a foundation model trained on more than 40 million facial photographs and fine-tuned it for two distinct tasks: biological age estimation (FAHR-FaceAge) and survival prediction (FAHR-FaceSurvival). METHODS: FAHR-FaceAge underwent two-stage, age-balanced fine-tuning on ten public image datasets; FAHR-FaceSurvival was fine-tuned on 34 363 photographs of patients with cancer. Model robustness (cosmetic surgery, make-up, pose, and lighting) and independence (attention mapping) were tested. Both models were clinically tested in two independent cancer patient datasets with survival analysed by multivariate Cox models and adjusted for clinical prognostic factors. FINDINGS: For age estimation, FAHR-FaceAge had the lowest mean absolute error of 5·1 years on public datasets, outperforming benchmark models and maintaining accuracy across the full human lifespan. In patients with cancer, FAHR-FaceAge outperformed a previous age estimation model in survival prognostication. FAHR-FaceSurvival showed robust prediction of mortality, and the highest-risk quartile had more than triple the mortality of the lowest (adjusted hazard ratio 3·23; p<0·0001). These findings were validated in the independent cohort and both models showed generalisability across age, sex, race, and cancer subgroups. The two algorithms provided distinct, complementary prognostic information; attention mapping revealed that each model relied on distinct facial regions. The combination of FAHR-FaceAge and FAHR-FaceSurvival improved prognostic accuracy. INTERPRETATION: A single foundation model can generate inexpensive, scalable facial biomarkers that capture both biological ageing and disease-related mortality risk. The foundation model enabled effective training by use of relatively small clinical datasets. Routine quantitative facial analysis could enhance risk stratification when traditional biomarkers are unavailable. FUNDING: EU European Research Council.",
    "verified": true,
    "counted_members": [
@@ -10525,7 +10525,12 @@
    "journal": "Information Systems Journal",
    "source_id": "S92260147",
    "source_type": "journal",
-   "biblio": {},
+   "biblio": {
+    "volume": "37",
+    "issue": "1",
+    "first_page": "50",
+    "last_page": "71"
+   },
    "landing_url": "https://doi.org/10.1111/isj.70049",
    "is_oa": true,
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/isj.70049",
@@ -15269,7 +15274,6 @@
       "Tianjin Medical University Cancer Institute and Hospital",
       "Zhejiang Cancer Hospital",
       "Maastro Clinic",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Tianjin Medical University",
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, Netherlands",
@@ -15322,7 +15326,6 @@
      "Tianjin Medical University Cancer Institute and Hospital",
      "Zhejiang Cancer Hospital",
      "Maastro Clinic",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Tianjin Medical University",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, Netherlands",
@@ -15348,7 +15351,6 @@
    "senior_affiliations": [
     "Chinese Academy of Sciences",
     "Zhejiang Cancer Hospital",
-    "Hangzhou Cancer Hospital",
     "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
     "Department of Radiation Oncology, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Zhejiang Key Laboratory of Particle Radiotherapy Equipment, Hangzhou, China"
    ],
@@ -16704,7 +16706,7 @@
     "Tilburg University",
     "Department of Cognitive Neuropsychology, Tilburg University, Tilburg, The Netherlands"
    ],
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "abstract": "Accurate estimation of Overall Survival (OS) in Non-Small Cell Lung Cancer (NSCLC) patients provides critical insights for treatment planning. While previous studies have shown that radiomics or Deep Learning (DL) features improved prediction accuracy, this study aimed to evaluate whether a model that integrates clinical, radiomics, DL, and dosimetric features outperforms other models developed with only a subset of these features. We collected pre-treatment lung CT scans and clinical data for 219 NSCLC patients from the Maastro Clinic: 183 for training and 36 for testing. Radiomics features were extracted using the Python radiomics feature extractor, and DL and dose features were obtained using a 3D ResNet model. An ensemble model comprising XGB and NN classifiers was developed using: (1) clinical features only; (2) clinical and radiomics features; (3) clinical and DL features; (4) clinical and dose features, and (5) clinical, radiomics, dose and DL features. The performance metrics were evaluated for the test and K-fold cross-validation data sets. The prediction model utilizing only clinical variables provided an Area Under the Receiver Operating Characteristic Curve (AUC) of 0.71 and a test accuracy of 72.73%. The best performance came from combining clinical, radiomics, dose and DL features (AUC: 0.84, accuracy: 88.64%). World Health Organisation Performance Status emerged as the factor with the highest importance for the combined model. Integrating radiomics, dose and DL features with clinical characteristics improved the prediction of OS after radiotherapy for NSCLC patients. The increased accuracy of our integrated model could enable personalized, risk-based treatment planning, guiding clinicians toward more effective interventions, improved patient outcomes and enhanced quality of life.",
    "verified": true,
    "counted_members": [
@@ -17359,123 +17361,6 @@
    "listed_elsewhere": true,
    "first_seen": "2026-10-21",
    "other_group": "Frank Verhaegen",
-   "journal_impact": null,
-   "journal_h_index": null
-  },
-  {
-   "id": "W7131658243",
-   "openalex_url": "https://openalex.org/W7131658243",
-   "doi": "https://doi.org/10.2139/ssrn.6221484",
-   "title": "Outcomes after (chemo)radiotherapy for anal cancer – a nationwide cohort study",
-   "publication_date": "2026-01-01",
-   "year": 2026,
-   "type": "preprint",
-   "journal": "SSRN Electronic Journal",
-   "source_id": "S4210172589",
-   "source_type": "repository",
-   "biblio": {},
-   "landing_url": "https://doi.org/10.2139/ssrn.6221484",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.2139/ssrn.6221484",
-   "license": null,
-   "pdf_url": null,
-   "authors": [
-    "Charlotte Leonore Deijen",
-    "Maaike Berbée",
-    "Elisabeth D. Geijsen",
-    "Karen J. Neelis",
-    "Leonard Wee",
-    "Marjolein Bakker-van der Jagt",
-    "Anniek H. Boer",
-    "Heleen M. Ceha",
-    "Jeltsje S. Cnossen",
-    "Martijn Intven",
-    "Tilly Leseman-Hoogenboom",
-    "G. Ebrahimi",
-    "Karin Müller",
-    "Vera Oppedijk",
-    "Onne Reerink",
-    "Heidi Rütten",
-    "Patty H. Spruit",
-    "Baukelien van Triest"
-   ],
-   "author_members": [
-    null,
-    null,
-    null,
-    null,
-    "leonard-wee",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "author_profiles": {
-    "leonard-wee": {
-     "openalex_id": "A5004688031",
-     "orcid": "0000-0003-1612-9055",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University",
-      "Maastricht University - GROW School for Oncology and Reproduction"
-     ]
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18
-   ],
-   "author_count": 18,
-   "group_members": [
-    "leonard-wee"
-   ],
-   "member_affiliations": {
-    "leonard-wee": [
-     "Maastricht University",
-     "Maastricht University - GROW School for Oncology and Reproduction"
-    ]
-   },
-   "affiliation_status": {
-    "leonard-wee": "verified"
-   },
-   "senior_affiliations": [
-    "The Netherlands Cancer Institute",
-    "Netherlands Cancer Institute"
-   ],
-   "cited_by_count": 1,
-   "abstract": null,
-   "verified": true,
-   "counted_members": [
-    "leonard-wee"
-   ],
-   "counted": true,
-   "listed_elsewhere": false,
-   "first_seen": "2026-10-21",
    "journal_impact": null,
    "journal_h_index": null
   },
@@ -19998,7 +19883,6 @@
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
       "Maastro Clinic",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, 310022, Hangzhou, China, Zhejiang"
@@ -20023,7 +19907,6 @@
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
       "Maastro Clinic",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, 310022, Hangzhou, China, Zhejiang"
@@ -20079,7 +19962,6 @@
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
      "Maastro Clinic",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, 310022, Hangzhou, China, Zhejiang"
@@ -20094,7 +19976,6 @@
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
      "Maastro Clinic",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, 310022, Hangzhou, China, Zhejiang"
@@ -20119,7 +20000,6 @@
    },
    "senior_affiliations": [
     "Zhejiang Cancer Hospital",
-    "Wenzhou Central Hospital",
     "Postgraduate training base Alliance of Wenzhou Medical University (Zhejiang Cancer Hospital), 310022, Hangzhou, Zhejiang, China. luhy@zjcc.org.cn",
     "Postgraduate training base Alliance of Wenzhou Medical University (Zhejiang Cancer Hospital), 310022, Hangzhou, Zhejiang, China"
    ],
@@ -21311,7 +21191,6 @@
       "Chinese Academy of Sciences",
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, China; Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands. Electronic address: zhen.zhang@maastro.nl"
      ]
@@ -21347,7 +21226,6 @@
      "Chinese Academy of Sciences",
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, China; Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands. Electronic address: zhen.zhang@maastro.nl"
     ]
@@ -21360,7 +21238,6 @@
    "senior_affiliations": [
     "Chinese Academy of Sciences",
     "Zhejiang Cancer Hospital",
-    "Hangzhou Cancer Hospital",
     "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
     "Nanjing Medical University",
     "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, China; School of Public Health, Nanjing Medical University, Nanjing, Jiangsu 211166, China. Electronic address: zhuji@zjcc.org.cn"
@@ -22450,7 +22327,7 @@
     "Orit Kaidar‐Person",
     "André Pfob",
     "Vincenzo Valentini",
-    "Marianne  Camille Aznar",
+    "Marianne Camille Aznar",
     "Andre L.A.J. Dekker",
     "Icro Meattini",
     "Jana de Boniface",
@@ -23585,7 +23462,7 @@
     "Southern Medical University",
     "Department of Radiology, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou, China; Guangdong Provincial Key Laboratory of Artificial Intelligence in Medical Image Analysis and Application, Guangzhou, China. Electronic address: liuzaiyi@gdph.org.cn"
    ],
-   "cited_by_count": 50,
+   "cited_by_count": 51,
    "abstract": "BACKGROUND: Current risk stratification for stage II colorectal cancer (CRC) has limited accuracy in identifying patients who would benefit from adjuvant chemotherapy, leading to potential overtreatment or undertreatment. We aimed to develop a more precise risk stratification system by integrating artificial intelligence-based imaging analysis with pathological markers. PATIENTS AND METHODS: We analyzed 2992 stage II CRC patients from 12 centers. A deep learning classifier (Swin Transformer Assisted Risk-stratification for CRC, STAR-CRC) was developed using multi-planar computed tomography (CT) images from 1587 patients (training : internal validation = 7 : 3) and validated in 1405 patients from eight independent centers, which stratified patients into low-, uncertain-, and high-risk groups. To further refine the uncertain-risk group, a composite score based on pathological markers (pT4 stage, number of lymph nodes sampled, perineural invasion, and lymphovascular invasion) was applied, forming the Intelligent Risk Integration System for stage II Colorectal Cancer (IRIS-CRC). IRIS-CRC was compared against the guideline-based risk stratification system (GRSS-CRC) for prediction performance and validated in the validation dataset. RESULTS: IRIS-CRC stratified patients into four prognostic groups with distinct 3-year disease-free survival rates (≥95%, 95%-75%, 75%-55%, ≤55%). Upon external validation, compared with GRSS-CRC, IRIS-CRC downstaged 27.1% of high-risk patients into the favorable group, and upstaged 6.5% of low-risk patients into the very poor prognosis group who might require more aggressive treatment. In the GRSS-CRC intermediate-risk group of the external validation dataset, IRIS-CRC reclassified 40.1% as favorable prognosis and 7.0% as very poor prognosis. IRIS-CRC's performance maintained generalizability in both chemotherapy and non-chemotherapy cohorts. CONCLUSIONS: IRIS-CRC offers a more precise and personalized risk assessment than current guideline-based risk factors, potentially sparing low-risk patients from unnecessary adjuvant chemotherapy while identifying high-risk individuals for more aggressive treatment. This novel approach holds promise for improving clinical decision-making and outcomes in stage II CRC.",
    "verified": true,
    "counted_members": [
@@ -24857,8 +24734,7 @@
    "biblio": {
     "volume": "169",
     "issue": "1",
-    "first_page": "S",
-    "last_page": "290"
+    "first_page": "S-290"
    },
    "landing_url": "https://doi.org/10.1016/s0016-5085(25)01611-7",
    "is_oa": true,
@@ -25078,10 +24954,10 @@
     "last_page": "S1034"
    },
    "landing_url": "https://doi.org/10.1016/s0167-8140(25)01096-5",
-   "is_oa": false,
-   "oa_url": null,
-   "license": null,
-   "pdf_url": null,
+   "is_oa": true,
+   "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2025/01/29/2025.01.29.25321214.full.pdf",
+   "license": "cc-by",
+   "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2025/01/29/2025.01.29.25321214.full.pdf",
    "authors": [
     "Varsha Gouthamchand",
     "Benedetta Gottardelli",
@@ -25131,43 +25007,78 @@
      "openalex_id": "A5011282185",
      "orcid": "0000-0002-4756-2866",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     },
     "umesh-kumar-baburao-sherkhane": {
      "openalex_id": "A5036827029",
      "orcid": "0000-0002-3953-2392",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Tata Memorial Hospital",
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     },
     "joshi-hogenboom": {
      "openalex_id": "A5010896466",
      "orcid": "0000-0003-1278-3295",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     },
     "ashish-jha": {
      "openalex_id": null,
      "orcid": null,
      "match": "name",
-     "affiliations": []
+     "affiliations": [
+      "Homi Bhabha National Institute",
+      "Tata Memorial Hospital",
+      "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
+      "Homi Bhabha National Institute (HBNI), Deemed University, Mumbai, India"
+     ]
     },
     "andre-dekker": {
      "openalex_id": "A5013513157",
      "orcid": "0000-0002-0422-7996",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Maastro Clinic",
+      "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     },
     "johan-van-soest": {
      "openalex_id": "A5034589930",
      "orcid": "0000-0003-2548-0330",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastricht University",
+      "Maastro Clinic",
+      "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     },
     "leonard-wee": {
      "openalex_id": "A5004688031",
      "orcid": "0000-0003-1612-9055",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastricht University Medical Centre",
+      "Maastro Clinic",
+      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+     ]
     }
    },
    "author_positions": [
@@ -25194,6 +25105,7 @@
    ],
    "author_count": 20,
    "group_members": [
+    "varsha-gouthamchand",
     "umesh-kumar-baburao-sherkhane",
     "joshi-hogenboom",
     "andre-dekker",
@@ -25201,24 +25113,61 @@
     "leonard-wee"
    ],
    "member_affiliations": {
-    "umesh-kumar-baburao-sherkhane": [],
-    "joshi-hogenboom": [],
-    "andre-dekker": [],
-    "johan-van-soest": [],
-    "leonard-wee": []
+    "varsha-gouthamchand": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ],
+    "umesh-kumar-baburao-sherkhane": [
+     "Tata Memorial Hospital",
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ],
+    "joshi-hogenboom": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ],
+    "andre-dekker": [
+     "Maastricht University Medical Centre",
+     "Maastricht University",
+     "Maastro Clinic",
+     "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ],
+    "johan-van-soest": [
+     "Maastricht University Medical Centre",
+     "Maastricht University",
+     "Maastro Clinic",
+     "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ],
+    "leonard-wee": [
+     "Maastricht University Medical Centre",
+     "Maastro Clinic",
+     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+    ]
    },
    "affiliation_status": {
-    "umesh-kumar-baburao-sherkhane": "unknown",
-    "joshi-hogenboom": "unknown",
-    "andre-dekker": "unknown",
-    "johan-van-soest": "unknown",
-    "leonard-wee": "unknown"
+    "varsha-gouthamchand": "verified",
+    "umesh-kumar-baburao-sherkhane": "verified",
+    "joshi-hogenboom": "verified",
+    "andre-dekker": "verified",
+    "johan-van-soest": "verified",
+    "leonard-wee": "verified"
    },
-   "senior_affiliations": [],
-   "cited_by_count": 0,
+   "senior_affiliations": [
+    "Maastricht University Medical Centre",
+    "Maastro Clinic",
+    "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
+   ],
+   "cited_by_count": 3,
    "abstract": null,
-   "verified": false,
+   "verified": true,
    "counted_members": [
+    "varsha-gouthamchand",
     "umesh-kumar-baburao-sherkhane",
     "joshi-hogenboom",
     "andre-dekker",
@@ -25807,7 +25756,7 @@
     "The Netherlands Cancer Institute",
     "Department of Radiation Oncology, Netherlands Cancer Institute, Amsterdam, the Netherlands"
    ],
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "abstract": "Introduction: Due to the rarity of anal cancer, real-world data on treatment outcomes are scarce. However, its incidence is increasing in the Netherlands with > 300 new cases and 70 deaths yearly. Standard of care consists of chemoradiotherapy (CRT) or radiotherapy alone (RT). The primary objective of our nationwide study was two-fold; to evaluate real-world outcomes after curatively intended CRT/RT for anal squamous cell carcinoma (ASCC), and to create a large, high-quality dataset as a national benchmark to guide future prospective research. Material and methods: Data were collected retrospectively from 16 Dutch institutions treating ASCC between 2015 and 2018. Primary endpoint was locoregional recurrence free survival (LRFS). Secondary endpoints were overall survival (OS), disease specific survival (DSS), colostomy free survival (CFS), complete response (CR) and toxicity. Results: A total of 462 patients were analysed. Most patients received CRT (85%), with mitomycin-capecitabine as a radiosensitizer in 86% of cases. After median follow-up of 5 years, LRFS for all patients was 80% at 3 years and 78% at 5 years. In total 82% of patients had reached CR, with a median interval to define CR of 3 months. At 3 years, OS, DSS and CFS were 78%, 86% and 88%, respectively. Conclusion: These real-world data demonstrate that curatively intended CRT/RT for ASCC results in LRFS of 80% at 3 years. Organ preservation outcomes were favourable with a CFS of 88% at 3 years. These findings support the current treatment approach as the reference standard for these patients and provide a national benchmark to guide future prospective research.",
    "verified": true,
    "counted_members": [
@@ -26890,7 +26839,6 @@
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
       "Maastro Clinic",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht 6229 ET, The Netherlands",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, People's Republic of China",
@@ -26928,7 +26876,6 @@
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
      "Maastro Clinic",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht 6229 ET, The Netherlands",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, People's Republic of China",
@@ -27388,7 +27335,7 @@
     "Zhejiang Key Laboratory of Prevention Diagnosis and Therapy for Gastrointestinal Cancer, Hangzhou, Zhejiang, China",
     "Zhejiang Cancer Hospital,Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, China jiyl@zjcc.org.cn jiangyh@zjcc.org.cn"
    ],
-   "cited_by_count": 78,
+   "cited_by_count": 79,
    "abstract": "BACKGROUND: Accurate prediction of pathologic complete response (pCR) following neoadjuvant immunotherapy combined with chemotherapy (nICT) is crucial for tailoring patient care in esophageal squamous cell carcinoma (ESCC). This study aimed to develop and validate a deep learning model using a novel voxel-level radiomics approach to predict pCR based on preoperative CT images. METHODS: In this multicenter, retrospective study, 741 patients with ESCC who underwent nICT followed by radical esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (469 patients) and an internal validation set (118 patients) while the data from the other two centers was used as external validation sets (120 and 34 patients, respectively). The deep learning model, Vision-Mamba, integrated voxel-level radiomics feature maps and CT images for pCR prediction. Additionally, other commonly used deep learning models, including 3D-ResNet and Vision Transformer, as well as traditional radiomics methods, were developed for comparison. Model performance was evaluated using accuracy, area under the curve (AUC), sensitivity, specificity, and prognostic stratification capabilities. The SHapley Additive exPlanations analysis was employed to interpret the model's predictions. RESULTS: The Vision-Mamba model demonstrated robust predictive performance in the training set (accuracy: 0.89, AUC: 0.91, sensitivity: 0.82, specificity: 0.92) and validation sets (accuracy: 0.83-0.91, AUC: 0.83-0.92, sensitivity: 0.73-0.94, specificity: 0.84-1.0). The model outperformed other deep learning models and traditional radiomics methods. The model's ability to stratify patients into high and low-risk groups was validated, showing superior prognostic stratification compared with traditional methods. SHAP provided quantitative and visual model interpretation. CONCLUSIONS: We present a voxel-level radiomics-based deep learning model to predict pCR to neoadjuvant immunotherapy combined with chemotherapy based on pretreatment diagnostic CT images with high accuracy and robustness. This model could provide a promising tool for individualized management of patients with ESCC.",
    "verified": true,
    "counted_members": [
@@ -28522,320 +28469,6 @@
    "journal_h_index": 132
   },
   {
-   "id": "W4406965862",
-   "openalex_url": "https://openalex.org/W4406965862",
-   "doi": "https://doi.org/10.31219/osf.io/7skmc_v2",
-   "title": "The Epistemic Cost of Opacity: Why Medical Doctors Do Not Know when They Rely on Artificial Intelligence",
-   "publication_date": "2025-01-30",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "OSF Preprints (OSF Preprints)",
-   "source_id": "S4306401127",
-   "source_type": "repository",
-   "biblio": {},
-   "landing_url": "https://doi.org/10.31219/osf.io/7skmc_v2",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.31219/osf.io/7skmc_v2",
-   "license": "cc-by",
-   "pdf_url": null,
-   "authors": [
-    "Rianne Fijten",
-    "Eva Schmidt",
-    "Paul Martin Putora"
-   ],
-   "author_members": [
-    "rianne-fijten",
-    null,
-    null
-   ],
-   "author_profiles": {
-    "rianne-fijten": {
-     "openalex_id": "A5081642553",
-     "orcid": "0000-0002-1964-6317",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Department of Radiation Oncology (MAASTRO) , GROW School for Oncology and Reproduction , Maastricht University Medical Center , Maastricht , Netherlands"
-     ]
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3
-   ],
-   "author_count": 3,
-   "group_members": [
-    "rianne-fijten"
-   ],
-   "member_affiliations": {
-    "rianne-fijten": [
-     "Maastricht University Medical Centre",
-     "Department of Radiation Oncology (MAASTRO) , GROW School for Oncology and Reproduction , Maastricht University Medical Center , Maastricht , Netherlands"
-    ]
-   },
-   "affiliation_status": {
-    "rianne-fijten": "verified"
-   },
-   "senior_affiliations": [
-    "University of Bern",
-    "Kantonsspital St. Gallen",
-    "University Hospital of Bern",
-    "Department of Radiation Oncology , Inselspital , Bern University Hospital and University of Bern , Bern , Switzerland",
-    "Department of Radiation Oncology , Kantonsspital St. Gallen , St. Gallen , Switzerland"
-   ],
-   "cited_by_count": 0,
-   "abstract": "Artificial intelligent (AI) systems used in medicine are often very reliable and accurate, but at the price of their being increasingly opaque. This raises the question whether a system’s opacity undermines the ability of medical doctors to acquire knowledge on the basis of its outputs. We investigate this question by focusing on a case in which a patient’s risk of recur-ring breast cancer is predicted by an opaque AI system. We argue that, given the system’s opacity, as well as the possibility of malfunctioning AI systems, practitioners’ inability to check the correctness of their outputs, and the high stakes of such cases, the knowledge of medical practitioners is indeed undermined. They are lucky to form true beliefs based on the AI systems’ outputs, and knowledge is incompatible with luck. We supplement this claim with a specific version of the Safety condition on knowledge to account for how knowledge is un-dermined by opacity. We argue that, relative to the perspective of the medical doctor in our example case, his relevant beliefs could easily be false, and this despite his evidence that the AI system functions reliably. Assuming that Safety is necessary for knowledge, the practition-er therefore doesn’t know. We address two objections to our proposal before turning to prac-tical suggestions for improving the epistemic situation of medical doctors.",
-   "verified": true,
-   "counted_members": [
-    "rianne-fijten"
-   ],
-   "counted": true,
-   "listed_elsewhere": false,
-   "first_seen": "2026-10-21",
-   "journal_impact": null,
-   "journal_h_index": null
-  },
-  {
-   "id": "W4407004157",
-   "openalex_url": "https://openalex.org/W4407004157",
-   "doi": "https://doi.org/10.1101/2025.01.29.25321214",
-   "title": "Federated Prediction Models and External Validation for Radiotherapy Outcomes in Oropharyngeal Cancer using F.A.I.R. Clinical and Radiomics Data",
-   "publication_date": "2025-01-29",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "medRxiv",
-   "source_id": "S3005729997",
-   "source_type": "repository",
-   "biblio": {},
-   "landing_url": "https://doi.org/10.1101/2025.01.29.25321214",
-   "is_oa": true,
-   "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2025/01/29/2025.01.29.25321214.full.pdf",
-   "license": "cc-by",
-   "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2025/01/29/2025.01.29.25321214.full.pdf",
-   "authors": [
-    "Varsha Gouthamchand",
-    "Benedetta Gottardelli",
-    "Gauri Kulkarni",
-    "Umesh B. Sherkhane",
-    "Joshi Hogenboom",
-    "Rajamenakshi Subramanian",
-    "Ashish Kumar Jha",
-    "Sneha Mithun",
-    "Nilendu C. Purandare",
-    "Jai Prakash Agarwal",
-    "Krithikaa Sekar",
-    "G.R. Lohith",
-    "Sarbani Ghosh Laskar",
-    "Shwetabh Sinha",
-    "Frank J P Hoebers",
-    "Venkatesh Rangarajan",
-    "Gaur Sunder",
-    "Andre L.A.J. Dekker",
-    "Johan van Soest",
-    "Leonard Wee"
-   ],
-   "author_members": [
-    "varsha-gouthamchand",
-    null,
-    null,
-    "umesh-kumar-baburao-sherkhane",
-    "joshi-hogenboom",
-    null,
-    "ashish-jha",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "andre-dekker",
-    "johan-van-soest",
-    "leonard-wee"
-   ],
-   "author_profiles": {
-    "varsha-gouthamchand": {
-     "openalex_id": "A5011282185",
-     "orcid": "0000-0002-4756-2866",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastro Clinic",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    },
-    "umesh-kumar-baburao-sherkhane": {
-     "openalex_id": "A5036827029",
-     "orcid": "0000-0002-3953-2392",
-     "match": "openalex",
-     "affiliations": [
-      "Tata Memorial Hospital",
-      "Maastricht University Medical Centre",
-      "Maastro Clinic",
-      "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    },
-    "joshi-hogenboom": {
-     "openalex_id": "A5010896466",
-     "orcid": "0000-0003-1278-3295",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastro Clinic",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    },
-    "ashish-jha": {
-     "openalex_id": null,
-     "orcid": null,
-     "match": "name",
-     "affiliations": [
-      "Homi Bhabha National Institute",
-      "Tata Memorial Hospital",
-      "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
-      "Homi Bhabha National Institute (HBNI), Deemed University, Mumbai, India"
-     ]
-    },
-    "andre-dekker": {
-     "openalex_id": "A5013513157",
-     "orcid": "0000-0002-0422-7996",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastricht University",
-      "Maastro Clinic",
-      "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    },
-    "johan-van-soest": {
-     "openalex_id": "A5034589930",
-     "orcid": "0000-0003-2548-0330",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastricht University",
-      "Maastro Clinic",
-      "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    },
-    "leonard-wee": {
-     "openalex_id": "A5004688031",
-     "orcid": "0000-0003-1612-9055",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastro Clinic",
-      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-     ]
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20
-   ],
-   "author_count": 20,
-   "group_members": [
-    "varsha-gouthamchand",
-    "umesh-kumar-baburao-sherkhane",
-    "joshi-hogenboom",
-    "andre-dekker",
-    "johan-van-soest",
-    "leonard-wee"
-   ],
-   "member_affiliations": {
-    "varsha-gouthamchand": [
-     "Maastricht University Medical Centre",
-     "Maastro Clinic",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ],
-    "umesh-kumar-baburao-sherkhane": [
-     "Tata Memorial Hospital",
-     "Maastricht University Medical Centre",
-     "Maastro Clinic",
-     "Department of Nuclear Medicine and Molecular Imaging, Tata Memorial Hospital, Mumbai, India",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ],
-    "joshi-hogenboom": [
-     "Maastricht University Medical Centre",
-     "Maastro Clinic",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ],
-    "andre-dekker": [
-     "Maastricht University Medical Centre",
-     "Maastricht University",
-     "Maastro Clinic",
-     "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ],
-    "johan-van-soest": [
-     "Maastricht University Medical Centre",
-     "Maastricht University",
-     "Maastro Clinic",
-     "Brightlands Institute for Smart Society, Faculty of Science and Engineering, Maastricht University, Heerlen, The Netherlands",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ],
-    "leonard-wee": [
-     "Maastricht University Medical Centre",
-     "Maastro Clinic",
-     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-    ]
-   },
-   "affiliation_status": {
-    "varsha-gouthamchand": "verified",
-    "umesh-kumar-baburao-sherkhane": "verified",
-    "joshi-hogenboom": "verified",
-    "andre-dekker": "verified",
-    "johan-van-soest": "verified",
-    "leonard-wee": "verified"
-   },
-   "senior_affiliations": [
-    "Maastricht University Medical Centre",
-    "Maastro Clinic",
-    "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
-   ],
-   "cited_by_count": 3,
-   "abstract": "Development and validation of outcome prediction models in multi-centric cancer datasets are essential to ensure their applicability and accuracy across diverse populations. This study addresses the challenges of model generalizability in Head and Neck cancer research by utilizing combined clinical and radiomics data from centers in India and the Netherlands, following Findable-Accessible-Interoperable-Reusable (F.A.I.R.) data principles. We use Vantage6, a federated learning software infrastructure that implements the Personal Health Train (PHT) paradigm to ensure data privacy and security during collaborative research. Correlation-based Feature Selection (CFS) and LASSO regularized Cox regression were used to identify key features in training Cox proportional hazards models to predict Overall Survival (OS), Distant Metastasis (DM), and Locoregional Recurrence (LRR) in six datasets totaling 1131 oropharyngeal cancer patients. Our results highlight the efficacy of federated learning in providing a secure environment for multi-centric cancer research, enabling the development and validation of predictive models while upholding patient data confidentiality.",
-   "verified": true,
-   "counted_members": [
-    "varsha-gouthamchand",
-    "umesh-kumar-baburao-sherkhane",
-    "joshi-hogenboom",
-    "andre-dekker",
-    "johan-van-soest",
-    "leonard-wee"
-   ],
-   "counted": true,
-   "listed_elsewhere": false,
-   "first_seen": "2026-10-21",
-   "journal_impact": null,
-   "journal_h_index": null
-  },
-  {
    "id": "W4406527698",
    "openalex_url": "https://openalex.org/W4406527698",
    "doi": "https://doi.org/10.1186/s13014-025-02583-1",
@@ -28887,7 +28520,6 @@
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
       "Maastro Clinic",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands. zhen.zhang@maastro.nl",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, 310022, China. zhen.zhang@maastro.nl",
@@ -28938,7 +28570,6 @@
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
      "Maastro Clinic",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands. zhen.zhang@maastro.nl",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, 310022, China. zhen.zhang@maastro.nl",
@@ -30435,7 +30066,7 @@
     "Institute for Imaging, Data and Communications, School of Engineering, University of Edinburgh, Edinburgh, United Kingdom",
     "Muir Maxwell Epilepsy Centre, University of Edinburgh, Edinburgh, United Kingdom"
    ],
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "abstract": "Objective. Accurate seizure prediction could prove critical for improving patient safety and quality of life in drug-resistant epilepsy. While deep learning-based approaches have shown promising performance using scalp electroencephalogram (EEG) signals, the incomplete understanding and variability of the preictal state imposes challenges in identifying the optimal preictal period (OPP) for labeling the EEG segments. This study introduces novel measures to capture model behavior under different preictal definitions and proposes a data-centric deep learning methodology to identify the OPP.Approach. We trained a competent subject-specific CNN-Transformer model to detect preictal EEG segments using the open-access CHB-MIT dataset. To capture the temporal dynamics of the model's predictions, we fitted a sigmoidal curve to the model outputs obtained from uninterrupted multi-hour EEG recordings prior to seizure onset. From this fitted curve, we derived key performance measures reflecting the timing of predictions, including classifier convergence, average error, output stability, and the transition between interictal and preictal states. These measures were then combined to compute the Continuous Input-Output Performance Ratio, a novel metric designed to comprehensively compare model behavior across different preictal definitions (60, 45, 30, and 15 min) and suggest the OPP for each patient. Main results. The CNN-Transformer model achieved state-of-the-art performance (area under the curve of 99.35% andF1-score of 97.46%) using minimally pre-processed EEG signals. The 60-minute preictal definition was associated with earlier seizure prediction, lower error in the preictal state, and reduced output fluctuations, leading to significantly higher CIOPR scores (p< 0.001). Conventional accuracy-related metrics (sensitivity, specificity, F1-score) were less sensitive to varying preictal definitions and often discordant with CIOPR findings. Cross- and intra-patient heterogeneities in the prediction times were also observed, complicating the establishment of a global preictal interval. Significance. The newly developed metrics demonstrate that varying the preictal period significantly impacts the timing of predictions in ways not captured by conventional accuracy-related metrics. Understanding this impact and the inter-seizure heterogeneities is essential for developing intelligent systems tailored to individual patient needs and for underlining practical limitations in detecting the preictal period in real-world clinical applications.",
    "verified": true,
    "counted_members": [
@@ -31213,7 +30844,6 @@
      "affiliations": [
       "Maastricht University Medical Centre",
       "Zhejiang Cancer Hospital",
-      "Hangzhou Cancer Hospital",
       "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
       "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands. zhen.zhang@maastro.nl",
       "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, 310022, China. zhen.zhang@maastro.nl"
@@ -31259,7 +30889,6 @@
     "zhen-zang": [
      "Maastricht University Medical Centre",
      "Zhejiang Cancer Hospital",
-     "Hangzhou Cancer Hospital",
      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
      "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands. zhen.zhang@maastro.nl",
      "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, 310022, China. zhen.zhang@maastro.nl"
@@ -31274,7 +30903,6 @@
    "senior_affiliations": [
     "Maastricht University Medical Centre",
     "Zhejiang Cancer Hospital",
-    "Hangzhou Cancer Hospital",
     "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands. zhen.zhang@maastro.nl",
     "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, 310022, China. zhen.zhang@maastro.nl"
@@ -32352,144 +31980,6 @@
    "listed_elsewhere": true,
    "first_seen": "2026-10-21",
    "other_group": "Frank Verhaegen",
-   "journal_impact": null,
-   "journal_h_index": null
-  },
-  {
-   "id": "W4402595833",
-   "openalex_url": "https://openalex.org/W4402595833",
-   "doi": "https://doi.org/10.21203/rs.3.rs-4938500/v1",
-   "title": "MRI-based and metabolomics-based age scores act synergetically for mortality prediction shown by multi-cohort federated learning",
-   "publication_date": "2024-09-17",
-   "year": 2024,
-   "type": "preprint",
-   "journal": "Research Square",
-   "source_id": "S4306525896",
-   "source_type": "repository",
-   "biblio": {},
-   "landing_url": "http://dx.doi.org/10.21203/rs.3.rs-4938500/v1",
-   "is_oa": true,
-   "oa_url": "https://www.researchsquare.com/article/rs-4938500/latest.pdf",
-   "license": "cc-by",
-   "pdf_url": "https://www.researchsquare.com/article/rs-4938500/latest.pdf",
-   "authors": [
-    "Esther E. Bron",
-    "Pedro Mateus",
-    "Swier J.F. Garst",
-    "Jing Yu",
-    "Davy Cats",
-    "Alexander G.J. Harms",
-    "Mahlet A. Birhanu",
-    "Marian Beekman",
-    "P. Eline Slagboom",
-    "Marcel J. T. Reinders",
-    "Jeroen van der Grond",
-    "Andre L.A.J. Dekker",
-    "Jacobus F.A. Jansen",
-    "Magdalena Beran",
-    "Miranda T. Schram",
-    "Pieter Jelle Visser",
-    "Justine E. F. Moonen",
-    "Mohsen Ghanbari",
-    "Gennady V. Roshchupkin",
-    "Dina Vojinović",
-    "Iñigo Bermejo",
-    "Hailiang Mei"
-   ],
-   "author_members": [
-    null,
-    "pedro-mateus",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    "andre-dekker",
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "author_profiles": {
-    "pedro-mateus": {
-     "openalex_id": "A5101679672",
-     "orcid": "0000-0002-3047-7630",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastricht University Medical Center"
-     ]
-    },
-    "andre-dekker": {
-     "openalex_id": "A5013513157",
-     "orcid": "0000-0002-0422-7996",
-     "match": "openalex",
-     "affiliations": [
-      "Maastricht University Medical Centre",
-      "Maastricht University Medical Centre"
-     ]
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22
-   ],
-   "author_count": 22,
-   "group_members": [
-    "andre-dekker"
-   ],
-   "member_affiliations": {
-    "andre-dekker": [
-     "Maastricht University Medical Centre",
-     "Maastricht University Medical Centre"
-    ]
-   },
-   "affiliation_status": {
-    "andre-dekker": "unspecific"
-   },
-   "senior_affiliations": [
-    "Leiden University Medical Center",
-    "Leiden University Medical Center"
-   ],
-   "cited_by_count": 0,
-   "abstract": "Biological age scores are an emerging tool to characterize aging by estimating chronological age based on physiological biomarkers. Various scores have shown associations with aging-related outcomes. This study assessed the relation between an age score based on brain MRI images (BrainAge) and an age score based on metabolomic biomarkers (MetaboAge). We trained a federated deep learning model to estimate BrainAge in three cohorts. The federated BrainAge model yielded significantly lower error for age prediction across the cohorts than locally trained models. Harmonizing the age interval between cohorts further improved BrainAge accuracy. Subsequently, we compared BrainAge with MetaboAge using federated association and survival analyses. The results showed a small association between BrainAge and MetaboAge as well as a higher predictive value for the time to mortality of both scores combined than for the individual scores. Hence, our study suggests that both aging scores capture different aspects of the aging process.",
-   "verified": false,
-   "counted_members": [
-    "andre-dekker"
-   ],
-   "counted": true,
-   "listed_elsewhere": false,
-   "first_seen": "2026-10-21",
    "journal_impact": null,
    "journal_h_index": null
   },
@@ -34503,7 +33993,6 @@
    "senior_affiliations": [
     "Capital Medical University",
     "Beijing Jishuitan Hospital",
-    "Beijing Shijitan Hospital",
     "Department of Radiation, Beijing Jishuitan Hospital,Capital Medical University, Beijing 100035, China"
    ],
    "cited_by_count": 4,
@@ -34751,7 +34240,7 @@
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, Netherlands",
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
    ],
-   "cited_by_count": 40,
+   "cited_by_count": 39,
    "abstract": "BACKGROUND: Establishing collaborations between cohort studies has been fundamental for progress in health research. However, such collaborations are hampered by heterogeneous data representations across cohorts and legal constraints to data sharing. The first arises from a lack of consensus in standards of data collection and representation across cohort studies and is usually tackled by applying data harmonization processes. The second is increasingly important due to raised awareness for privacy protection and stricter regulations, such as the GDPR. Federated learning has emerged as a privacy-preserving alternative to transferring data between institutions through analyzing data in a decentralized manner. METHODS: In this study, we set up a federated learning infrastructure for a consortium of nine Dutch cohorts with appropriate data available to the etiology of dementia, including an extract, transform, and load (ETL) pipeline for data harmonization. Additionally, we assessed the challenges of transforming and standardizing cohort data using the Observational Medical Outcomes Partnership (OMOP) common data model (CDM) and evaluated our tool in one of the cohorts employing federated algorithms. RESULTS: We successfully applied our ETL tool and observed a complete coverage of the cohorts' data by the OMOP CDM. The OMOP CDM facilitated the data representation and standardization, but we identified limitations for cohort-specific data fields and in the scope of the vocabularies available. Specific challenges arise in a multi-cohort federated collaboration due to technical constraints in local environments, data heterogeneity, and lack of direct access to the data. CONCLUSION: In this article, we describe the solutions to these challenges and limitations encountered in our study. Our study shows the potential of federated learning as a privacy-preserving solution for multi-cohort studies that enhance reproducibility and reuse of both data and analyses.",
    "verified": true,
    "counted_members": [
@@ -35678,9 +35167,9 @@
    },
    "landing_url": "https://doi.org/10.1016/s0167-8140(24)02882-2",
    "is_oa": true,
-   "oa_url": "https://research.tilburguniversity.edu/en/publications/870b35f8-ded2-401e-b228-406808aeac7d",
+   "oa_url": "https://repository.tilburguniversity.edu/bitstreams/0ea87cce-a79a-4746-932c-8d85de0f347f/download",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://repository.tilburguniversity.edu/bitstreams/0ea87cce-a79a-4746-932c-8d85de0f347f/download",
    "authors": [
     "Luca M. Heising",
     "Carol Xiaojuan Ou",
@@ -35730,8 +35219,8 @@
     "cecile-wolfs": "unspecific"
    },
    "senior_affiliations": [
+    "Maastricht University Medical Centre",
     "Maastricht University",
-    "Maastro Clinic",
     "Maastricht Univ, Maastricht University, Med Ctr, Dept Radiat Oncol MAASTRO, GROW Sch Oncol & Dev Biol",
     "Maastricht University"
    ],
@@ -36474,8 +35963,7 @@
    "biblio": {
     "volume": "166",
     "issue": "5",
-    "first_page": "S",
-    "last_page": "1119"
+    "first_page": "S-1119"
    },
    "landing_url": "https://doi.org/10.1016/s0016-5085(24)03043-9",
    "is_oa": false,
@@ -40163,8 +39651,8 @@
    "journal_h_index": null
   },
   {
-   "id": "W4404414512",
-   "openalex_url": "https://openalex.org/W4404414512",
+   "id": "W4403399336",
+   "openalex_url": "https://openalex.org/W4403399336",
    "doi": "https://doi.org/10.2139/ssrn.5007884",
    "title": "Data-Efficient Federated Semi-Supervised Learning Framework Via Pseudo Supervision Refinement Strategy for Lung Tumor Segmentation",
    "publication_date": "2024-01-01",
@@ -40296,118 +39784,6 @@
    "journal_h_index": null
   },
   {
-   "id": "W4403399336",
-   "openalex_url": "https://openalex.org/W4403399336",
-   "doi": "https://doi.org/10.2139/ssrn.4974237",
-   "title": "Data-Efficient Federated Semi-Supervised Learning Framework Via Pseudo Supervision Refinement Strategy for Lung Tumor Segmentation",
-   "publication_date": "2024-01-01",
-   "year": 2024,
-   "type": "preprint",
-   "journal": "SSRN Electronic Journal",
-   "source_id": "S4210172589",
-   "source_type": "repository",
-   "biblio": {},
-   "landing_url": "https://doi.org/10.2139/ssrn.4974237",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.2139/ssrn.4974237",
-   "license": null,
-   "pdf_url": null,
-   "authors": [
-    "Zhenwei Shi",
-    "Weixing Li",
-    "Xipeng Pan",
-    "Zhen Zhang",
-    "Guangyao Wu",
-    "Guanchao Ye",
-    "Leonard Wee",
-    "Andre L.A.J. Dekker",
-    "Chu Han",
-    "Lei Shi",
-    "Zaiyi Liu",
-    "Zhenbing Liu"
-   ],
-   "author_members": [
-    "zhenwei-shi",
-    null,
-    null,
-    "zhen-zang",
-    null,
-    null,
-    "leonard-wee",
-    "andre-dekker",
-    null,
-    null,
-    null,
-    null
-   ],
-   "author_profiles": {
-    "zhenwei-shi": {
-     "openalex_id": "A5004657494",
-     "orcid": "0000-0003-1305-5935",
-     "match": "openalex",
-     "affiliations": []
-    },
-    "zhen-zang": {
-     "openalex_id": "A5100390131",
-     "orcid": "0000-0001-6335-9529",
-     "match": "openalex",
-     "affiliations": []
-    },
-    "leonard-wee": {
-     "openalex_id": "A5004688031",
-     "orcid": "0000-0003-1612-9055",
-     "match": "openalex",
-     "affiliations": []
-    },
-    "andre-dekker": {
-     "openalex_id": "A5013513157",
-     "orcid": "0000-0002-0422-7996",
-     "match": "openalex",
-     "affiliations": []
-    }
-   },
-   "author_positions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "author_count": 12,
-   "group_members": [
-    "leonard-wee",
-    "andre-dekker"
-   ],
-   "member_affiliations": {
-    "leonard-wee": [],
-    "andre-dekker": []
-   },
-   "affiliation_status": {
-    "leonard-wee": "unknown",
-    "andre-dekker": "unknown"
-   },
-   "senior_affiliations": [],
-   "cited_by_count": 0,
-   "abstract": null,
-   "verified": false,
-   "counted_members": [
-    "leonard-wee",
-    "andre-dekker"
-   ],
-   "counted": true,
-   "listed_elsewhere": false,
-   "first_seen": "2026-10-21",
-   "journal_impact": null,
-   "journal_h_index": null
-  },
-  {
    "id": "W4392556699",
    "openalex_url": "https://openalex.org/W4392556699",
    "doi": "https://doi.org/10.1093/bjrai/ubae005",
@@ -40434,7 +39810,7 @@
     "Ananya Choudhury",
     "Frank J P Hoebers",
     "Frederik W. R. Wesseling",
-    "Mattea  L. Welch",
+    "Mattea L. Welch",
     "Sejin Kim",
     "Joanna Kaźmierska",
     "Andre L.A.J. Dekker",
@@ -40848,7 +40224,7 @@
     "Delft University of Technology",
     "Department of Design, Organisation and Strategy, Faculty of Industrial Design Engineering, Delft University of Technology, Delft, The Netherlands"
    ],
-   "cited_by_count": 34,
+   "cited_by_count": 33,
    "abstract": "Background: Patients with cancer often have to make complex decisions about treatment, with the options varying in risk profiles and effects on survival and quality of life. Moreover, inefficient care paths make it hard for patients to participate in shared decision-making. Data-driven decision-support tools have the potential to empower patients, support personalized care, improve health outcomes and promote health equity. However, decision-support tools currently seldom consider quality of life or individual preferences, and their use in clinical practice remains limited, partly because they are not well integrated in patients' care paths. Aim and objectives: The central aim of the 4D PICTURE project is to redesign patients' care paths and develop and integrate evidence-based decision-support tools to improve decision-making processes in cancer care delivery. This article presents an overview of this international, interdisciplinary project. Design methods and analysis: In co-creation with patients and other stakeholders, we will develop data-driven decision-support tools for patients with breast cancer, prostate cancer and melanoma. We will support treatment decisions by using large, high-quality datasets with state-of-the-art prognostic algorithms. We will further develop a conversation tool, the Metaphor Menu, using text mining combined with citizen science techniques and linguistics, incorporating large datasets of patient experiences, values and preferences. We will further develop a promising methodology, MetroMapping, to redesign care paths. We will evaluate MetroMapping and these integrated decision-support tools, and ensure their sustainability using the Nonadoption, Abandonment, Scale-Up, Spread, and Sustainability (NASSS) framework. We will explore the generalizability of MetroMapping and the decision-support tools for other types of cancer and across other EU member states. Ethics: Through an embedded ethics approach, we will address social and ethical issues. Discussion: Improved care paths integrating comprehensive decision-support tools have the potential to empower patients, their significant others and healthcare providers in decision-making and improve outcomes. This project will strengthen health care at the system level by improving its resilience and efficiency.",
    "verified": true,
    "counted_members": [
