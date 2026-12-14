@@ -25,7 +25,7 @@ Papers are not approved by hand: everything on the website and in the newsletter
 
 | What | When |
 | --- | --- |
-| New papers from OpenAlex | daily (Mon–Fri, 06:00 UTC); OpenAlex itself indexes papers days to weeks after publication |
+| New papers from OpenAlex | daily (Mon–Fri, 05:23 UTC); OpenAlex itself indexes papers days to weeks after publication |
 | Digest email and Teams post | Mondays only, and only when there are new papers; [preview](https://maastrichtu-cds.github.io/pubpulse/digest.html) |
 | Monthly edition (email only) | first Monday of the month, when the past month's weekly newsletters had papers; [preview](https://maastrichtu-cds.github.io/pubpulse/digest-monthly.html) |
 | Staff list (who is a member, who left) | Mondays, from the staff page list |

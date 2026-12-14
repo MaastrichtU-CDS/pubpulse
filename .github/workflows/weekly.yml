@@ -2,8 +2,10 @@ name: weekly
 
 on:
   schedule:
-    - cron: "0 6 * * 1"          # Mondays 06:00 UTC (07:00/08:00 Amsterdam): full run, digest is sent
-    - cron: "0 6 * * 2-5"        # Tue-Fri: refresh papers and the digest preview only (no mail, no staff site, no SerpAPI)
+    # Not on the full hour: GitHub starts schedules at :00 many hours late (12-17 h in December 2026) or drops them.
+    # The two cron lines are repeated in FULL and SEND below: change them together.
+    - cron: "23 5 * * 1"         # Mondays 05:23 UTC (06:23/07:23 Amsterdam): full run, digest is sent
+    - cron: "23 5 * * 2-5"       # Tue-Fri: refresh papers and the digest preview only (no mail, no staff site, no SerpAPI)
   workflow_dispatch:
     inputs:
       send_now:
@@ -55,8 +57,8 @@ jobs:
       REVIEW_SHEET_KEY: ${{ secrets.REVIEW_SHEET_KEY }}
       TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
       # FULL = Monday schedule or a manual run: staff page, profile discovery. SEND = the digest goes to the list.
-      FULL: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1' }}
-      SEND: ${{ (github.event.schedule == '0 6 * * 1' || inputs.send_now == true) && inputs.force_notify != true }}
+      FULL: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '23 5 * * 1' }}
+      SEND: ${{ (github.event.schedule == '23 5 * * 1' || inputs.send_now == true) && inputs.force_notify != true }}
     steps:
       - uses: actions/checkout@v4
 
@@ -117,6 +119,8 @@ jobs:
             echo "no data changes"
           else
             git commit -m "pubpulse: weekly sync $(date -u +%Y-%m-%d)"
+            # A commit pushed while this run was busy is already on main: put ours on top of it instead of failing.
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME"
             git push
           fi
 
@@ -172,7 +176,7 @@ jobs:
         run: |
           python -m pubpulse send-campaign --monthly
           git add data/digests/monthly 2>/dev/null || exit 0
-          git diff --cached --quiet || (git commit -m "pubpulse: monthly edition $(date -u +%Y-%m-%d)" && git push)
+          git diff --cached --quiet || (git commit -m "pubpulse: monthly edition $(date -u +%Y-%m-%d)" && git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push)
 
       - name: Test mail to DIGEST_TO (manual runs with force_notify only)
         id: email_fixed
@@ -195,4 +199,11 @@ jobs:
         run: |
           python -m pubpulse mark-notified
           git add data/pending.json data/brevo_list.json data/digests 2>/dev/null || git add data/pending.json
-          git commit -m "pubpulse: announced through $(date -u +%Y-%m-%d)" && git push || echo "nothing to record"
+          if git diff --cached --quiet; then
+            echo "nothing to record"
+          else
+            # A failed push must fail the step: otherwise the queue is not cleared and the same papers go out again.
+            git commit -m "pubpulse: announced through $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME"
+            git push
+          fi

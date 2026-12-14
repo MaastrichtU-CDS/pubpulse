@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write                # the last step starts the weekly workflow to refresh the website
 
 concurrency:
   group: pubpulse-weekly        # never run alongside the weekly job (both edit people.yml)
@@ -30,7 +31,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/scholar_check.json people.yml
-          git diff --cached --quiet || (git commit -m "pubpulse: Scholar cross-check $(date -u +%Y-%m-%d)" && git push)
+          git diff --cached --quiet || (git commit -m "pubpulse: Scholar cross-check $(date -u +%Y-%m-%d)" && git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push)
       - name: Refresh the website
         run: gh workflow run weekly.yml --repo ${{ github.repository }}
         env:
