@@ -197,7 +197,7 @@ people:
     orcid: null
   publication_author_ids:
   - A5120041081
-  identifier_discovery_checked_at: '2026-10-21'
+  identifier_discovery_checked_at: '2026-12-14'
   resolved_at: '2026-11-23'
 - slug: anniek-van-hienen
   name: Anniek van Hienen
@@ -2112,7 +2112,7 @@ people:
   employer: Maastricht University
   section: current
   orcid: null
-  scholar_id: null
+  scholar_id: _Wu1S0EAAAAJ
   cris_url: https://cris.maastrichtuniversity.nl/en/persons/yomi-okegunna
   openalex_id: null
   profile_checked_at: '2026-11-23'
@@ -2150,7 +2150,39 @@ people:
       linked_verified_scholar: false
       institution_match: true
       accepted: true
-  identifier_discovery_checked_at: '2026-10-21'
+    scholar:
+      checked_at: '2026-12-14'
+      id: _Wu1S0EAAAAJ
+      url: https://scholar.google.com/citations?user=_Wu1S0EAAAAJ
+      name: Yomi Okegunna
+      affiliations: M.D, PhD candidate Maastricht University Medical Centre
+      name_match: true
+      shared_works:
+      - work: W7135024226
+        title: 'Advancing Predictive Modeling of Inflammatory Bowel Disease (IBD) Flares: A Data-Driven Approach Using Lifestyle
+          and Psychosocial Factors from a Remote Monitoring Platform'
+        url: https://doi.org/10.1007/s10620-026-09750-8
+        coauthors:
+        - andre-dekker
+        - jiaxu-zhang
+        - manon-cloots
+        - rianne-fijten
+        - yomi-okegunna
+      - work: W7161960653
+        title: 'Uncovering Topics in Dutch Patient Messages in Inflammatory Bowel Disease: A Comparative Study of Embedding
+          Models for Neural Topic Modeling'
+        url: https://doi.org/10.3233/shti260350
+        coauthors:
+        - andre-dekker
+        - jiaxu-zhang
+        - rianne-fijten
+        - sander-puts
+        - yomi-okegunna
+      known_coauthors: []
+      coauthor_profiles: []
+      institution_match: true
+      accepted: true
+  identifier_discovery_checked_at: '2026-12-14'
   resolved_at: '2026-12-14'
 - section: previous
   slug: abhimanyu-anand
@@ -2733,11 +2765,60 @@ people:
   - work: W4400874258
     openalex_id: A5101907197
     orcid: 0000-0001-5998-3206
-  identifier_discovery_checked_at: '2026-10-21'
+  identifier_discovery_checked_at: '2026-12-14'
   resolved_at: '2026-12-14'
   publication_author_ids:
   - A5101907197
   orcid_openalex: 0000-0001-5998-3206
+  scholar_id: _mwyossAAAAJ
+  identifier_evidence:
+    scholar:
+      checked_at: '2026-12-14'
+      id: _mwyossAAAAJ
+      url: https://scholar.google.com/citations?user=_mwyossAAAAJ
+      name: Dr. Ashish Jha
+      affiliations: Professor and Scientific Officer, Tata Memorial Centre, Mumbai.
+      name_match: true
+      shared_works:
+      - work: W4412041683
+        title: Positron emission tomography imaging biomarker and artificial intelligence for the characterization of solitary
+          pulmonary nodule
+        url: https://doi.org/10.3389/fnume.2025.1611823
+        coauthors:
+        - andre-dekker
+        - ashish-jha
+        - leonard-wee
+        - umesh-kumar-baburao-sherkhane
+      - work: W4400874258
+        title: Transfer learning with BERT and ClinicalBERT models for multiclass classification of radiology imaging reports
+        url: https://doi.org/10.21203/rs.3.rs-4443132/v1
+        coauthors:
+        - andre-dekker
+        - ashish-jha
+        - leonard-wee
+        - umesh-kumar-baburao-sherkhane
+      known_coauthors:
+      - alberto-traverso
+      - andre-dekker
+      - leonard-wee
+      - sander-puts
+      - umesh-kumar-baburao-sherkhane
+      - zhenwei-shi
+      coauthor_profiles:
+      - slug: andre-dekker
+        url: https://scholar.google.com/citations?user=JKOhEfcAAAAJ
+      - slug: leonard-wee
+        url: https://scholar.google.com/citations?user=hlhktjoAAAAJ
+      - slug: sander-puts
+        url: https://scholar.google.com/citations?user=NxRF8PIAAAAJ
+      - slug: umesh-kumar-baburao-sherkhane
+        url: https://scholar.google.com/citations?user=7xCEnUoAAAAJ
+      - slug: alberto-traverso
+        url: https://scholar.google.com/citations?user=MvWO42oAAAAJ
+      - slug: zhenwei-shi
+        url: https://scholar.google.com/citations?user=aeK2yRsAAAAJ
+      institution_match: false
+      accepted: true
 - section: previous
   slug: audrey-janssen
   name: Audrey Janssen
@@ -5629,9 +5710,56 @@ people:
       linked_verified_scholar: false
       institution_match: true
       accepted: true
+    scholar:
+      checked_at: '2026-12-14'
+      id: oyLJz7QAAAAJ
+      url: https://scholar.google.com/citations?user=oyLJz7QAAAAJ
+      name: Vasco Prudente
+      affiliations: Research Scholar, AIM Program @ HMS & MGB; PhD Student @ Maastricht University
+      name_match: true
+      shared_works:
+      - work: W4410197107
+        title: 'FaceAge, a deep learning system to estimate biological age from face photographs to improve prognostication:
+          a model development and validation study'
+        url: https://doi.org/10.1016/j.landig.2025.03.002
+        coauthors:
+        - andre-dekker
+        - dennis-bontempi
+        - hugo-aerts
+        - sure-pai
+        - vasco-prudente
+      - work: W7117708698
+        title: Vulnerabilities of feature clustering in EIT radiomics
+        url: https://doi.org/10.1016/j.compbiomed.2025.111438
+        coauthors:
+        - leonard-wee
+        - maike-imkamp
+        - vasco-prudente
+      - work: W7222957496
+        title: 'Foundation artificial intelligence models for health recognition by use of face photographs (FAHR-Face): a
+          model development and validation study'
+        url: https://doi.org/10.1016/j.landig.2026.101056
+        coauthors:
+        - dennis-bontempi
+        - hugo-aerts
+        - leonard-nurnberg
+        - sure-pai
+        - vasco-prudente
+      known_coauthors:
+      - hugo-aerts
+      - ibrahim-hadzic
+      coauthor_profiles:
+      - slug: hugo-aerts
+        url: https://scholar.google.com/citations?user=v7G4QvIAAAAJ
+      - slug: ibrahim-hadzic
+        url: https://scholar.google.com/citations?user=ZwxiGQ0AAAAJ
+      institution_match: true
+      accepted: true
   openalex_ids:
   - A5092529477
   resolved_at: '2026-11-23'
+  scholar_id: oyLJz7QAAAAJ
+  identifier_discovery_checked_at: '2026-12-14'
 - section: previous
   slug: vincenzo-forte
   name: Vincenzo Forte

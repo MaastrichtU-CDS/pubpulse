@@ -758,8 +758,25 @@
    "status": "recent_collaboration",
    "orcid": "0000-0001-5998-3206",
    "orcid_verified": false,
-   "scholar_id": null,
-   "identifier_evidence": {},
+   "scholar_id": "_mwyossAAAAJ",
+   "identifier_evidence": {
+    "scholar": {
+     "checked_at": "2026-12-14",
+     "url": "https://scholar.google.com/citations?user=_mwyossAAAAJ",
+     "shared_works": [
+      "W4412041683",
+      "W4400874258"
+     ],
+     "known_coauthors": [
+      "alberto-traverso",
+      "andre-dekker",
+      "leonard-wee",
+      "sander-puts",
+      "umesh-kumar-baburao-sherkhane",
+      "zhenwei-shi"
+     ]
+    }
+   },
    "evidence": [
     {
      "work": "W4412041683",
@@ -3801,7 +3818,7 @@
    "status": "recent_collaboration",
    "orcid": "0000-0003-0623-1259",
    "orcid_verified": true,
-   "scholar_id": null,
+   "scholar_id": "oyLJz7QAAAAJ",
    "identifier_evidence": {
     "orcid": {
      "checked_at": "2026-10-21",
@@ -3814,6 +3831,19 @@
       "W4410197107"
      ],
      "known_coauthors": []
+    },
+    "scholar": {
+     "checked_at": "2026-12-14",
+     "url": "https://scholar.google.com/citations?user=oyLJz7QAAAAJ",
+     "shared_works": [
+      "W4410197107",
+      "W7117708698",
+      "W7222957496"
+     ],
+     "known_coauthors": [
+      "hugo-aerts",
+      "ibrahim-hadzic"
+     ]
     }
    },
    "evidence": [

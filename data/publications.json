@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:27:31+00:00",
+ "generated": "2026-12-14T23:33:18+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -14,11 +14,8 @@
  "last_run": {
   "date": "2026-12-14",
   "baseline": false,
-  "new_count": 2,
-  "new_ids": [
-   "W7250379623",
-   "W7250365694"
-  ],
+  "new_count": 0,
+  "new_ids": [],
   "needs_review": [
    "alexandra-afanasiuc",
    "ali-al-zein",
@@ -1249,7 +1246,7 @@
    "orcid": null,
    "orcid_discovered": "0009-0004-1105-487X",
    "orcid_openalex": null,
-   "scholar_id": null,
+   "scholar_id": "_Wu1S0EAAAAJ",
    "openalex_ids": [
     "A5115981268"
    ],
@@ -1447,7 +1444,7 @@
    "orcid": null,
    "orcid_discovered": null,
    "orcid_openalex": "0000-0001-5998-3206",
-   "scholar_id": null,
+   "scholar_id": "_mwyossAAAAJ",
    "openalex_ids": [
     "A5101907197"
    ],
@@ -3773,7 +3770,7 @@
    "orcid": null,
    "orcid_discovered": "0000-0003-0623-1259",
    "orcid_openalex": "0000-0003-0623-1259",
-   "scholar_id": null,
+   "scholar_id": "oyLJz7QAAAAJ",
    "openalex_ids": [
     "A5092529477"
    ],
