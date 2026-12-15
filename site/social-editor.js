@@ -40,8 +40,9 @@
       `Journal: ${p.journal || "unknown"}`,
       `Published: ${p.publication_date || "unknown"}`,
       `Group authors: ${(p.group_authors || []).join(", ") || "none listed"}`,
+      `Credit line: ${creditLine(p) || "none: leave that line out"}`,
       `DOI link: ${p.link}`,
-      ...(p.oa_url ? [`Open-access link: ${p.oa_url}`] : []),
+      ...(p.oa_url && !sameLink(p.oa_url, p.link) ? [`Open-access link: ${p.oa_url}`] : []),
       "",
       "Abstract:",
       p.abstract || MISSING_ABSTRACT,
@@ -197,6 +198,30 @@
     }
     return out;
   }
+  // The post names every author of a paper with at most this many; a longer list keeps the first author, the CDS authors
+  // and the last author "and colleagues". Naming only the group authors credited a middle author for work others led.
+  // Same rule as pubpulse/social.py credit_authors().
+  const CREDIT_ALL_UP_TO = 6;
+  const AUTHOR_LIST_CAP = 100; // OpenAlex list results stop at 100 authors: the last one on record is then not the last author
+  function creditAuthors(paper) {
+    const authors = cardAuthors(paper);
+    const listed = (paper.card_authors || []).length;
+    const total = Math.max(paper.author_count || 0, listed);
+    const complete = listed === total && listed < AUTHOR_LIST_CAP;
+    if (complete && total <= CREDIT_ALL_UP_TO) return { names: authors.map(a => a.name), colleagues: false };
+    const names = authors.filter((a, i) => i === 0 || a.cds || (complete && i === listed - 1)).map(a => a.name);
+    return { names, colleagues: names.length < Math.max(total, authors.length) };
+  }
+  // "Work by A, B and C." or "Work by A, B and colleagues."; empty when no author is on record.
+  function creditLine(paper) {
+    const { names, colleagues } = creditAuthors(paper);
+    if (!names.length) return "";
+    return `Work by ${colleagues ? names.join(", ") + " and colleagues" : list(names)}.`;
+  }
+  // The same link twice is no second link (an open-access paper whose full text is the DOI itself).
+  const linkKey = u => String(u || "").trim().toLowerCase().replace(/\/+$/, "").replace(/^https?:\/\//, "");
+  const sameLink = (a, b) => !!a && !!b && linkKey(a) === linkKey(b);
+
   // Chunks of [text, highlighted] segments, joined by spaces when drawn: everyone if they fit, otherwise the first author
   // and the CDS authors (as many as fit) "and colleagues".
   function bylineChunks(people, fits, colleagues = false) {
@@ -225,10 +250,9 @@
   }
 
   function seedFor(paper, draft, shared) {
-    const names = paper.group_authors || [];
     const seed = {
-      post: withTitle(draft?.post || ["[The main finding in one plain sentence]", `Work by ${names.length ? list(names) : "[group authors]"} with colleagues.`, "[What was done, and why it matters.]", `Published in ${paper.journal || "[journal]"}.`, "#ClinicalDataScience #Maastro #MaastrichtUniversity"].join("\n\n"), paper.title),
-      comment: draft?.comment || [paper.title, `Paper: ${paper.link}`, paper.oa_url ? `Full text: ${paper.oa_url}` : ""].filter(Boolean).join("\n"),
+      post: withTitle(draft?.post || ["[The main finding in one plain sentence]", creditLine(paper) || "Work by [authors].", "[What was done, and why it matters.]", `Published in ${paper.journal || "[journal]"}.`, "#ClinicalDataScience #Maastro #MaastrichtUniversity"].join("\n\n"), paper.title),
+      comment: draft?.comment || [paper.title, `Paper: ${paper.link}`, paper.oa_url && !sameLink(paper.oa_url, paper.link) ? `Full text: ${paper.oa_url}` : ""].filter(Boolean).join("\n"),
       short: draft?.short || "",
       headline: paper.title, // the original title, never rewritten
       proof: `Published in ${paper.journal || "a peer-reviewed journal"} · ${(paper.publication_date || "").slice(0, 4)}`.replace(/ · $/, ""),
@@ -664,5 +688,5 @@
     });
   }
 
-  window.PubpulseSocial = { mount, parseAnswer, buildPrompt, paperMessage, linkedinText, encodeDraft, decodeDraft, bylineChunks, parseByline, tidyAuthor, cardAuthors };
+  window.PubpulseSocial = { mount, parseAnswer, buildPrompt, paperMessage, linkedinText, encodeDraft, decodeDraft, bylineChunks, parseByline, tidyAuthor, cardAuthors, creditAuthors, creditLine };
 })();

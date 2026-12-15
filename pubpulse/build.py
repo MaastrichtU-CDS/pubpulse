@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from .groups import role_group, role_groups, role_title
-from .social import CHAT_PROMPT
+from .social import CHAT_PROMPT, credit_people
 from .sync import DATA_DIR, NOTIFIED_PATH, OUT_DIR, ROOT, load_config, load_pending, load_publications
 
 SITE_DIR = ROOT / "site"
@@ -157,8 +157,38 @@ def _member_label(w: dict, slug: str, names: dict[str, str]) -> str:
     return names.get(slug, slug) + (f" ({affs[0]})" if other else "")
 
 
-def _section_html(title: str, note: str = "") -> str:
-    return (f'<tr><td class="email-pad" bgcolor="#f5f8fb" style="padding:16px 36px 14px;background:#f5f8fb;border-top:1px solid {LINE}">'
+# Papers a team member co-authored but another Maastricht group led: a section of their own, in a compact layout.
+OTHER_GROUPS = ("Also by team members, led by another group",
+                "A team member is co-author; another Maastricht group, named with each paper, led the work. "
+                "Not counted as Clinical Data Science papers.")
+
+
+def _lead(w: dict) -> str:
+    """The other group's lead as the paper names them, "Boersma L" shown as "L. Boersma"."""
+    from .images import tidy_author  # local import: images needs requests, the newsletter text does not
+    return tidy_author(w.get("other_group") or "")
+
+
+def _authors(w: dict, names: dict[str, str], esc=lambda name: name, mark=lambda name: name) -> str:
+    """The authors line: everyone on a short paper, else the first, CDS and last author "and colleagues" (the rule of
+    social.credit_people). mark() wraps the names of the team members linked to the paper."""
+    people, colleagues = credit_people(w, names)
+    team = {names.get(s, s) for s in w.get("group_members", [])}
+    shown = [mark(esc(name)) if name in team else esc(name) for name, _ in people]
+    if not shown:
+        return ""
+    if colleagues:
+        return ", ".join(shown) + " and colleagues"
+    return ", ".join(shown[:-1]) + " and " + shown[-1] if len(shown) > 1 else shown[0]
+
+
+def _authors_html(w: dict, names: dict[str, str]) -> str:
+    return _authors(w, names, html.escape, lambda name: f'<b style="color:#213449">{name}</b>')
+
+
+def _section_html(title: str, note: str = "", quiet: bool = False) -> str:
+    edge = f"border-top:3px solid {NAVY}" if quiet else f"border-top:1px solid {LINE}"  # a firm line closes the group's own papers
+    return (f'<tr><td class="email-pad" bgcolor="#f5f8fb" style="padding:16px 36px 14px;background:#f5f8fb;{edge}">'
             f'<p style="margin:0;color:{NAVY};font:600 12px/18px {SANS};text-transform:uppercase;letter-spacing:.6px">{html.escape(title)}</p>'
             + (f'<p style="margin:4px 0 0;color:{MUTED};font:13px/20px {SANS}">{html.escape(note)}</p>' if note else "") + "</td></tr>")
 
@@ -166,7 +196,7 @@ def _section_html(title: str, note: str = "") -> str:
 def _item_html(w: dict, names: dict[str, str], site: str) -> str:
     d = _draft_for(w)
     headline = (d or {}).get("headline") or ""
-    members = ", ".join(html.escape(_member_label(w, s, names)) for s in w.get("group_members", []))
+    authors = _authors_html(w, names) or ", ".join(html.escape(_member_label(w, s, names)) for s in w.get("group_members", []))
     bg, fg = TYPE_PILLS.get(w.get("type") or "", ("#fbe4ee", "#8a2a55"))
     pill = (f'<span style="background:{bg};color:{fg};border-radius:4px;padding:2px 7px;font:600 11px/1.6 {SANS};'
             f'text-transform:uppercase;letter-spacing:.4px">{html.escape((w.get("type") or "paper").replace("-", " "))}</span>')
@@ -195,8 +225,27 @@ def _item_html(w: dict, names: dict[str, str], site: str) -> str:
         f'<p style="margin:0;line-height:22px">{pill}{oa}</p>{title_block}'
         f'<p style="margin:0 0 18px;font:12px/19px {SANS};color:{MUTED}">{meta}</p>{card}'
         + (f'<p style="margin:0 0 14px;font:15px/24px {SANS};color:#213449">{html.escape(summary)}</p>' if summary else "")
-        + f'<p style="margin:0 0 18px;font:13px/21px {SANS};color:{MUTED}">From the group: <b style="color:#213449">{members}</b></p>'
+        + f'<p style="margin:0 0 18px;font:13px/21px {SANS};color:{MUTED}">By {authors}</p>'
         f'<div>{buttons}<span style="display:inline-block;vertical-align:middle">{"".join(secondary)}</span></div></td></tr>'
+    )
+
+
+def _compact_item_html(w: dict, names: dict[str, str], site: str) -> str:
+    """A paper led by another group: title, where it appeared, who led it and who of the team is on it. No summary,
+    picture or buttons, so it does not read as one of the group's own papers."""
+    members = ", ".join(html.escape(_member_label(w, s, names)) for s in w.get("group_members", []))
+    kind = (w.get("type") or "paper").replace("-", " ").capitalize()
+    meta = " · ".join(html.escape(x) for x in (kind, w.get("journal"), _published(w.get("publication_date"))) if x)
+    lead = html.escape(_lead(w))
+    who = " · ".join(x for x in (
+        f'Led by the group of <b style="color:#213449">{lead}</b>' if lead else "",
+        f'from our team: <b style="color:#213449">{members}</b>' if members else "") if x)
+    return (
+        f'<tr><td class="email-pad" bgcolor="#f5f8fb" style="padding:14px 36px 16px;background:#f5f8fb;border-top:1px solid {LINE};overflow-wrap:anywhere">'
+        f'<p style="margin:0 0 4px;font:600 15px/22px {SANS};color:{NAVY}"><a href="{html.escape(work_link(w))}" style="color:{NAVY};text-decoration:none">{html.escape(w["title"])}</a></p>'
+        f'<p style="margin:0 0 6px;font:12px/19px {SANS};color:{MUTED}">{meta}</p>'
+        f'<p style="margin:0;font:13px/20px {SANS};color:{MUTED}">{who} · '
+        f'<a href="{html.escape(pubpulse_link(w, site))}" style="color:{ACCENT};text-decoration:underline">On pubpulse</a></p></td></tr>'
     )
 
 
@@ -243,7 +292,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
     sections = [(title, note, ws) for title, note, ws in (
         ("Published last week", "", this_week),
         ("Published earlier, only now listed", f"Published in the past {recent_days} days; these reached OpenAlex, our source, only this week.", earlier),
-        ("Also by team members, led by another group", "On these papers the senior author leads another Maastricht group.", elsewhere),
+        (*OTHER_GROUPS, elsewhere),
     ) if ws]
     if monthly is not None:
         in_items = {w["id"] for w in items}
@@ -253,7 +302,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
                     for day, ws in weeks]
         sections = [x for x in sections if x[2]]
         if elsewhere:
-            sections.append(("Also by team members, led by another group", "On these papers the senior author leads another Maastricht group.", elsewhere))
+            sections.append((*OTHER_GROUPS, elsewhere))
         items = [w for _t, _n, ws in sections for w in ws]
         this_week, earlier = group, []
     breakdown = ", ".join(x for x in (
@@ -352,7 +401,9 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
            f'<p style="margin:0 0 8px;color:{NAVY};font:600 19px/27px {SANS}">{html.escape(ed["none"])}</p>'
            f'<p style="margin:0;color:{MUTED};font:14px/22px {SANS}">{html.escape(ed["none_note"])}</p>')
         + "</td></tr>",
-        "".join(_section_html(title, note) + "".join(_item_html(w, names, site) for w in ws) for title, note, ws in sections),
+        "".join(_section_html(title, note, quiet=ws is elsewhere)
+                + "".join((_compact_item_html if ws is elsewhere else _item_html)(w, names, site) for w in ws)
+                for title, note, ws in sections),
         f'<tr><td class="email-pad" bgcolor="#f5f8fb" style="padding:24px 36px 18px;background:#f5f8fb;border-top:1px solid {LINE}">'
         f'<p style="margin:0 0 6px;color:{NAVY};font:600 16px/24px {SANS}">Explore the full collection</p>'
         f'<p style="margin:0 0 16px;color:{MUTED};font:14px/22px {SANS}">Find more research, people and topics in pubpulse.</p>'
@@ -386,12 +437,16 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
                 text_lines += [title.upper()] + ([note] if note else []) + [""]
         d = _draft_for(w)
         members = ", ".join(_member_label(w, s, names) for s in w.get("group_members", []))
-        flag = "" if w.get("counted", w.get("verified", True)) else "  [not in the group totals]"
+        other = any(w is x for x in elsewhere)
         text_lines += [f"{i}. {(d or {}).get('headline') or w['title']}"]
         if (d or {}).get("headline"):
             text_lines.append(f"   {w['title']}")
-        text_lines += [f"   {w.get('journal') or ''} · {_published(w.get('publication_date'))}", f"   From the group: {members}{flag}"]
-        if summary := _summary(w, d):
+        text_lines.append(f"   {w.get('journal') or ''} · {_published(w.get('publication_date'))}")
+        if other:
+            text_lines.append("   " + " · ".join(x for x in (f"Led by the group of {_lead(w)}" if _lead(w) else "", f"from our team: {members}") if x))
+        else:
+            text_lines.append(f"   By {_authors(w, names) or members}")
+        if not other and (summary := _summary(w, d)):
             text_lines.append(f"   {summary}")
         text_lines += [f"   {work_link(w)}", f"   On pubpulse: {pubpulse_link(w, site)}", ""]
     text_lines += [f"All publications: {site}", f"Newsletter on the web: {site}{ed['page']}"]
@@ -413,8 +468,9 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
         card_body.append(
             {"type": "TextBlock", "wrap": True, "spacing": "Medium",
              "text": (f"**{headline}**  \n" if headline else "")
-                     + f"[{w['title']}]({work_link(w)})  \n{w.get('journal') or ''} · {w.get('publication_date') or ''}  \n_{members}_"
-                     + ("" if w.get("counted", w.get("verified", True)) else "  ⚠ not in the group totals")}
+                     + f"[{w['title']}]({work_link(w)})  \n{w.get('journal') or ''} · {w.get('publication_date') or ''}  \n"
+                     + (f"_Led by the group of {_lead(w) or 'another Maastricht group'} · from our team: {members}_"
+                        if any(w is x for x in elsewhere) else f"_{_authors(w, names) or members}_")}
         )
     if n > teams_max:
         card_body.append({"type": "TextBlock", "text": f"… and {n - teams_max} more on the website.", "isSubtle": True, "wrap": True})

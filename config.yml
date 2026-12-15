@@ -49,6 +49,7 @@ institution_keywords:
 # Leads of other Maastricht groups: authors outside CDS who are last author with one of these on any paper in the
 # archive (e.g. Maastro physics, Radiology within GROW). A paper with such a lead anywhere on it is that group's and
 # does not count, unless a CDS member is first author or a CDS professor (staff-page role "Professor") is on it.
+# A CDS member as last author does not keep the paper.
 other_group_senior_keywords: [maastro, grow]
 
 # Broader words used only to pick the right OpenAlex author record for a person (never to verify a paper):

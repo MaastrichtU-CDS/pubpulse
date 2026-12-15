@@ -88,13 +88,16 @@
           <b>How to read this.</b> All papers where an author lists Maastro (OpenAlex's institution record, or
           "Maastro" in the affiliation text), plus papers where a division leader lists a Maastricht affiliation
           (<span id="dv-keywords"></span>). A paper counts for Clinical Data Science when anyone in the CDS group is on
-          it, and for another division when its leader is. Papers with neither are listed as <i>division not
+          it, unless the lead of another Maastricht group is among its authors: then it is that group's paper (it still
+          counts for CDS when a CDS member is first author or the CDS professor is on it). A paper counts for another
+          division when its leader is on it. Papers with neither are listed as <i>division not
           identified</i>, with their first and last author. A paper credited to two divisions counts in both rows and
           once in the Maastro total. When a preprint's published version is also listed, only the published version is
           kept. Citation counts are OpenAlex's and change over time.
         </p>
         <p>
-          <b>Led by.</b> The last author leads a paper. A paper is <i>Maastricht-led</i> when its last author lists Maastro or
+          <b>Led by.</b> The last author leads a paper; where a CDS member is last author on another group's paper, that
+          group's lead does. A paper is <i>Maastricht-led</i> when its last author lists Maastro or
           one of the Maastricht affiliations above; otherwise it is a collaboration led from outside Maastricht. Papers are labelled with their leader when that is a
           division leader, or someone who is last author listed in Maastricht on at least
           <span id="dv-min"></span> papers here.

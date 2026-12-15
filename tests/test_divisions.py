@@ -108,3 +108,23 @@ def test_leads_are_labelled_for_division_leaders_and_frequent_maastro_last_autho
     assert frequent[0] | {} == {"name": "Liesbeth J. Boersma", "papers": 3, "unidentified": 2, "divisions": {"Physics": 1}}
     assert [w.get("led_by") for w in works] == ["Liesbeth J. Boersma"] * 3 + ["Frank Verhaegen", None, None, None]
     assert works[3]["led_by_division"] == "Physics"
+
+
+def test_another_groups_paper_is_not_a_cds_paper_and_its_lead_replaces_a_cds_last_author(tmp_path):
+    from pubpulse.divisions import cds_work_ids, label_leads, other_group_leads
+    pubs = tmp_path / "publications.json"
+    pubs.write_text(json.dumps({"works": [
+        {"id": "W1", "group_members": ["m"], "author_members": [None, "m"]},                                        # a CDS paper
+        {"id": "W2", "group_members": ["m"], "author_members": [None, None, "m"], "other_group": "Frank Verhaegen"},  # CDS last author
+        {"id": "W3", "group_members": ["m"], "author_members": [None, "m", None], "other_group": "Lizza Hendriks"},   # CDS in the middle
+        {"id": "W4", "group_members": []},
+    ]}))
+    assert cds_work_ids(pubs) == {"W1"}
+    assert other_group_leads(pubs) == {"W2": "Frank Verhaegen"}
+    divs = [{"division": "CDS", "leader": "Andre Dekker"}, {"division": "Physics", "leader": "Frank Verhaegen"}]
+    works = [{"id": "W2", "last_author": "Mia Member", "last_author_home": True, "divisions": []},
+             {"id": "W5", "last_author": "Mia Member", "last_author_home": True, "divisions": ["CDS"]},
+             {"id": "W6", "last_author": "Mia Member", "last_author_home": True, "divisions": ["CDS"]}]
+    label_leads(works, divs, minimum=2, other_leads=other_group_leads(pubs))
+    assert (works[0]["divisions"], works[0]["led_by"], works[0]["led_by_division"]) == (["Physics"], "Frank Verhaegen", "Physics")
+    assert [w["led_by"] for w in works[1:]] == ["Mia Member", "Mia Member"]  # the member's own papers keep the member as leader

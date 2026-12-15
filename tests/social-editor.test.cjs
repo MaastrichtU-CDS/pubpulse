@@ -124,3 +124,19 @@ test("card authors: everyone in order, or the first author and CDS authors and c
   assert.equal(typed.colleagues, true);
   assert.equal(text(bylineChunks(typed.people, () => true, typed.colleagues)), "Ann Lead and colleagues");
 });
+
+test("credit line: everyone up to six authors, else the first, CDS and last author and colleagues", () => {
+  const { creditLine, creditAuthors, buildPrompt } = context.window.PubpulseSocial;
+  const short = { title: "T", link: "https://doi.org/10.1/x", oa_url: "https://doi.org/10.1/X", author_count: 3, group_authors: ["Sander Puts"],
+    card_authors: [{ name: "Yanqi Huang", cds: false }, { name: "Sander Puts", cds: true }, { name: "Liu Z", cds: false }] };
+  assert.equal(creditLine(short), "Work by Yanqi Huang, Sander Puts and Z. Liu.");
+  const prompt = buildPrompt(short, "Rules.");
+  assert(prompt.includes("Credit line: Work by Yanqi Huang, Sander Puts and Z. Liu."));
+  assert(!prompt.includes("Open-access link")); // the same link as the DOI is not a second link
+  const middle = Array.from({ length: 6 }, (_, i) => ({ name: `Middle ${i}`, cds: i === 2 }));
+  const long = { author_count: 8, group_authors: ["Middle 2"], card_authors: [{ name: "Ann Lead", cds: false }, ...middle, { name: "Last Senior", cds: false }] };
+  assert.equal(creditLine(long), "Work by Ann Lead, Middle 2, Last Senior and colleagues.");
+  // OpenAlex cut the list off: the last name on record is not the last author
+  assert.deepEqual(JSON.parse(JSON.stringify(creditAuthors({ ...long, author_count: 240 }))), { names: ["Ann Lead", "Middle 2"], colleagues: true });
+  assert.equal(creditLine({ card_authors: [], group_authors: [] }), "");
+});

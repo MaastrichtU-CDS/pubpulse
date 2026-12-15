@@ -363,3 +363,25 @@ def test_past_issues_are_one_sideways_strip_grouped_by_month():
     assert "<span>2 November</span>Week 45" in strip
     monthly = digest_page("H", "s", "<p>b</p>", ["2026-12-07", "2026-11-02"], "https://x/", edition="monthly")
     assert monthly.count('class="digest-group"') == 1 and '<h3 class="digest-month">2026</h3>' in monthly
+
+
+def test_digest_names_all_authors_and_keeps_other_group_papers_compact():
+    from pubpulse.build import build_digest
+    pubs = _pubs(2)
+    for w in pubs["works"]:
+        w["publication_date"] = "2026-10-18"
+    own, other = pubs["works"][:2]
+    own.update(authors=["Lead <A>", "Person One", "Sam Senior"], author_members=[None, "p1", None], author_count=3, abstract="Own summary sentence.")
+    other.update(counted=False, listed_elsewhere=True, other_group="Olga Other", abstract="Other summary sentence.",
+                 authors=["First F", "Olga Other", "Person One"], author_members=[None, None, "p1"], author_count=3)
+    d = build_digest(pubs, {**CFG, "digest": {"recent_days": 30}})
+    body, text = d["html"], d["text"]
+    # the group's own paper: every author, the team member in bold, names escaped
+    assert 'By Lead &lt;A&gt;, <b style="color:#213449">Person One</b> and Sam Senior</p>' in body
+    assert "By Lead <A>, Person One and Sam Senior" in text and "From the group" not in body + text
+    # the other group's paper: who led it and who of the team is on it, without summary or button
+    tail = body[body.index("Also by team members, led by another group"):]
+    assert 'Led by the group of <b style="color:#213449">Olga Other</b> · from our team: <b style="color:#213449">Person One</b>' in tail
+    assert "Other summary sentence." not in body + text and "Own summary sentence." in body
+    assert tail.count("Read the paper") == 0 and body.count("Read the paper") == 1
+    assert "Led by the group of Olga Other · from our team: Person One" in text

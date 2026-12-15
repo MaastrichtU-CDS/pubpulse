@@ -643,3 +643,15 @@ def test_openalex_contact_comes_from_the_environment_not_the_public_config(monke
     assert "openalex_mailto" not in load_config() and openalex_contact(load_config()) is None
     monkeypatch.setenv("OPENALEX_MAILTO", "team@example.org")
     assert openalex_contact({}) == "team@example.org"
+
+
+def test_a_confirmation_taken_out_of_overrides_leaves_no_label_and_the_other_group_rule_applies_again():
+    from pubpulse.sync import apply_overrides
+    people = [{"slug": "m", "name": "M Member", "role": "Researcher"}]
+    grow = ["GROW School for Oncology"]
+    # a CDS member is last author, another group's lead is among the authors: still that group's paper
+    w = {"id": "W1", "authors": ["A", "Frank Verhaegen", "M Member"], "author_members": [None, None, "m"], "group_members": ["m"],
+         "verified": True, "counted": True, "manual": "confirmed", "senior_affiliations": []}
+    seen = {"id": "W2", "authors": ["B", "Frank Verhaegen"], "author_members": [None, None], "group_members": [], "senior_affiliations": grow}
+    out = {x["id"]: x for x in apply_overrides([w, seen], {"confirm": set(), "reject": set()}, people=people, senior_keywords=["grow"])}
+    assert out["W1"]["other_group"] == "Frank Verhaegen" and not out["W1"]["counted"] and "manual" not in out["W1"]

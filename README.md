@@ -315,7 +315,7 @@ only in the newsletter.
   colleagues", so co-authors elsewhere are happy to share it), and quiet branding (eyebrow, emblem watermark,
   footer logos). No DOI on the card. (Until November 2026 the card carried a catchy headline instead; authors preferred
   their own title.)
-- **Post text**: opens with "New publication: <original title>" (bold on LinkedIn), then an advert for the paper: the finding, the group authors second (to tag), what/why in plain words, an invitation to read (no limitations),
+- **Post text**: opens with "New publication: <original title>" (bold on LinkedIn), then an advert for the paper: the finding, the authors second (everyone up to six authors; for a longer list the first author, the CDS authors and the last author "and colleagues"), what/why in plain words, an invitation to read (no limitations),
   the journal last. No links in the body (LinkedIn reduces reach of posts with external links).
 - **First comment**: the full paper title, the DOI and the open-access link. That is where readers look things up.
 - **Which papers**: counted journal articles and reviews with an abstract of at least 80 words (shorter ones are
@@ -335,11 +335,13 @@ CDS overview: this page never feeds the CDS counts, statistics, newsletter or so
   half of the Maastro papers to the institution record. Added to that: papers where a division leader lists a Maastricht
   affiliation (`division_keywords`: Maastro, GROW or Maastricht radiation oncology; hospital departments such as
   Maastricht UMC+ radiology do not count), whoever else is on them.
-- **Divisions**: a paper counts for Clinical Data Science (`cds: true`) when anyone tracked by pubpulse is on it, and for
-  another division when its leader is. Papers with neither are shown as *division not identified*, with first and last
+- **Divisions**: a paper counts for Clinical Data Science (`cds: true`) when anyone tracked by pubpulse is on it, unless
+  the CDS rule gives it to another Maastricht group (see *The team-window rule*), and for another division when its
+  leader is. Papers with neither are shown as *division not identified*, with first and last
   author, so they can be traced. Leaders are listed by hand in `config.yml` → `maastro_divisions`, with their ORCID:
   maastro.nl refuses automated reading, so update the list when a division gets a new leader.
-- **Led by**: the last author leads a paper. *Maastricht-led* means the last author lists Maastro or a
+- **Led by**: the last author leads a paper; on another group's paper with a CDS member as last author, that group's
+  lead does (and the lead's division is credited). *Maastricht-led* means the last author lists Maastro or a
   `division_keywords` affiliation; the rest are collaborations led from outside Maastricht. Papers are labelled with
   their leader when that is a division leader, or anyone who is Maastricht-listed last author on at least
   `frequent_leader_min_papers` papers (found automatically, grouped by first name + surname). The page lists these
@@ -393,7 +395,8 @@ only with a verified group affiliation. **Another group's paper:** when a lead o
 it is that group's paper and does not count. A lead is someone outside CDS who is last author with Maastro or GROW
 on this paper or on any other paper in the archive (papers confirmed by hand excepted). The paper still counts when a
 CDS member is first author, when a CDS professor (role "Professor" on the staff page) is on it, or when it is
-confirmed by hand. Papers you never want counted: `reject:`. That is the whole rule; there are no
+confirmed by hand. A CDS member as last author does not keep it: with another group's lead among the authors it is
+that group's paper. Papers you never want counted: `reject:`. That is the whole rule; there are no
 exceptions by name.
 
 "In the team" means on the staff page; someone who left counts up to the day they were last seen there plus the

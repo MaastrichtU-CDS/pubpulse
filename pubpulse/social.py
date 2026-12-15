@@ -41,7 +41,9 @@ A LinkedIn post of 110 to 170 words, with NO links in it (links go in the first 
 first paragraph "New publication: <paper title>" that is added automatically: do not write that line, and do not
 repeat or rephrase the title anywhere in the post.
 - line 1: the main finding as an inviting, plain sentence (no question hooks, no "excited"), as faithful as the headline
-- line 2: the group authors by name, e.g. "Work by A, B and C with colleagues from X" (the poster will tag them)
+- line 2: the credit line given with the paper ("Credit line: ..."), copied exactly, on its own line. It names the
+  authors in paper order, so the people who led the work are never left out: add no names and drop none (the poster
+  will tag them)
 - then: what was done, in one or two sentences (data, size, method), in everyday words
 - then: why it matters for practice or research, in one or two sentences, in the abstract's own terms
 - then: one sentence inviting people to read the paper (e.g. "The full paper is linked in the comments.")
@@ -81,9 +83,9 @@ Write three parts:
 1. post: 110 to 170 words, no links, in short paragraphs. The post is published under the line "New publication:
    <paper title>", which is added automatically: do not write it, and do not repeat or rephrase the title. Then: the
    main finding in one plain sentence (the abstract's own conclusion; nothing about effects on patients or care,
-   adoption, "now" or cause and effect unless the abstract says so); "Work by <group
-   authors> with colleagues."; what was done (data, size, method) in everyday words; why it matters, in the
-   abstract's own terms; "The full paper is linked in the comments."; "Published in <journal>."; and last, four
+   adoption, "now" or cause and effect unless the abstract says so); the credit line
+   given with the paper, copied exactly on its own line (add no names and drop none); what was done (data, size,
+   method) in everyday words; why it matters, in the abstract's own terms; "The full paper is linked in the comments."; "Published in <journal>."; and last, four
    hashtags: #ClinicalDataScience #Maastro #MaastrichtUniversity and one topical tag.
 2. comment: the paper title, then "Paper: <DOI link>", then "Full text: <open-access link>" if there is one, each on
    its own line.
@@ -100,16 +102,63 @@ def eligible(w: dict) -> bool:
             and len((w.get("abstract") or "").split()) >= MIN_ABSTRACT_WORDS)
 
 
+# The post names every author of a paper with at most this many; a longer list keeps the first author, the CDS authors
+# and the last author "and colleagues". Naming only the group authors credited a middle author for work others led.
+# Same rule as site/social-editor.js creditAuthors().
+CREDIT_ALL_UP_TO = 6
+AUTHOR_LIST_CAP = 100  # OpenAlex list results stop at 100 authors: the last one on record is then not the last author
+
+
+def credit_people(w: dict, names: dict[str, str]) -> tuple[list[tuple[str, bool]], bool]:
+    """The authors to name, in paper order, as (name, is a CDS person), and whether "and colleagues" follows. Used by
+    the post's credit line and by the newsletter."""
+    from .images import card_authors  # local import: images imports this module
+
+    authors = card_authors(w, names)
+    listed = len(w.get("authors") or [])
+    total = max(w.get("author_count") or 0, listed)
+    complete = listed == total and listed < AUTHOR_LIST_CAP
+    if complete and total <= CREDIT_ALL_UP_TO:
+        return authors, False
+    keep = [a for i, a in enumerate(authors) if i == 0 or a[1] or (complete and i == listed - 1)]
+    return keep, len(keep) < max(total, len(authors))
+
+
+def credit_authors(w: dict, names: dict[str, str]) -> tuple[list[str], bool]:
+    """The names for the post's credit line, in paper order, and whether "and colleagues" follows."""
+    people, colleagues = credit_people(w, names)
+    return [name for name, _ in people], colleagues
+
+
+def and_list(names: list[str]) -> str:
+    return ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+
+
+def credit_line(w: dict, names: dict[str, str]) -> str:
+    """"Work by A, B and C." or "Work by A, B and colleagues."; empty when no author is on record."""
+    people, colleagues = credit_authors(w, names)
+    if not people:
+        return ""
+    return f"Work by {', '.join(people) + ' and colleagues' if colleagues else and_list(people)}."
+
+
+def same_link(a: str | None, b: str | None) -> bool:
+    key = lambda u: (u or "").strip().lower().rstrip("/").removeprefix("http://").removeprefix("https://")
+    return bool(a and b) and key(a) == key(b)
+
+
 def user_message(w: dict, names: dict[str, str]) -> str:
     members = ", ".join(names.get(s, s) for s in w.get("group_members", []))
+    doi = w.get("doi") or w.get("landing_url") or w.get("openalex_url")
+    oa = w.get("oa_url") if not same_link(w.get("oa_url"), doi) else None  # the same link twice is no second link
     lines = [
         f"Title: {w['title']}",
         f"Journal: {w.get('journal') or 'unknown'}",
         f"Published: {w.get('publication_date') or 'unknown'} ({w.get('type')})",
         f"Group authors: {members or 'none listed'}",
-        f"First authors: {', '.join(w.get('authors', [])[:3])} (total {w.get('author_count')})",
-        f"DOI link: {w.get('doi') or w.get('landing_url') or w.get('openalex_url')}",
-        f"Open-access link: {w.get('oa_url') or 'none'}",
+        f"Credit line: {credit_line(w, names) or 'none: leave that line out'} ({w.get('author_count') or len(w.get('authors') or [])} authors in total)",
+        f"DOI link: {doi}",
+        f"Open-access link: {oa or 'none'}",
         "",
         "Abstract:",
         w.get("abstract") or "(no abstract)",

@@ -165,7 +165,8 @@ def led_by_other_group(w: dict, people: list[dict], senior_keywords: list, senio
     """The name of another Maastricht group's lead on the paper, or None. A lead is the last author when not CDS and
     listed with Maastro / GROW, or any author known as a Maastro / GROW senior (last author with that affiliation on a
     paper in the archive), wherever they are in the author list. A CDS first author or a CDS professor on the paper
-    keeps it a CDS paper."""
+    keeps it a CDS paper. A CDS member as last author does not: with another group's lead on it, the paper is that
+    group's (Cecile Wolfs last author with Frank Verhaegen on it is a paper of the Verhaegen group)."""
     members = w.get("author_members") or []
     authors = w.get("authors") or []
     if not members or members[0] or not senior_keywords:
@@ -224,6 +225,7 @@ def apply_overrides(works: list[dict], overrides: dict, people: list[dict] | Non
         if w["id"] in overrides["reject"]:
             continue
         w.pop("other_group", None)
+        w.pop("manual", None)  # a confirmation taken out of overrides.yml must not leave its label behind
         lead = led_by_other_group(w, people or [], senior_keywords or [], seniors)
         if lead and w["id"] not in overrides["confirm"]:
             # Another group's lead is on it: the paper is that group's, whatever the affiliations say.
