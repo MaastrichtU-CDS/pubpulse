@@ -70,7 +70,7 @@ people:
   active_from: '2026-11-16'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   identifier_discovery_checked_at: '2026-11-23'
 - slug: ali-al-zein
   name: Ali Al Zein
@@ -87,7 +87,7 @@ people:
   active_from: '2026-10-21'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: ali-zaila
   name: Ali Zaila
   profile_url: https://www.clinicaldatascience.nl/ali-zaila
@@ -103,7 +103,7 @@ people:
   active_from: '2026-10-21'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   identifier_discovery_checked_at: '2026-11-30'
 - slug: ananya-choudhury
   name: Ananya Choudhury
@@ -172,7 +172,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: anne-lore-bynens
   name: Anne-Lore Bynens
   profile_url: https://www.clinicaldatascience.nl/anne-lore-bynens
@@ -332,7 +332,7 @@ people:
   active_from: '2026-10-21'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: balu-krishna-sasidharan
   name: Balu Krishna Sasidharan
   profile_url: https://www.clinicaldatascience.nl/balu-krishna-sasidharan
@@ -349,7 +349,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: cecile-wolfs
   name: Cecile Wolfs
   profile_url: https://www.clinicaldatascience.nl/cecile-wolfs
@@ -530,7 +530,7 @@ people:
   active_from: '2026-10-21'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: en-hu
   name: En Hu
   profile_url: https://www.clinicaldatascience.nl/en-hu
@@ -598,7 +598,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: fiona-zegwaard-gelink
   name: Fiona Zegwaard - Gelink
   profile_url: https://www.clinicaldatascience.nl/fiona-zegwaard-gelink
@@ -615,7 +615,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: frederik-behets
   name: Frederik Behets
   profile_url: https://www.clinicaldatascience.nl/frederik-behets
@@ -632,7 +632,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: gleb-tsikhanovich
   name: Gleb Tsikhanovich
   profile_url: https://www.clinicaldatascience.nl/gleb-tsikhanovich
@@ -649,7 +649,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: hannah-mary-thomas
   name: Hannah Mary Thomas
   profile_url: https://www.clinicaldatascience.nl/hannah-mary-thomas
@@ -825,7 +825,7 @@ people:
   publication_author_ids:
   - A5032778263
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: jikai-zhou
   name: Jikai Zhou
   profile_url: https://www.clinicaldatascience.nl/jikai-zhou
@@ -881,7 +881,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: johan-van-soest
   name: Johan van Soest
   profile_url: https://www.clinicaldatascience.nl/Staff/johan-van-soest
@@ -948,7 +948,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: leonard-nurnberg
   name: Leonard Nürnberg
   profile_url: https://www.clinicaldatascience.nl/leonard-nurnberg
@@ -1337,7 +1337,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: matthijs-sloep
   name: Matthijs Sloep
   profile_url: https://www.clinicaldatascience.nl/matthijs-sloep
@@ -1380,7 +1380,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: meng-zhou
   name: Meng Zhou
   profile_url: https://www.clinicaldatascience.nl/meng-zhou
@@ -1441,7 +1441,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: minghua-li
   name: Minghua Li
   profile_url: https://www.clinicaldatascience.nl/minghua-li
@@ -1490,7 +1490,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: monique-roos-koekkelkoren
   name: Monique Roos-Koekkelkoren
   profile_url: https://www.clinicaldatascience.nl/monique-roos-koekkelkoren
@@ -1507,7 +1507,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: petros-kalendralis
   name: Petros Kalendralis
   profile_url: https://www.clinicaldatascience.nl/Staff/petros-kalendralis
@@ -1646,7 +1646,7 @@ people:
   active_until: null
   needs_review: false
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   orcid_discovered: 0009-0005-7406-9195
   identifier_evidence:
     orcid:
@@ -1814,7 +1814,7 @@ people:
   publication_author_ids:
   - A5153110077
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: simone-mingels
   name: Simone Mingels
   profile_url: https://www.clinicaldatascience.nl/simone-mingels
@@ -1859,7 +1859,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: thijs-ackermans
   name: Thijs Ackermans
   profile_url: https://www.clinicaldatascience.nl/thijs-ackermans
@@ -1986,7 +1986,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: vikram-baliga
   name: Vikram Baliga
   profile_url: https://www.clinicaldatascience.nl/vikram-baliga
@@ -2003,7 +2003,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: wenjie-liang
   name: Wenjie Liang
   profile_url: https://www.clinicaldatascience.nl/wenjie-liang
@@ -2087,7 +2087,7 @@ people:
   active_from: '2026-10-21'
   active_until: null
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: yemu-katanda
   name: Yemu Katanda
   profile_url: https://www.clinicaldatascience.nl/yemu-katanda
@@ -2104,7 +2104,7 @@ people:
   active_until: null
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - slug: yomi-okegunna
   name: Yomi Okegunna
   profile_url: https://www.clinicaldatascience.nl/yomi-okegunna
@@ -2183,7 +2183,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-12-14'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
 - section: previous
   slug: abhimanyu-anand
   name: Abhimanyu Anand
@@ -2196,8 +2196,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -2216,8 +2216,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 19
     recent_shared_papers: 15
@@ -2346,8 +2346,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 17
     recent_shared_papers: 3
@@ -2640,8 +2640,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 3
@@ -2710,8 +2710,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -2745,8 +2745,8 @@ people:
   publication_name_aliases:
   - Ashish Kumar Jha
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 4
     recent_shared_papers: 3
@@ -2766,7 +2766,7 @@ people:
     openalex_id: A5101907197
     orcid: 0000-0001-5998-3206
   identifier_discovery_checked_at: '2026-12-14'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   publication_author_ids:
   - A5101907197
   orcid_openalex: 0000-0001-5998-3206
@@ -2831,8 +2831,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -2851,8 +2851,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 0
@@ -2874,8 +2874,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 2
     recent_shared_papers: 1
@@ -2991,11 +2991,11 @@ people:
   active_from: '2026-10-21'
   active_until: '2026-11-09'
   needs_review: true
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   former_observed_at: '2026-11-09'
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3014,8 +3014,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3034,8 +3034,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3054,8 +3054,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3074,8 +3074,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3094,8 +3094,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 4
     recent_shared_papers: 2
@@ -3179,11 +3179,11 @@ people:
   active_until: '2026-12-07'
   needs_review: true
   identifier_discovery_checked_at: '2026-10-21'
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   former_observed_at: '2026-12-07'
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3202,8 +3202,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3222,8 +3222,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3242,8 +3242,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3262,8 +3262,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3282,8 +3282,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3302,8 +3302,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 9
     recent_shared_papers: 3
@@ -3382,8 +3382,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 5
     recent_shared_papers: 0
@@ -3410,8 +3410,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 8
     recent_shared_papers: 5
@@ -3602,8 +3602,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3622,8 +3622,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3642,8 +3642,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3662,8 +3662,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -3713,8 +3713,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3733,8 +3733,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3753,8 +3753,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 8
     recent_shared_papers: 4
@@ -3853,8 +3853,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3873,8 +3873,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3893,8 +3893,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -3913,8 +3913,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 2
     recent_shared_papers: 0
@@ -3964,8 +3964,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 4
     recent_shared_papers: 4
@@ -4031,8 +4031,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 4
     recent_shared_papers: 3
@@ -4099,8 +4099,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 0
@@ -4152,8 +4152,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4172,8 +4172,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4192,8 +4192,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4212,8 +4212,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4232,8 +4232,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4252,8 +4252,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4272,8 +4272,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4292,8 +4292,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4312,8 +4312,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4332,8 +4332,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4352,8 +4352,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -4381,8 +4381,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4401,8 +4401,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 6
     recent_shared_papers: 5
@@ -4427,7 +4427,7 @@ people:
   - work: W4407897666
     openalex_id: A5114227384
     orcid: null
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   publication_author_ids:
   - A5114227384
   - A5120926234
@@ -4446,8 +4446,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -4477,8 +4477,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -4550,8 +4550,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 5
     recent_shared_papers: 5
@@ -4572,7 +4572,7 @@ people:
   orcid_openalex: 0000-0002-7224-7198
   publication_name_aliases:
   - M Cloots
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   identifier_discovery_checked_at: '2026-11-30'
 - section: previous
   slug: marie-picquet
@@ -4586,8 +4586,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4606,8 +4606,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 1
@@ -4624,7 +4624,7 @@ people:
   orcid_openalex: 0000-0003-3379-7290
   publication_name_aliases:
   - J. Martijn Nobel
-  resolved_at: '2026-12-15'
+  resolved_at: '2026-12-16'
   identifier_discovery_checked_at: '2026-11-23'
 - section: previous
   slug: mattea-welch
@@ -4638,8 +4638,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 0
@@ -4658,8 +4658,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 1
@@ -4712,8 +4712,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 0
@@ -4732,8 +4732,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4752,8 +4752,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4772,8 +4772,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4792,8 +4792,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4814,8 +4814,8 @@ people:
   publication_name_aliases:
   - Pedro da Costa Mateus
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 5
     recent_shared_papers: 4
@@ -4950,8 +4950,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4970,8 +4970,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -4990,8 +4990,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5010,8 +5010,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5030,8 +5030,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 3
@@ -5064,8 +5064,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5084,8 +5084,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5104,8 +5104,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5124,8 +5124,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5144,8 +5144,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 1
     recent_shared_papers: 0
@@ -5171,8 +5171,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 2
@@ -5246,8 +5246,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5266,8 +5266,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5286,8 +5286,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5306,8 +5306,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5326,8 +5326,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5346,8 +5346,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5366,8 +5366,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5386,8 +5386,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 11
     recent_shared_papers: 9
@@ -5633,8 +5633,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 3
@@ -5772,8 +5772,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: true
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 0
     recent_shared_papers: 0
@@ -5792,8 +5792,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 4
     recent_shared_papers: 0
@@ -5875,8 +5875,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 3
     recent_shared_papers: 2
@@ -5914,8 +5914,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 21
     recent_shared_papers: 15
@@ -5994,8 +5994,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 7
     recent_shared_papers: 4
@@ -6187,8 +6187,8 @@ people:
   former_observed_at: '2026-10-21'
   needs_review: false
   former_collaboration:
-    checked_at: '2026-12-15'
-    window_start: '2024-12-15'
+    checked_at: '2026-12-16'
+    window_start: '2024-12-16'
     recent_months: 24
     shared_papers: 7
     recent_shared_papers: 3
