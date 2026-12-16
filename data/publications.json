@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:26:25+00:00",
+ "generated": "2026-12-16T16:12:29+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -14,8 +14,10 @@
  "last_run": {
   "date": "2026-12-16",
   "baseline": false,
-  "new_count": 0,
-  "new_ids": [],
+  "new_count": 1,
+  "new_ids": [
+   "W7252389015"
+  ],
   "needs_review": [
    "alexandra-afanasiuc",
    "ali-al-zein",
@@ -3998,6 +4000,109 @@
   }
  ],
  "works": [
+  {
+   "id": "W7252389015",
+   "openalex_url": "https://openalex.org/W7252389015",
+   "doi": "https://doi.org/10.64898/2026.12.13.26370346",
+   "title": "Do whole-slide foundation-model embeddings improve clinicopathologic prognostic models in head and neck cancer?",
+   "publication_date": "2026-12-15",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "medRxiv",
+   "source_id": "S3005729997",
+   "source_type": "repository",
+   "biblio": {},
+   "landing_url": "https://doi.org/10.64898/2026.12.13.26370346",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.64898/2026.12.13.26370346",
+   "license": "cc-by",
+   "pdf_url": null,
+   "authors": [
+    "Farshad Jafarpour",
+    "Andre L.A.J. Dekker",
+    "Paolo Zaffino",
+    "Leonard Wee",
+    "Markus Eckstein"
+   ],
+   "author_members": [
+    "farshad-jafarpour",
+    "andre-dekker",
+    null,
+    "leonard-wee",
+    null
+   ],
+   "author_profiles": {
+    "farshad-jafarpour": {
+     "openalex_id": "A5149209453",
+     "orcid": null,
+     "match": "name",
+     "affiliations": [
+      "Magna Graecia University",
+      "Department of Experimental and Clinical Medicine, Magna Graecia University, Catanzaro, Italy;"
+     ]
+    },
+    "andre-dekker": {
+     "openalex_id": "A5013513157",
+     "orcid": "0000-0002-0422-7996",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University",
+      "Department of Clinical Data Science, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands;"
+     ]
+    },
+    "leonard-wee": {
+     "openalex_id": "A5004688031",
+     "orcid": "0000-0003-1612-9055",
+     "match": "openalex",
+     "affiliations": [
+      "Maastricht University",
+      "Department of Clinical Data Science, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands;"
+     ]
+    }
+   },
+   "author_positions": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "author_count": 5,
+   "group_members": [
+    "andre-dekker",
+    "leonard-wee"
+   ],
+   "member_affiliations": {
+    "andre-dekker": [
+     "Maastricht University",
+     "Department of Clinical Data Science, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands;"
+    ],
+    "leonard-wee": [
+     "Maastricht University",
+     "Department of Clinical Data Science, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, the Netherlands;"
+    ]
+   },
+   "affiliation_status": {
+    "andre-dekker": "verified",
+    "leonard-wee": "verified"
+   },
+   "senior_affiliations": [
+    "Comprehensive Cancer Center Erlangen",
+    "Institute of Pathology and Comprehensive Cancer Center EMN, University Hospital Erlangen, Friedrich-Alexander-University, Erlangen, Germany"
+   ],
+   "cited_by_count": 0,
+   "abstract": "Purpose. Studies report that whole-slide images (WSI) improve prognostic models in head and neck squamous cell carcinoma over staging-based models. We tested whether WSI foundation-model embeddings add prognostic value for cancer-specific survival (CSS) and recurrence to routine clinical variables and pathology-report fields. Methods. In the HANCOCK cohort (763 surgical patients; 124 CSS events, 175 recurrences; 611 training, 152 test), we fitted penalized Cox models from 25 clinical and pathology-report variables (Clin+Path model), with and without UNI foundation-model embeddings averaged over each lymph-node or primary-tumor slide. We measured the change in concordance index (Δc) in test patients, with paired-bootstrap 95% CIs. We repeated each fit on three random training samples, counting added value if at least two CIs lay above zero. We set this rule and the Clin+Path model's features and penalty post hoc. We also compared the Clin+Path model with a staging-only model of pathological tumor (T) and node (N) categories. Results. Values are means of three fits, and ranges span their 95% CIs. The Clin+Path model's concordance index was 0.771 (0.684 to 0.839) for CSS and 0.720 (0.609 to 0.818) for recurrence. For CSS, the Clin+Path model exceeded the staging-only model by Δc = +0.119 (+0.002 to +0.260). No WSI comparison had its CI above zero in more than one fit. The largest mean gain was +0.048 (−0.037 to +0.164; 14 test events; minimum detectable effect, 0.107), from lymph-node slides on CSS. Conclusion. In HANCOCK, averaged UNI embeddings added no detectable value to the Clin+Path model. For CSS, the Clin+Path model discriminated better than the staging-only model. Claims of added value from WSI should be tested against pathology-report fields with paired tests.",
+   "verified": true,
+   "counted_members": [
+    "andre-dekker",
+    "leonard-wee"
+   ],
+   "counted": true,
+   "listed_elsewhere": false,
+   "first_seen": "2026-12-16",
+   "journal_impact": null,
+   "journal_h_index": null
+  },
   {
    "id": "W7250379623",
    "openalex_url": "https://openalex.org/W7250379623",
@@ -13402,7 +13507,7 @@
     "leroy-volmer": "verified"
    },
    "senior_affiliations": [],
-   "cited_by_count": 8,
+   "cited_by_count": 9,
    "abstract": "Clinical deployment of automated brain MRI analysis faces a fundamental challenge: clinical data is heterogeneous and noisy, and high-quality labels are prohibitively costly to obtain. Self-supervised learning (SSL) can address this by leveraging the vast amounts of unlabeled data produced in clinical workflows to train robust \\textit{foundation models} that adapt out-of-domain with minimal supervision. However, the development of foundation models for brain MRI has been limited by small pretraining datasets and in-domain benchmarking focused on high-quality, research-grade data. To address this gap, we organized the FOMO25 challenge as a satellite event at MICCAI 2025. FOMO25 provided participants with a large pretraining dataset, FOMO60K, and evaluated models on data sourced directly from clinical workflows in few-shot and out-of-domain settings. Tasks covered infarct classification, meningioma segmentation, and brain age regression, and considered both models trained on FOMO60K (method track) and any data (open track). Nineteen foundation models from sixteen teams were evaluated using a standardized containerized pipeline. Results show that (a) self-supervised pretraining improves generalization on clinical data under domain shift, with the strongest models trained \\textit{out-of-domain} surpassing supervised baselines trained \\textit{in-domain}. (b) No single pretraining objective benefits all tasks: MAE favors segmentation, hybrid reconstruction-contrastive objectives favor classification, and (c) strong performance was achieved by small pretrained models, and improvements from scaling model size and training duration did not yield reliable benefits.",
    "verified": true,
    "counted_members": [
@@ -19214,7 +19319,7 @@
     "Department of Radiation Oncology, Key Laboratory of Cancer Prevention and Therapy, Tianjin Medical University Cancer Institute & Hospital, National Clinical Research Center for Cancer, Tianjin’s Clinical Research Center for Cancer, Tianjin, 300060, China",
     "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, China"
    ],
-   "cited_by_count": 13,
+   "cited_by_count": 14,
    "abstract": "BACKGROUND: Accurate preoperative prediction of pathological complete response (pCR) following neoadjuvant chemoimmunotherapy (nCIT) could help individualize treatment for patients with esophageal squamous cell carcinoma (ESCC). This study aimed to develop and externally validate an interpretable multimodal machine learning framework that integrates CT radiomics and H&E-stained whole-slide images pathomics to predict pCR. METHODS: In this multicenter, retrospective study, 335 patients with ESCC who received nCIT followed by esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (181 patients) and an internal test set (115 patients), while data from the other two centers comprised an external test set (39 patients). We developed unimodal radiomics and pathomics models, and two multimodal fusion models-an intermediate fusion model (MIFM) and a late fusion model (MLFM). Model performance was evaluated using the area under the curve (AUC), accuracy, sensitivity, specificity, and F1 score, with exploratory survival stratification by observed and model-predicted pCR status. Interpretability was treated as a design constraint and operationalized at both the feature and model levels. RESULTS: The MIFM outperformed unimodal models and the MLFM across all cohorts, achieving AUC/accuracy/sensitivity/specificity/F1 score of 0.97/0.93/0.84/0.96/0.86 (training set), 0.78/0.87/0.62/0.93/0.63 (internal test set), and 0.76/0.77/0.54/0.88/0.61 (external test set). Both observed and predicted pCR status showed exploratory prognostic stratification for overall survival. Feature definitions were mathematically or morphologically explicit, and case-level/cohort-level explanations together with decision-pathway views provided insights into model reasoning. We additionally provide a user-friendly Graphical User Interface to facilitate clinical practice. CONCLUSIONS: We developed and externally validated an interpretable radiopathomics fusion framework that predicts pCR after nCIT in ESCC using standard-of-care data. This model holds promise as an effective tool for guiding individualized decisions between surveillance and timely surgery.",
    "verified": true,
    "counted_members": [
@@ -28088,7 +28193,7 @@
     "Data Science Institute (DSI), Hasselt University, Belgium",
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, P.O. Box 616, Maastricht, 6200 MD, Netherlands, 31 43 38 81863"
    ],
-   "cited_by_count": 33,
+   "cited_by_count": 35,
    "abstract": "Background: The International Classification of Diseases (ICD), developed by the World Health Organization, standardizes health condition coding to support health care policy, research, and billing, but artificial intelligence automation, while promising, still underperforms compared with human accuracy and lacks the explainability needed for adoption in medical settings. Objective: The potential of large language models for assisting medical coders in the ICD-10 coding was explored through the development of a computer-assisted coding system. This study aimed to augment human coding by initially identifying lead terms and using retrieval-augmented generation (RAG)-based methods for computer-assisted coding enhancement. Methods: The explainability dataset from the CodiEsp challenge (CodiEsp-X) was used, featuring 1000 Spanish clinical cases annotated with ICD-10 codes. A new dataset, CodiEsp-X-lead, was generated using GPT-4 to replace full-textual evidence annotations with lead term annotations. A Robustly Optimized BERT (Bidirectional Encoder Representations from Transformers) Pretraining Approach transformer model was fine-tuned for named entity recognition to extract lead terms. GPT-4 was subsequently employed to generate code descriptions from the extracted textual evidence. Using a RAG approach, ICD codes were assigned to the lead terms by querying a vector database of ICD code descriptions with OpenAI's text-embedding-ada-002 model. Results: The fine-tuned Robustly Optimized BERT Pretraining Approach achieved an overall F1-score of 0.80 for ICD lead term extraction on the new CodiEsp-X-lead dataset. GPT-4-generated code descriptions reduced retrieval failures in the RAG approach by approximately 5% for both diagnoses and procedures. However, the overall explainability F1-score for the CodiEsp-X task was limited to 0.305, significantly lower than the state-of-the-art F1-score of 0.633. The diminished performance was partly due to the reliance on code descriptions, as some ICD codes lacked descriptions, and the approach did not fully align with the medical coder's workflow. Conclusions: While lead term extraction showed promising results, the subsequent RAG-based code assignment using GPT-4 and code descriptions was less effective. Future research should focus on refining the approach to more closely mimic the medical coder's workflow, potentially integrating the alphabetic index and official coding guidelines, rather than relying solely on code descriptions. This alignment may enhance system accuracy and better support medical coders in practice.",
    "verified": true,
    "counted_members": [
@@ -29386,7 +29491,7 @@
    "publication_date": "2025-01-01",
    "year": 2025,
    "type": "conference-abstract",
-   "journal": "Journal of Crohn s and Colitis",
+   "journal": "Journal of Crohn's and Colitis",
    "source_id": "S2735960814",
    "source_type": "journal",
    "biblio": {
@@ -29570,7 +29675,7 @@
    "publication_date": "2025-01-01",
    "year": 2025,
    "type": "conference-abstract",
-   "journal": "Journal of Crohn s and Colitis",
+   "journal": "Journal of Crohn's and Colitis",
    "source_id": "S2735960814",
    "source_type": "journal",
    "biblio": {
@@ -29764,7 +29869,7 @@
    "publication_date": "2025-01-01",
    "year": 2025,
    "type": "conference-abstract",
-   "journal": "Journal of Crohn s and Colitis",
+   "journal": "Journal of Crohn's and Colitis",
    "source_id": "S2735960814",
    "source_type": "journal",
    "biblio": {
@@ -33196,7 +33301,7 @@
    "publication_date": "2024-07-26",
    "year": 2024,
    "type": "article",
-   "journal": "BMC Women s Health",
+   "journal": "BMC Women's Health",
    "source_id": "S94788606",
    "source_type": "journal",
    "biblio": {
@@ -38079,7 +38184,7 @@
     "Maastricht University",
     "Maastricht University, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 43,
+   "cited_by_count": 44,
    "abstract": "Synthetic data promises to be a viable alternative when data collection and data sharing may not be feasible or cost effective, but it raises distinct ethical issue that merit serious consideration. [Image: see text]",
    "verified": false,
    "counted_members": [

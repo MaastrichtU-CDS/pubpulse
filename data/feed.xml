@@ -4,7 +4,16 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-16T01:26:25+00:00</updated>
+<updated>2026-12-16T16:12:29+00:00</updated>
+<entry>
+<title>Do whole-slide foundation-model embeddings improve clinicopathologic prognostic models in head and neck cancer?</title>
+<link href="https://doi.org/10.64898/2026.12.13.26370346"/>
+<id>https://openalex.org/W7252389015</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>medRxiv · 2026-12-15 · group authors: Andre Dekker, Leonard Wee
+
+Purpose. Studies report that whole-slide images (WSI) improve prognostic models in head and neck squamous cell carcinoma over staging-based models. We tested whether WSI foundation-model embeddings add prognostic value for cancer-specific survival (CSS) and recurrence to routine clinical variables and pathology-report fields. Methods. In the HANCOCK cohort (763 surgical patients; 124 CSS events, 175 recurrences; 611 training, 152 test), we fitted penalized Cox models from 25 clinical and pathology-report variables (Clin+Path model), with and without UNI foundation-model embeddings averaged over each lymph-node or primary-tumor slide. We measured the change in concordance index (Δc) in test patients, with paired-bootstrap 95% CIs. We repeated each fit on three random training samples, counting added value if at least two CIs lay above zero. We set this rule and the Clin+Path model's features and penalty post hoc. We also compared the Clin+Path model with a staging-only model of pathological tumor (T) and node (N) categories. Results. Values are means of three fits, and ranges span their 95% CIs. The Clin+Path model's concordance index was 0.771 (0.684 to 0.839) for CSS and 0.720 (0.609 to 0.818) for recurrence. For CSS, the Clin+Path model exceeded the staging-only model by Δc = +0.119 (+0.002 to +0.260). No WSI comparison had its CI above zero in more than one fit. The largest mean gain was +0.048 (−0.037 to +0.164; 14 test events; minimum detectable effect, 0.107), from lymph-node slides on CSS. Conclusion. In HANCOCK, averaged UNI embeddings added no detectable value to the Clin+Path model. For CSS, the Clin+Path model discriminated better than the staging-only model. Claims of added value from WSI should be tested against pathology-report fields with paired tests.</summary>
+</entry>
 <entry>
 <title>Interfraction Error Identification In Transit Portal Dosimetry Time Series Using Spatio-Temporal Deep Learning</title>
 <link href="https://doi.org/10.48550/arxiv.2612.16790"/>
@@ -403,14 +412,5 @@ Introduction Rare and heterogeneous disease research increasingly relies on priv
 <id>https://openalex.org/W7203935885</id>
 <updated>2026-10-21T00:00:00Z</updated>
 <summary>Journal of Cancer Policy · 2026-11-10 · group authors: Andre Dekker</summary>
-</entry>
-<entry>
-<title>Foundation artificial intelligence models for health recognition by use of face photographs (FAHR-Face): a model development and validation study</title>
-<link href="https://doi.org/10.1016/j.landig.2026.101056"/>
-<id>https://openalex.org/W7222957496</id>
-<updated>2026-10-21T00:00:00Z</updated>
-<summary>The Lancet Digital Health · 2026-10-19 · group authors: Leonard Nürnberg, Dennis Bontempi
-
-BACKGROUND: Facial appearance offers a non-invasive window into health. We built Foundation Artificial Intelligence for Health Recognition-Face (FAHR-Face), a foundation model trained on more than 40 million facial photographs and fine-tuned it for two distinct tasks: biological age estimation (FAHR-FaceAge) and survival prediction (FAHR-FaceSurvival). METHODS: FAHR-FaceAge underwent two-stage, age-balanced fine-tuning on ten public image datasets; FAHR-FaceSurvival was fine-tuned on 34 363 photographs of patients with cancer. Model robustness (cosmetic surgery, make-up, pose, and lighting) and independence (attention mapping) were tested. Both models were clinically tested in two independent cancer patient datasets with survival analysed by multivariate Cox models and adjusted for clinical prognostic factors. FINDINGS: For age estimation, FAHR-FaceAge had the lowest mean absolute error of 5·1 years on public datasets, outperforming benchmark models and maintaining accuracy across the full human lifespan. In patients with cancer, FAHR-FaceAge outperformed a previous age estimation model in survival prognostication. FAHR-FaceSurvival showed robust prediction of mortality, and the highest-risk quartile had more than triple the mortality of the lowest (adjusted hazard ratio 3·23; p&lt;0·0001). These findings were validated in the independent cohort and both models showed generalisability across age, sex, race, and cancer subgroups. The two algorithms provided distinct, complementary prognostic information; attention mapping revealed that each model relied on distinct facial regions. The combination of FAHR-FaceAge and FAHR-FaceSurvival improved prognostic accuracy. INTERPRETATION: A single foundation model can generate inexpensive, scalable facial biomarkers that capture both biological ageing and disease-related mortality risk. The foundation model enabled effective training by use of relatively small clinical datasets. Routine quantitative facial analysis could enhance risk stratification when traditional biomarkers are unavailable. FUNDING: EU European Research Council.</summary>
 </entry>
 </feed>
