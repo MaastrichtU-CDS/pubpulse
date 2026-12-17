@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:50:36+00:00",
+ "generated": "2026-12-17T14:09:13+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -78,7 +78,8 @@
    "papers": 17,
    "unidentified": 2,
    "divisions": {
-    "Clinical Research": 15
+    "Clinical Research": 15,
+    "Clinical Data Science": 3
    }
   },
   {
@@ -87,7 +88,7 @@
    "unidentified": 9,
    "divisions": {
     "Innovation Implementation Research": 4,
-    "Clinical Data Science": 1
+    "Clinical Data Science": 2
    }
   },
   {
@@ -280,9 +281,9 @@
   {
    "name": "Boersma L",
    "papers": 2,
-   "unidentified": 1,
+   "unidentified": 0,
    "divisions": {
-    "Clinical Data Science": 1
+    "Clinical Data Science": 2
    }
   },
   {
@@ -501,11 +502,13 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Physics Research"
    ],
    "leaders": {},
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W7250365694",
@@ -525,7 +528,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Liu Zaiyi"
   },
   {
    "id": "W7237049908",
@@ -645,6 +649,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research"
    ],
    "leaders": {
@@ -653,7 +658,8 @@
      "maastricht": true
     }
    },
-   "led_by": "Liesbeth Jorinne Boersma"
+   "led_by": "Liesbeth Jorinne Boersma",
+   "cds_other_group": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W7239408277",
@@ -748,9 +754,12 @@
    "last_author": "Fijten R",
    "last_author_home": true,
    "maastro": true,
-   "divisions": [],
+   "divisions": [
+    "Clinical Data Science"
+   ],
    "leaders": {},
-   "led_by": "Boersma L"
+   "led_by": "Boersma L",
+   "cds_other_group": "Boersma L"
   },
   {
    "id": "W7238810359",
@@ -1597,7 +1606,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W7224080876",
@@ -1636,7 +1646,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W7223550845",
@@ -1656,7 +1667,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W7222957496",
@@ -1682,7 +1694,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "cds_other_group": "Raymond H. Mak"
   },
   {
    "id": "W7222204940",
@@ -2041,7 +2054,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "cds_other_group": "Farhan Akram"
   },
   {
    "id": "W7225089561",
@@ -2067,7 +2081,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "cds_other_group": "Farhan Akram"
   },
   {
    "id": "W7225110994",
@@ -4155,7 +4170,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Martina Marchetti Deschmann"
   },
   {
    "id": "W7163684480",
@@ -4305,7 +4321,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W7162561577",
@@ -5197,7 +5214,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W4416330735",
@@ -5767,6 +5785,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Clinical Research"
    ],
    "leaders": {
@@ -5775,7 +5794,8 @@
      "maastricht": true
     }
    },
-   "led_by": "Lizza E.L. Hendriks"
+   "led_by": "Lizza E.L. Hendriks",
+   "cds_other_group": "Lizza E.L. Hendriks"
   },
   {
    "id": "W7138434063",
@@ -6689,6 +6709,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research",
     "Physics Research"
    ],
@@ -6703,7 +6724,8 @@
     }
    },
    "led_by": "Maria Jacobs",
-   "led_by_division": "Innovation Implementation Research"
+   "led_by_division": "Innovation Implementation Research",
+   "cds_other_group": "Maria Jacobs"
   },
   {
    "id": "W7127972347",
@@ -10520,6 +10542,7 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research"
    ],
    "leaders": {
@@ -10529,7 +10552,8 @@
     }
    },
    "led_by": "Maria Jacobs",
-   "led_by_division": "Innovation Implementation Research"
+   "led_by_division": "Innovation Implementation Research",
+   "cds_other_group": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W4412672811",
@@ -11634,7 +11658,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Chunjie Tian"
   },
   {
    "id": "W4410447842",
@@ -12034,7 +12059,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Baukelien van Triest"
   },
   {
    "id": "W4410561788",
@@ -12421,6 +12447,7 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research"
    ],
    "leaders": {
@@ -12428,7 +12455,8 @@
      "position": "middle",
      "maastricht": false
     }
-   }
+   },
+   "cds_other_group": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W4409173402",
@@ -12550,6 +12578,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research",
     "Physics Research"
    ],
@@ -12564,7 +12593,8 @@
     }
    },
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4408980271",
@@ -12634,7 +12664,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Cong Liu"
   },
   {
    "id": "W4408744095",
@@ -12907,6 +12938,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Clinical Research"
    ],
    "leaders": {
@@ -12915,7 +12947,8 @@
      "maastricht": true
     }
    },
-   "led_by": "Lizza E.L. Hendriks"
+   "led_by": "Lizza E.L. Hendriks",
+   "cds_other_group": "Lizza E.L. Hendriks"
   },
   {
    "id": "W4408072888",
@@ -12950,8 +12983,11 @@
    "last_author": "Åslaug Helland",
    "last_author_home": false,
    "maastro": true,
-   "divisions": [],
-   "leaders": {}
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {},
+   "cds_other_group": "Lizza E.L. Hendriks"
   },
   {
    "id": "W4407853859",
@@ -14439,6 +14475,7 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research"
    ],
    "leaders": {
@@ -14448,7 +14485,8 @@
     }
    },
    "led_by": "Maria Jacobs",
-   "led_by_division": "Innovation Implementation Research"
+   "led_by_division": "Innovation Implementation Research",
+   "cds_other_group": "Liesbeth Jorinne Boersma"
   },
   {
    "id": "W4404946484",
@@ -15106,6 +15144,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Clinical Research"
    ],
    "leaders": {
@@ -15114,7 +15153,8 @@
      "maastricht": true
     }
    },
-   "led_by": "Lizza E.L. Hendriks"
+   "led_by": "Lizza E.L. Hendriks",
+   "cds_other_group": "Lizza E.L. Hendriks"
   },
   {
    "id": "W4403351431",
@@ -15225,6 +15265,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Clinical Research",
     "Physics Research"
    ],
@@ -15239,7 +15280,8 @@
     }
    },
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4403072039",
@@ -15457,7 +15499,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Francesca Fracasso"
   },
   {
    "id": "W4402907501",
@@ -15542,6 +15585,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Physics Research"
    ],
    "leaders": {
@@ -15551,7 +15595,8 @@
     }
    },
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4402565175",
@@ -15819,8 +15864,11 @@
    "last_author": "Åslaug Helland",
    "last_author_home": false,
    "maastro": true,
-   "divisions": [],
-   "leaders": {}
+   "divisions": [
+    "Clinical Data Science"
+   ],
+   "leaders": {},
+   "cds_other_group": "Lizza E.L. Hendriks"
   },
   {
    "id": "W4402560322",
@@ -16111,6 +16159,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Physics Research"
    ],
    "leaders": {
@@ -16120,7 +16169,8 @@
     }
    },
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4401419073",
@@ -16282,7 +16332,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Agata Jodda"
   },
   {
    "id": "W4400800071",
@@ -16516,6 +16567,7 @@
    "last_author_home": false,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Physics Research"
    ],
    "leaders": {
@@ -16523,7 +16575,8 @@
      "position": "middle",
      "maastricht": true
     }
-   }
+   },
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4400310184",
@@ -17202,6 +17255,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Innovation Implementation Research",
     "Physics Research"
    ],
@@ -17216,7 +17270,8 @@
     }
    },
    "led_by": "Maria Jacobs",
-   "led_by_division": "Innovation Implementation Research"
+   "led_by_division": "Innovation Implementation Research",
+   "cds_other_group": "Maria Jacobs"
   },
   {
    "id": "W4396592229",
@@ -17552,7 +17607,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "P. Olko"
   },
   {
    "id": "W4393074553",
@@ -18508,7 +18564,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Mark R. Ibberson"
   },
   {
    "id": "W4391838659",
@@ -18926,6 +18983,7 @@
    "last_author_home": true,
    "maastro": true,
    "divisions": [
+    "Clinical Data Science",
     "Physics Research"
    ],
    "leaders": {
@@ -18935,7 +18993,8 @@
     }
    },
    "led_by": "Frank Verhaegen",
-   "led_by_division": "Physics Research"
+   "led_by_division": "Physics Research",
+   "cds_other_group": "Frank Verhaegen"
   },
   {
    "id": "W4390863761",
@@ -19346,7 +19405,8 @@
    "divisions": [
     "Clinical Data Science"
    ],
-   "leaders": {}
+   "leaders": {},
+   "cds_other_group": "Dirk Snelders"
   }
  ]
 }
