@@ -92,9 +92,12 @@ def campaign_html(html: str) -> str:
 
 
 def run_monthly(client: Brevo, dg: dict, today: str | None = None) -> int:
-    """Send the monthly issue (out/monthly.html, built by `build`) to the monthly list, on the first Monday of the month
-    only, once. The list is not created here: it is the one subscribers choose in the Brevo sign-up form."""
+    """Send the monthly issue (out/monthly.html, built by `build`) on the first Monday of the month only, once:
+    as a campaign to the monthly list (not created here: it is the one subscribers choose in the Brevo sign-up form),
+    and without unsubscribe link to the fixed addresses in MONTHLY_TO (a secretariat that forwards it within the
+    team). The two do not depend on each other: the fixed addresses get it while the list is empty."""
     from .build import DIGESTS_DIR, archive_digest
+    from .mailer import fixed_addresses, send_copy
     info = json.loads((OUT_DIR / "monthly.json").read_text(encoding="utf-8"))
     today = today or datetime.now(timezone.utc).date().isoformat()
     if info["day"] != today:
@@ -106,16 +109,26 @@ def run_monthly(client: Brevo, dg: dict, today: str | None = None) -> int:
     if not info["count"]:
         log.info("monthly issue of %s has no papers: nothing sent", today)
         return 0
-    lst = client.find_list(dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME)
-    n = int((client.list_info(lst["id"]).get("uniqueSubscribers") or 0)) if lst else 0
-    if not n:
-        log.info("no monthly subscribers%s: nothing sent", "" if lst else " (no Brevo list '%s' yet)" % (dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME))
-        return 0
     html = (OUT_DIR / "monthly.html").read_text(encoding="utf-8")
     subject = (OUT_DIR / "monthly_subject.txt").read_text(encoding="utf-8").strip()
-    camp = client.send_campaign(lst["id"], subject, campaign_html(html), sender(dg), dg.get("from_name") or "pubpulse", reply_to=dg.get("reply_to"))
-    log.info("Brevo monthly campaign %s sent to list %s (%d subscribers)", camp.get("id"), lst["id"], n)
-    archive_digest(html, today, DIGESTS_DIR / "monthly", ids=info["ids"])
+    text = (OUT_DIR / "monthly.txt").read_text(encoding="utf-8") if (OUT_DIR / "monthly.txt").exists() else ""
+    sent = False
+    try:
+        sent = send_copy(fixed_addresses(os.environ.get("MONTHLY_TO")), subject, html, text, dg) > 0
+    except (Exception, SystemExit) as exc:  # the campaign below still goes out
+        log.error("monthly copy to the fixed addresses failed: %s", exc)
+    try:
+        lst = client.find_list(dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME)
+        n = int((client.list_info(lst["id"]).get("uniqueSubscribers") or 0)) if lst else 0
+        if n:
+            camp = client.send_campaign(lst["id"], subject, campaign_html(html), sender(dg), dg.get("from_name") or "pubpulse", reply_to=dg.get("reply_to"))
+            log.info("Brevo monthly campaign %s sent to list %s (%d subscribers)", camp.get("id"), lst["id"], n)
+            sent = True
+        else:
+            log.info("no monthly subscribers%s: no campaign", "" if lst else " (no Brevo list '%s' yet)" % (dg.get("brevo_monthly_list_name") or MONTHLY_LIST_NAME))
+    finally:
+        if sent:  # also when the campaign failed after the copy went out: the issue is not sent twice
+            archive_digest(html, today, DIGESTS_DIR / "monthly", ids=info["ids"])
     return 0
 
 

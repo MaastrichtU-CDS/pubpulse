@@ -795,6 +795,7 @@ def run(config_path: Path | None = None) -> dict:
     monthly_day = next_monthly_day(pubs.get("generated") or datetime.now(timezone.utc).date().isoformat())
     monthly = build_digest(pubs, cfg, issue_date=monthly_day, monthly=monthly_weeks(monthly_day))
     (OUT_DIR / "monthly.html").write_text(monthly["html"], encoding="utf-8")
+    (OUT_DIR / "monthly.txt").write_text(monthly["text"], encoding="utf-8")
     (OUT_DIR / "monthly_subject.txt").write_text(monthly["subject"], encoding="utf-8")
     (OUT_DIR / "monthly.json").write_text(json.dumps({"day": monthly_day, "count": monthly["new_count"], "ids": monthly["ids"]}), encoding="utf-8")
 

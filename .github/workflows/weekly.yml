@@ -50,6 +50,7 @@ jobs:
       SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
       SMTP_FROM: ${{ secrets.SMTP_FROM }}
       DIGEST_TO: ${{ secrets.DIGEST_TO }}
+      MONTHLY_TO: ${{ secrets.MONTHLY_TO }}
       SUBSCRIBERS_KEY: ${{ secrets.SUBSCRIBERS_KEY }}
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -167,9 +168,11 @@ jobs:
         if: env.SEND == 'true' && steps.digest.outputs.new_count != '0' && env.BREVO_API_KEY != ''
         run: python -m pubpulse send-campaign
 
-      - name: Monthly edition to the Brevo monthly list (first Monday of the month)
+      - name: Monthly edition to the Brevo monthly list and to MONTHLY_TO (first Monday of the month)
         # The weekly newsletters of the previous month in one email; the command sends only on the first Monday of the
         # month, once, and only when there is something in it. Independent of this week's news.
+        # MONTHLY_TO (secret, comma-separated): fixed addresses that get it without unsubscribe link, to forward
+        # within the team; sent over the SMTP relay (SMTP_*), also while the monthly list has no subscribers.
         id: email_monthly
         if: "!cancelled() && env.SEND == 'true' && env.BREVO_API_KEY != ''"
         continue-on-error: true

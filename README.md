@@ -212,6 +212,12 @@ Self-service, no maintainer involved. The list lives in **Brevo** (the same acco
   *campaign* to the list "pubpulse weekly" (created automatically on the first send).
 - **Monthly edition**: sent as a campaign to the list "pubpulse monthly" (`digest.brevo_monthly_list_name`) on the
   first Monday of the month. pubpulse does not create this list: nothing is sent until it exists in Brevo.
+- **Monthly edition without unsubscribe link** (optional, secret `MONTHLY_TO`, comma-separated): fixed addresses,
+  for example a secretariat that forwards the issue within the team, get the monthly edition on the same day with
+  the unsubscribe link left out. A Brevo campaign always carries that link, so this copy goes through Brevo's SMTP
+  relay (`SMTP_*` secrets) instead. It is sent even while the monthly list has no subscribers. Test or one-off:
+  `python -m pubpulse build && python -m pubpulse send-monthly-copy --to you@example.org`. Use it for internal
+  addresses only: people who signed up themselves keep the campaign with the link.
 - **Fixed recipients** (optional, `DIGEST_TO`) still get the digest over plain SMTP.
 
 One-time setup in Brevo (about 5 minutes):

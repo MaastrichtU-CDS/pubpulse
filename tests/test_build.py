@@ -314,6 +314,59 @@ def test_monthly_campaign_goes_out_once_on_the_first_monday(tmp_path, monkeypatc
     assert len(client.sent) == 1  # once
 
 
+def test_monthly_issue_goes_to_the_fixed_addresses_without_unsubscribe_link_even_with_an_empty_list(tmp_path, monkeypatch):
+    import json
+    from pubpulse import brevo, build, mailer
+    from pubpulse.build import build_digest
+    out, digests = tmp_path / "out", tmp_path / "digests"
+    out.mkdir()
+    monkeypatch.setattr(brevo, "OUT_DIR", out)
+    monkeypatch.setattr(build, "DIGESTS_DIR", digests)
+    for key, value in {"SMTP_HOST": "relay.example.org", "SMTP_PORT": "587", "SMTP_USER": "user", "SMTP_PASSWORD": "pw", "SMTP_FROM": "sender@example.org"}.items():
+        monkeypatch.setenv(key, value)
+    digest = build_digest({"works": [], "people": [], "last_run": {"date": "2026-12-07"}}, {"site_url": "https://example.org/"})
+    assert "Unsubscribe" in digest["html"]
+    (out / "monthly.html").write_text(digest["html"])
+    (out / "monthly.txt").write_text(digest["text"])
+    (out / "monthly_subject.txt").write_text("pubpulse monthly: 2 new publications in November 2026\n")
+    (out / "monthly.json").write_text(json.dumps({"day": "2026-12-07", "count": 2, "ids": ["W1", "W2"]}))
+    messages = []
+
+    class LocalSMTP:
+        def __init__(self, *args, **kwargs): pass
+        def __enter__(self): return self
+        def __exit__(self, *args): pass
+        def starttls(self): pass
+        def login(self, *args): pass
+        def send_message(self, message): messages.append(message)
+
+    monkeypatch.setattr(mailer.smtplib, "SMTP", LocalSMTP)
+    monkeypatch.setattr(mailer.time, "sleep", lambda s: None)
+
+    class Client:
+        sent = []
+        def find_list(self, name): return {"id": 7}
+        def list_info(self, list_id): return {"uniqueSubscribers": 0}
+        def send_campaign(self, *a, **kw): self.sent.append(a); return {"id": 1}
+
+    monkeypatch.delenv("MONTHLY_TO", raising=False)
+    brevo.run_monthly(Client(), {}, today="2026-12-07")
+    assert messages == [] and not (digests / "monthly").exists()  # no fixed address, empty list: nothing sent
+
+    monkeypatch.setenv("MONTHLY_TO", "Office@example.org, office@example.org")
+    brevo.run_monthly(Client(), {"reply_to": "editor@example.org"}, today="2026-12-07")
+    assert [m["To"] for m in messages] == ["office@example.org"] and Client.sent == []
+    message = messages[0]
+    page = message.get_body(preferencelist=("html",)).get_content()
+    plain = message.get_body(preferencelist=("plain",)).get_content()
+    assert "nsubscribe" not in page and "UNSUBSCRIBE_URL" not in page and ">Subscribe</a>" in page
+    assert "nsubscribe" not in plain and "All publications: https://example.org/" in plain
+    assert message["List-Unsubscribe"] is None and message["Reply-To"] == "editor@example.org"
+    assert (digests / "monthly" / "2026-12-07.html").exists()
+    brevo.run_monthly(Client(), {}, today="2026-12-07")
+    assert len(messages) == 1  # once
+
+
 def test_newsletter_pages_link_to_the_previous_and_next_issue(tmp_path):
     from pubpulse.build import archive_digest, write_digest_pages
     digests = tmp_path / "digests"
