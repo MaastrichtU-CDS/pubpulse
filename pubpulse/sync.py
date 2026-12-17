@@ -164,8 +164,8 @@ def maastricht_seniors(works: list[dict], people: list[dict], senior_keywords: l
 def led_by_other_group(w: dict, people: list[dict], senior_keywords: list, seniors: set = frozenset()) -> str | None:
     """The name of another Maastricht group's lead on the paper, or None. A lead is the last author when not CDS and
     listed with Maastro / GROW, or any author known as a Maastro / GROW senior (last author with that affiliation on a
-    paper in the archive), wherever they are in the author list. A CDS first author or a CDS professor on the paper
-    keeps it a CDS paper. A CDS member as last author does not: with another group's lead on it, the paper is that
+    paper in the archive), wherever they are in the author list. The name becomes a label on the paper (it still
+    counts; see apply_overrides). A CDS first author or a CDS professor on the paper keeps it a CDS paper. A CDS member as last author does not: with another group's lead on it, the paper is that
     group's (Cecile Wolfs last author with Frank Verhaegen on it is a paper of the Verhaegen group)."""
     members = w.get("author_members") or []
     authors = w.get("authors") or []
@@ -182,6 +182,32 @@ def led_by_other_group(w: dict, people: list[dict], senior_keywords: list, senio
         if (i >= len(members) or not members[i]) and author_name_key(name) in seniors and not is_cds_name(name, people):
             return name
     return None
+
+
+AUTHOR_LIST_CAP = 100  # OpenAlex list results stop at 100 authors: the last one on record is then not the last author
+
+
+def led_from_outside(w: dict, people: list[dict], local_keywords: list) -> str | None:
+    """The last author's name when the paper was led from outside Maastricht, or None. Led from outside: the last
+    author is listed with no Maastricht affiliation and no CDS member is first or last author, so the group's part is a
+    middle authorship (Sander Puts second of three on a paper of the Guangdong radiology group). A CDS professor on
+    the paper keeps it a CDS paper. Unknown is not outside: no affiliation on record for the last author, or an author
+    list cut off at 100. A tracked person listed with another institution only (a former visitor back home) is not a
+    CDS author here."""
+    members = w.get("author_members") or []
+    authors = w.get("authors") or []
+    affiliations = w.get("senior_affiliations") or []
+    if not local_keywords or not members or not authors or not affiliations or len(authors) >= AUTHOR_LIST_CAP:
+        return None
+    if affiliation_matches(affiliations, local_keywords) or is_cds_name(authors[-1], people):
+        return None
+    status = w.get("affiliation_status") or {}
+    own = {m for m in w.get("group_members") or [] if status.get(m) != "mismatch"}
+    if not own or members[0] in own or members[-1] in own:
+        return None
+    if {p["slug"] for p in people if is_cds_professor(p)} & set(w.get("group_members") or []):
+        return None
+    return authors[-1]
 
 
 # Journals print conference abstract books as supplements (ESTRO in Radiotherapy and Oncology, ESMO in Annals of
@@ -215,7 +241,12 @@ def conference_abstract_type(w: dict) -> str | None:
 
 
 def apply_overrides(works: list[dict], overrides: dict, people: list[dict] | None = None,
-                    senior_keywords: list | None = None) -> list[dict]:
+                    senior_keywords: list | None = None, local_keywords: list | None = None) -> list[dict]:
+    """Fix types, drop rejected papers, apply confirmations and label the papers another group led: w["other_group"] is
+    that group's lead (a Maastricht group's lead is on the paper, or it was led from outside Maastricht). The label is
+    information only: the paper counts like any other. The website and the divisions page can leave these papers out,
+    an option that is off by default; the newsletter lists them in a section of their own.
+    local_keywords: words that make an affiliation a Maastricht one. Without them no paper is "led from outside"."""
     for w in works:
         if (fixed := conference_abstract_type(w)):
             w["type"] = fixed
@@ -224,14 +255,19 @@ def apply_overrides(works: list[dict], overrides: dict, people: list[dict] | Non
     for w in works:
         if w["id"] in overrides["reject"]:
             continue
-        w.pop("other_group", None)
+        was_labelled = w.pop("other_group", None)
         w.pop("manual", None)  # a confirmation taken out of overrides.yml must not leave its label behind
+        if was_labelled and not w.get("counted") and not w.get("counted_members"):
+            # Stored while such papers were not counted (until December 2026) and not fetched again: count it again.
+            status = w.get("affiliation_status") or {}
+            own = [m for m in w.get("group_members") or [] if status.get(m) != "mismatch"]
+            if own:
+                w["counted_members"], w["counted"], w["listed_elsewhere"] = own, True, False
+                w["verified"] = any(status.get(m) == "verified" for m in own)
         lead = led_by_other_group(w, people or [], senior_keywords or [], seniors)
+        if not lead and w.get("counted"):
+            lead = led_from_outside(w, people or [], local_keywords or [])
         if lead and w["id"] not in overrides["confirm"]:
-            # Another group's lead is on it: the paper is that group's, whatever the affiliations say.
-            w["verified"] = w["counted"] = False
-            w["counted_members"] = []
-            w["listed_elsewhere"] = bool(w.get("group_members"))
             w["other_group"] = lead
         if w["id"] in overrides["confirm"]:
             w["verified"] = True
@@ -1051,7 +1087,10 @@ def run(dry_run: bool = False, skip_people: bool = False, config_path: Path = CO
     failed_names = {e.split(":")[0] for e in errors}
     fetched_slugs = {p["slug"] for p in people if is_tracked(p, today, grace) and person_filter(p) and p["name"] not in failed_names}
     works, new_ids = merge_works(previous.get("works", []), fetched, today, fetched_slugs)
-    works = apply_overrides(works, overrides, people=people, senior_keywords=cfg.get("other_group_senior_keywords"))
+    senior_keywords = cfg.get("other_group_senior_keywords") or []
+    # Maastricht affiliations, for "led from outside": the broad institution words plus the other groups' own.
+    local_keywords = [*cfg["author_match_keywords"], *senior_keywords] if cfg.get("author_match_keywords") else None
+    works = apply_overrides(works, overrides, people=people, senior_keywords=senior_keywords, local_keywords=local_keywords)
     add_journal_metrics(works, client, today, path=(OUT_DIR / "sources.json") if dry_run else SOURCES_PATH)
     former_report = review_former(people, works, today, review_months)
     new_ids = [i for i in new_ids if i not in overrides["reject"]]

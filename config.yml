@@ -47,9 +47,14 @@ institution_keywords:
   - {school: grow}
 
 # Leads of other Maastricht groups: authors outside CDS who are last author with one of these on any paper in the
-# archive (e.g. Maastro physics, Radiology within GROW). A paper with such a lead anywhere on it is that group's and
-# does not count, unless a CDS member is first author or a CDS professor (staff-page role "Professor") is on it.
-# A CDS member as last author does not keep the paper.
+# archive (e.g. Maastro physics, Radiology within GROW). A paper with such a lead anywhere on it is marked "led by
+# another group", unless a CDS member is first author or a CDS professor (staff-page role "Professor") is on it.
+# A CDS member as last author does not prevent the mark.
+# Led from outside Maastricht: a paper whose last author lists no Maastricht affiliation (author_match_keywords below,
+# plus these words) and that has no CDS member as first or last author gets the same mark, unless a CDS professor is
+# on it.
+# The mark is a label: these papers count and are shown. The website and the divisions page can leave them out with a
+# filter that is off by default; the newsletter lists them in a section of their own.
 other_group_senior_keywords: [maastro, grow]
 
 # Broader words used only to pick the right OpenAlex author record for a person (never to verify a paper):

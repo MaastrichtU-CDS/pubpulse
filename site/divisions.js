@@ -16,12 +16,19 @@
   const groupOf = (type) => Object.keys(GROUPS).find((g) => GROUPS[g].includes(type)) || "other";
   let data = null;
   let showAll = false;
+  // The papers as shown. With the option on, papers another group led are left out of Clinical Data Science.
+  let works = [];
+  function applyOption() {
+    const cds = (data.divisions.find((d) => d.cds) || {}).division;
+    const own = $("dv-own").checked;
+    works = data.works.map((w) => (own && w.cds_other_group ? { ...w, divisions: w.divisions.filter((d) => d !== cds) } : w));
+  }
 
   const inYear = (w) => !$("dv-year").value || String(w.year) === $("dv-year").value;
   const inDivision = (w, division) => (division === NONE ? !w.divisions.length : !division || w.divisions.includes(division));
   const inLead = (w, lead) =>
     !lead || (lead === MAASTRO_LED ? w.last_author_home : lead === OUTSIDE ? !w.last_author_home : w.led_by === lead);
-  const current = () => data.works.filter((w) => inYear(w) && inDivision(w, $("dv-division").value) && inLead(w, $("dv-lead").value));
+  const current = () => works.filter((w) => inYear(w) && inDivision(w, $("dv-division").value) && inLead(w, $("dv-lead").value));
 
   function stats(works, division) {
     const s = { papers: works.length, led: 0, journal: 0, conference: 0, preprint: 0, other: 0, first: 0, last: 0, oa: 0, citations: 0 };
@@ -43,7 +50,7 @@
     `<td class="num">${s.papers ? Math.round((100 * s.oa) / s.papers) + "%" : "–"}</td><td class="num">${fmt(s.citations)}</td>`;
 
   function renderTable() {
-    const year = data.works.filter(inYear);
+    const year = works.filter(inYear);
     const chosen = $("dv-division").value;
     const row = (value, label, leader, works, leaderCols) =>
       `<tr${value === chosen ? ' class="is-selected"' : ""}><th scope="row"><button type="button" class="link" data-division="${esc(value)}">${label}</button></th>` +
@@ -97,6 +104,8 @@
       if ($(id).value) url.searchParams.set(key, $(id).value);
       else url.searchParams.delete(key);
     }
+    if ($("dv-own").checked) url.searchParams.set("own", "1");
+    else url.searchParams.delete("own");
     history.replaceState(null, "", url);
   }
 
@@ -129,6 +138,8 @@
       const years = [...new Set(data.works.map((w) => w.year).filter(Boolean))].sort((a, b) => b - a);
       $("dv-year").insertAdjacentHTML("beforeend", years.map((y) => `<option>${y}</option>`).join(""));
       const params = new URLSearchParams(location.search);
+      $("dv-own").checked = params.get("own") === "1";
+      applyOption();
       for (const [key, id] of [["division", "dv-division"], ["lead", "dv-lead"], ["year", "dv-year"]]) {
         const value = params.get(key);
         if (value && [...$(id).options].some((o) => o.value === value)) $(id).value = value;
@@ -144,6 +155,7 @@
     .catch(() => { $("dv-msg").textContent = "The division data could not be loaded. It is refreshed with the weekly sync."; });
 
   $("dv-division").addEventListener("change", () => { showAll = false; render(); });
+  $("dv-own").addEventListener("change", () => { showAll = false; applyOption(); render(); });
   $("dv-year").addEventListener("change", () => { showAll = false; render(); });
   $("dv-lead").addEventListener("change", () => { showAll = false; render(); });
   $("dv-freq").addEventListener("click", (event) => {

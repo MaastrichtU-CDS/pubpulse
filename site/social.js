@@ -242,7 +242,8 @@
   // shared: draft fields from a review link (#draft=…), kept in the address so a reload shows the same draft.
   function show(paper, shared = null, sharedCode = "") {
     const draft = drafts[paper.id] || null;
-    const warn = paper.type === "preprint" ? '<p class="studio-warn">This is a preprint. Preprints are not posted externally.</p>' : "";
+    const warn = (paper.type === "preprint" ? '<p class="studio-warn">This is a preprint. Preprints are not posted externally.</p>' : "") +
+      (paper.other_group ? `<p class="studio-warn">Another group led this paper (${esc(paper.other_group)}). Keep the credit line as it is, so the post does not read as our own work.</p>` : "");
     $("paper-card").classList.remove("hidden");
     $("paper-card").innerHTML =
       `<div class="studio-paper-top"><p class="meta">${esc(paper.journal || "Publication")} · ${esc(paper.publication_date || "")}</p>` +

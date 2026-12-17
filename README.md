@@ -256,8 +256,8 @@ papers where a group author has a verified Maastro / GROW / Clinical Data Scienc
 team member with no affiliation listed in OpenAlex, or that were confirmed by hand (`site.default_view` in config.yml).
 An affiliation that names nothing more specific than "Maastricht University", "MUMC+" or "Department of Radiation
 Oncology" is not verified, but it is no other affiliation either: it counts like none listed. Papers that list every
-team member with another department or institution only are not collected at all; papers led by another Maastricht group
-are left out of the default view and get a newsletter section of their own. *Verified affiliation only* remains as a
+team member with another department or institution only are not collected at all; papers led by another group
+are marked, can be left out with a filter (off by default) and get a newsletter section of their own. *Verified affiliation only* remains as a
 stricter filter.
 
 **Senior vs non-senior needs no upkeep.** It follows each person's role on the CDS staff page: professors,
@@ -335,8 +335,9 @@ CDS overview: this page never feeds the CDS counts, statistics, newsletter or so
   half of the Maastro papers to the institution record. Added to that: papers where a division leader lists a Maastricht
   affiliation (`division_keywords`: Maastro, GROW or Maastricht radiation oncology; hospital departments such as
   Maastricht UMC+ radiology do not count), whoever else is on them.
-- **Divisions**: a paper counts for Clinical Data Science (`cds: true`) when anyone tracked by pubpulse is on it, unless
-  the CDS rule gives it to another Maastricht group (see *The team-window rule*), and for another division when its
+- **Divisions**: a paper counts for Clinical Data Science (`cds: true`) when anyone tracked by pubpulse is on it
+  (papers another group led can be left out with the option above the table, off by default; see *The team-window
+  rule*), and for another division when its
   leader is. Papers with neither are shown as *division not identified*, with first and last
   author, so they can be traced. Leaders are listed by hand in `config.yml` → `maastro_divisions`, with their ORCID:
   maastro.nl refuses automated reading, so update the list when a division gets a new leader.
@@ -391,12 +392,24 @@ A paper counts when a group author has a verified group affiliation, or when a g
 publication time and OpenAlex lists no affiliation for them. A paper listing every group member with another
 institution only (for example a second appointment elsewhere) is left out; confirm such a paper by hand if it should
 count. Former staff count
-only with a verified group affiliation. **Another group's paper:** when a lead of another Maastricht group is on the paper, anywhere in the author list,
-it is that group's paper and does not count. A lead is someone outside CDS who is last author with Maastro or GROW
-on this paper or on any other paper in the archive (papers confirmed by hand excepted). The paper still counts when a
-CDS member is first author, when a CDS professor (role "Professor" on the staff page) is on it, or when it is
-confirmed by hand. A CDS member as last author does not keep it: with another group's lead among the authors it is
-that group's paper. Papers you never want counted: `reject:`. That is the whole rule; there are no
+only with a verified group affiliation. Papers you never want counted: `reject:`.
+
+**Led by another group (a label, not a filter).** Some counted papers were led by another group. They are marked
+(`other_group` = that group's lead) and count like any other paper; nothing is hidden by default. Two kinds:
+
+- *Another Maastricht group:* a lead of another Maastricht group is on the paper, anywhere in the author list. A lead
+  is someone outside CDS who is last author with Maastro or GROW on this paper or on any other paper in the archive
+  (papers confirmed by hand excepted). A CDS member as last author does not change this: with another group's lead
+  among the authors it is that group's paper.
+- *Led from outside Maastricht:* the last author is listed with no Maastricht affiliation (`author_match_keywords`,
+  Maastro, GROW) and no CDS member is first or last author, so the group's part is a middle authorship. A last author
+  with no affiliation on record is not treated as outside.
+
+Never marked: a paper with a CDS member as first author, with a CDS professor (role "Professor" on the staff page) on
+it, or confirmed by hand. Where the mark shows: the website has a filter *Leave out papers led by another group* and
+the divisions page an option to leave them out of Clinical Data Science, both off by default; a marked paper carries a
+"led by another group" tag; the newsletter lists them compactly under *Also by team members, led by another group*;
+the post studio shows a reminder that another group led the paper. That is the whole rule; there are no
 exceptions by name.
 
 "In the team" means on the staff page; someone who left counts up to the day they were last seen there plus the

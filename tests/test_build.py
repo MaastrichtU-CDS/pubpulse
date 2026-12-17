@@ -372,7 +372,7 @@ def test_digest_names_all_authors_and_keeps_other_group_papers_compact():
         w["publication_date"] = "2026-10-18"
     own, other = pubs["works"][:2]
     own.update(authors=["Lead <A>", "Person One", "Sam Senior"], author_members=[None, "p1", None], author_count=3, abstract="Own summary sentence.")
-    other.update(counted=False, listed_elsewhere=True, other_group="Olga Other", abstract="Other summary sentence.",
+    other.update(other_group="Olga Other", abstract="Other summary sentence.",  # counted, and still in its own section
                  authors=["First F", "Olga Other", "Person One"], author_members=[None, None, "p1"], author_count=3)
     d = build_digest(pubs, {**CFG, "digest": {"recent_days": 30}})
     body, text = d["html"], d["text"]

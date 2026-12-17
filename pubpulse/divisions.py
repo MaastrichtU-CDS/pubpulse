@@ -5,8 +5,8 @@ Separate from the CDS tracking on purpose: nothing here feeds the CDS counts, st
 Scope: every paper since since_year where any author lists Maastro (the OpenAlex institution record, or "maastro" in
 the affiliation text: OpenAlex links only about half of them to the institution), plus papers where a division leader
 lists a Maastro / GROW affiliation (division_keywords; hospital departments do not count). Division credit: Clinical Data Science when a
-person tracked by pubpulse is on the paper, unless the CDS rule gives the paper to another Maastricht group
-(sync.led_by_other_group: that group's lead is among the authors); any division whose leader is on it. Papers with neither are listed as
+person tracked by pubpulse is on the paper, also when another group led it
+(sync.led_by_other_group, sync.led_from_outside: marked, and the page can leave those out of the CDS row); any division whose leader is on it. Papers with neither are listed as
 "division not identified" with their first and last author, so they can be traced.
 
 Deduplication: works are keyed by OpenAlex id across all queries; a preprint whose published version is also there is
@@ -148,12 +148,29 @@ def drop_superseded_preprints(works: list[dict]) -> list[dict]:
 
 
 def cds_work_ids(path: Path = PUBLICATIONS_PATH) -> set[str]:
-    """Works that count for the CDS group here: a person tracked by pubpulse is on them, and the CDS rule does not
-    give them to another Maastricht group (w["other_group"], see sync.led_by_other_group)."""
+    """Works that count for the CDS group here: a person tracked by pubpulse is on them."""
     if not path.exists():
         return set()
-    return {w["id"] for w in json.loads(path.read_text(encoding="utf-8")).get("works", [])
-            if w.get("group_members") and not w.get("other_group")}
+    return {w["id"] for w in json.loads(path.read_text(encoding="utf-8")).get("works", []) if w.get("group_members")}
+
+
+def cds_other_group(path: Path = PUBLICATIONS_PATH) -> dict[str, str]:
+    """{work id: lead} for CDS works that another group led (w["other_group"], see sync.led_by_other_group and
+    sync.led_from_outside). They count for CDS; the page can leave them out of the CDS row, off by default."""
+    if not path.exists():
+        return {}
+    return {w["id"]: w["other_group"] for w in json.loads(path.read_text(encoding="utf-8")).get("works", [])
+            if w.get("group_members") and w.get("other_group")}
+
+
+def mark_other_group(works: list[dict], divisions: list[dict], led_elsewhere: dict[str, str]) -> None:
+    """Set w["cds_other_group"] (the other group's lead) on papers credited to CDS only through a co-author, so the
+    page can leave them out of the CDS row. Not on a paper with the CDS division leader on it."""
+    cds = next((d["division"] for d in divisions if d.get("cds")), None)
+    for w in works:
+        w.pop("cds_other_group", None)
+        if cds and w["id"] in led_elsewhere and cds in w["divisions"] and cds not in (w.get("leaders") or {}):
+            w["cds_other_group"] = led_elsewhere[w["id"]]
 
 
 def other_group_leads(path: Path = PUBLICATIONS_PATH) -> dict[str, str]:
@@ -208,6 +225,7 @@ def run(config_path: Path = CONFIG_PATH, out_path: Path = DIVISIONS_PATH, client
         log.error("divisions: OpenAlex failed (%s); data/divisions.json left unchanged", exc)
         return 1
     frequent = label_leads(works, divisions, int(cfg.get("frequent_leader_min_papers", 2)), other_group_leads(publications_path))
+    mark_other_group(works, divisions, cds_other_group(publications_path))
     data = {
         "generated": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
         "since_year": since_year,

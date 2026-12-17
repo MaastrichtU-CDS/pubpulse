@@ -7,6 +7,7 @@
     verify: $("verify"),
     onlyOa: $("only-oa"),
     preprints: $("include-preprints"),
+    own: $("hide-other-groups"),
     year: $("year"),
     type: $("type"),
     journal: $("journal"),
@@ -92,6 +93,8 @@
       verify: requestedVerify ? (["all", "counted", "verified", "unverified"].includes(requestedVerify) ? requestedVerify : "all") : "",
       oa: p.get("oa") === "1",
       preprints: p.get("preprints") === "1",
+      // Papers another group led are shown unless the visitor leaves them out.
+      own: p.get("own") === "1",
       view: p.get("view") === "stats" || location.hash === "#stats" ? "stats" : "list",
       page: Number.isSafeInteger(page) && page > 0 ? page : 1,
       pageSize: PAGE_SIZES.includes(pageSize) ? pageSize : DEFAULT_PAGE_SIZE,
@@ -109,6 +112,7 @@
     if (state.verify) p.set("verify", state.verify);
     if (state.oa) p.set("oa", "1");
     if (state.preprints) p.set("preprints", "1");
+    if (state.own) p.set("own", "1");
     if (state.view !== "list") p.set("view", state.view);
     if (state.page > 1) p.set("page", String(state.page));
     if (state.pageSize !== DEFAULT_PAGE_SIZE) p.set("per_page", String(state.pageSize));
@@ -233,6 +237,7 @@
     els.when.value = state.when;
     els.onlyOa.checked = state.oa;
     els.preprints.checked = state.preprints;
+    els.own.checked = state.own;
   }
 
   function enhanceDropdowns() {
@@ -443,6 +448,10 @@
         state.preprints = els.preprints.checked;
         update();
       });
+      els.own.addEventListener("change", () => {
+        state.own = els.own.checked;
+        update();
+      });
       els.onlyOa.addEventListener("change", () => {
         state.oa = els.onlyOa.checked;
         update();
@@ -540,6 +549,7 @@
       verify: everything ? "all" : siteDefaults().verify,
       oa: false,
       preprints: everything ? true : siteDefaults().preprints,
+      own: false,
       view: state.view,
       page: 1,
       pageSize: state.pageSize,
@@ -939,6 +949,7 @@
     if (state.journal) chip(`Source: ${state.journal}`, () => (state.journal = ""));
     if (verify) chip(optionText(els.verify, verify), () => (state.verify = "all"), verify === d.verify);
     if (state.oa) chip("Open access only", () => (state.oa = false));
+    if (state.own) chip("Without papers led by another group", () => (state.own = false));
     if (!state.types.length && !state.preprints) chip("Preprints excluded", () => (state.preprints = true), !d.preprints);
     for (const slug of state.people)
       chip(nameOf(slug), () => {
@@ -946,9 +957,9 @@
         renderPeople();
       });
     const atDefault = !state.q && !state.when && !state.year && !state.types.length && !state.journal && !state.oa &&
-      !state.people.length && verify === (d.verify || "") && state.preprints === d.preprints;
+      !state.people.length && !state.own && verify === (d.verify || "") && state.preprints === d.preprints;
     const atEmpty = !state.q && !state.when && !state.year && !state.types.length && !state.journal && !state.oa &&
-      !state.people.length && !verify && state.preprints;
+      !state.people.length && !state.own && !verify && state.preprints;
     const mode = atEmpty ? "all" : atDefault ? "default" : "custom";
     box.dataset.filterView = mode;
     box.innerHTML =
@@ -968,7 +979,7 @@
       date: Number(!!state.when) + Number(!!state.year),
       publication: state.types.length + Number(!!state.journal) + Number(state.oa) + Number(!state.preprints && !state.types.length),
       researchers: state.people.length,
-      coverage: Number(!!verify),
+      coverage: Number(!!verify) + Number(state.own),
     };
     for (const [group, count] of Object.entries(counts)) {
       const badge = document.querySelector(`[data-filter-count="${group}"]`);
@@ -977,7 +988,7 @@
       const section = badge.closest("details");
       // Reveal filters selected through shared URLs, charts, or author names once,
       // while still allowing the user to collapse a section with active filters.
-      if (count && !Number(section.dataset.activeCount || 0) && (group !== "coverage" || verify !== d.verify)) section.open = true;
+      if (count && !Number(section.dataset.activeCount || 0) && (group !== "coverage" || verify !== d.verify || state.own)) section.open = true;
       section.dataset.activeCount = count;
     }
     box.querySelectorAll("[data-chip]").forEach((b) => b.addEventListener("click", () => {
@@ -1148,6 +1159,7 @@
     if (state.verify === "verified" && !w.verified) return false;
     if (state.verify === "unverified" && w.verified) return false;
     if (state.oa && !w.is_oa) return false;
+    if (state.own && w.other_group) return false;
     if (!options.ignoreYear && state.year && String(w.year) !== state.year)
       return false;
     if (!options.ignoreType) {
@@ -1344,7 +1356,7 @@
     // Changes to the result set return to page one; paging and switching tabs do not.
     const resultsKey = JSON.stringify([
       state.q, state.when, state.year, [...state.types].sort(), state.journal,
-      state.verify, state.oa, state.preprints, [...state.people].sort(), state.sort,
+      state.verify, state.oa, state.preprints, state.own, [...state.people].sort(), state.sort,
     ]);
     if (lastResultsKey !== null && resultsKey !== lastResultsKey) state.page = 1;
     lastResultsKey = resultsKey;
@@ -1566,7 +1578,7 @@
       <div class="publication-top"><span class="journal-name">${esc(w.journal || "Research publication")}</span><span class="publication-date">${isNew ? '<span class="badge new">new</span> ' : ""}${esc(dateLabel)}</span></div>
       <h3><a href="${esc(link)}" target="_blank" rel="noopener">${esc(w.title)}</a></h3>
       ${memberPreview ? `<div class="authors author-preview"><span class="author-list-label">CDS</span> ${memberPreview}${memberSlugs.length > 4 ? ` <span class="author-list-note">+${memberSlugs.length - 4} more</span>` : ""}</div>` : ""}
-      <div class="publication-footer"><span class="badges"><span class="badge pill-${esc(typeGroupKey(w.type))}">${esc(fmtType(w.type) || "publication")}</span>${w.manual === "confirmed" ? '<span class="badge manual" title="confirmed by hand in overrides.yml">confirmed</span>' : ""}${w.is_oa ? '<span class="badge oa">open access</span>' : ""}</span><a class="read-paper" href="${esc(link)}" target="_blank" rel="noopener">Read paper <span aria-hidden="true">↗</span></a></div>
+      <div class="publication-footer"><span class="badges"><span class="badge pill-${esc(typeGroupKey(w.type))}">${esc(fmtType(w.type) || "publication")}</span>${w.manual === "confirmed" ? '<span class="badge manual" title="confirmed by hand in overrides.yml">confirmed</span>' : ""}${w.is_oa ? '<span class="badge oa">open access</span>' : ""}${w.other_group ? `<span class="badge" title="Led by the group of ${esc(w.other_group)}">led by another group</span>` : ""}</span><a class="read-paper" href="${esc(link)}" target="_blank" rel="noopener">Read paper <span aria-hidden="true">↗</span></a></div>
       <details class="paper-details"><summary>${w.abstract ? "Abstract & publication details" : "Publication details"}</summary>
       <div class="paper-details-body">
       <div class="meta">${meta}</div>

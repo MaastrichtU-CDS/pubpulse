@@ -392,7 +392,7 @@ def test_bare_maastricht_affiliation_is_not_another_affiliation_and_grow_alone_v
         assert works[wid]["affiliation_status"]["m"] == "verified" and works[wid]["counted"] is True
 
 
-def test_paper_led_by_another_maastricht_group_does_not_count():
+def test_paper_led_by_another_maastricht_group_is_labelled_and_still_counts():
     from pubpulse.sync import apply_overrides
     people = [{"slug": "m", "name": "M Member", "role": "PhD student"}, {"slug": "ib", "name": "Inigo Bermejo Delgado"},
               {"slug": "lead", "name": "Lead", "role": "Professor"}, {"slug": "ap", "name": "A P", "role": "Assistant Professor"}]
@@ -420,11 +420,58 @@ def test_paper_led_by_another_maastricht_group_does_not_count():
     works[8]["group_members"] = ["ap", "m"]
     ov = {"confirm": {"W6", "W13"}, "reject": set()}
     out = {w["id"]: w for w in apply_overrides(works, ov, people=people, senior_keywords=["maastro", "grow"])}
+    # the label is information only: the paper counts like any other (the website can leave these out, off by default)
     for wid in ("W1", "W2", "W8", "W9", "W11"):
-        assert not out[wid]["counted"] and not out[wid]["verified"] and out[wid]["listed_elsewhere"]
+        assert out[wid]["other_group"] and out[wid]["counted"] and out[wid]["verified"] and not out[wid]["listed_elsewhere"]
+        assert out[wid]["counted_members"] == ["m"]
     assert out["W2"]["other_group"] == "C van der Leij" and out["W11"]["other_group"] == "Frank Verhaegen"
     for wid in ("W3", "W4", "W5", "W6", "W7", "W10", "W12", "W14"):
         assert out[wid]["counted"] and "other_group" not in out[wid]
+
+
+def test_paper_led_from_outside_maastricht_is_labelled_and_still_counts():
+    from pubpulse.sync import apply_overrides
+    people = [{"slug": "m", "name": "Mia Member", "role": "PhD student"}, {"slug": "lead", "name": "Lea Lead", "role": "Professor"},
+              {"slug": "v", "name": "Vera Visitor", "role": "Former visiting researcher"}]
+    def work(wid, authors, members, senior_affs=("Guangdong Provincial People's Hospital",), group=("m",), status=None):
+        return {"id": wid, "authors": authors, "author_members": members, "group_members": list(group), "verified": True,
+                "counted": True, "counted_members": ["m"], "listed_elsewhere": False, "senior_affiliations": list(senior_affs),
+                "affiliation_status": status or {g: "verified" for g in group}}
+    works = [
+        work("W1", ["A", "Mia Member", "Zoe Outside"], [None, "m", None]),                    # middle author, outside lead
+        work("W2", ["Mia Member", "B", "Zoe Outside"], ["m", None, None]),                    # CDS first author
+        work("W3", ["A", "B", "Mia Member"], [None, None, "m"], ()),                          # CDS last author
+        work("W4", ["A", "Lea Lead", "Mia Member", "Zoe Outside"], [None, "lead", "m", None], group=("lead", "m")),  # a CDS professor
+        work("W5", ["A", "Mia Member", "Zoe Outside"], [None, "m", None], ()),                # last author's affiliation unknown
+        work("W6", ["A", "Mia Member", "Max Local"], [None, "m", None], ("Department of Surgery, Maastricht University",)),
+        work("W7", ["A", "Mia Member", "Zoe Outside"], [None, "m", None]),                    # confirmed by hand
+        # a tracked former visitor is first author, listed with her own institution only: not a CDS author here
+        work("W8", ["Vera Visitor", "Mia Member", "Zoe Outside"], ["v", "m", None]),
+        work("W9", ["A", "Mia Member", *["X"] * 97, "Zoe Outside"], [None, "m", *[None] * 98]),  # list cut off at 100
+        work("W10", ["A", "Mia Member", "Zoe Outside"], [None, "m", None]),                   # left out for another reason
+    ]
+    works[9].update(counted=False, verified=False, counted_members=[])
+    ov = {"confirm": {"W7"}, "reject": set()}
+    kw = dict(people=people, senior_keywords=["maastro", "grow"], local_keywords=["maastricht", "maastro", "mumc", "grow"])
+    out = {w["id"]: w for w in apply_overrides(works, ov, **kw)}
+    for wid in ("W1", "W8"):
+        assert out[wid]["other_group"] == "Zoe Outside" and out[wid]["counted"] and not out[wid]["listed_elsewhere"]
+    for wid in ("W2", "W3", "W4", "W5", "W6", "W7", "W9"):
+        assert out[wid]["counted"] and "other_group" not in out[wid]
+    assert "other_group" not in out["W10"] and not out["W10"]["counted"]  # left out for another reason: no label
+    # the same answer on the next run
+    again = {w["id"]: w for w in apply_overrides(list(out.values()), ov, **kw)}
+    assert again["W1"]["other_group"] == "Zoe Outside" and again["W1"]["counted"]
+    # a record stored while such papers were not counted, and not fetched again, counts again and keeps its label
+    old = work("W11", ["A", "Mia Member", "Zoe Outside"], [None, "m", None])
+    old.update(counted=False, verified=False, counted_members=[], listed_elsewhere=True, other_group="Zoe Outside")
+    back = apply_overrides([old], ov, **kw)[0]
+    assert back["counted"] and back["verified"] and back["counted_members"] == ["m"] and not back["listed_elsewhere"]
+    assert back["other_group"] == "Zoe Outside"
+    # without the Maastricht words the rule is off
+    off = {w["id"]: w for w in apply_overrides([work("W1", ["A", "Mia Member", "Zoe Outside"], [None, "m", None])], ov,
+                                               people=people, senior_keywords=["maastro", "grow"])}
+    assert off["W1"]["counted"] and "other_group" not in off["W1"]
 
 
 def test_merge_review_decisions_respects_overrides():
@@ -645,13 +692,13 @@ def test_openalex_contact_comes_from_the_environment_not_the_public_config(monke
     assert openalex_contact({}) == "team@example.org"
 
 
-def test_a_confirmation_taken_out_of_overrides_leaves_no_label_and_the_other_group_rule_applies_again():
+def test_a_confirmation_taken_out_of_overrides_leaves_no_label_and_the_other_group_label_applies_again():
     from pubpulse.sync import apply_overrides
     people = [{"slug": "m", "name": "M Member", "role": "Researcher"}]
     grow = ["GROW School for Oncology"]
-    # a CDS member is last author, another group's lead is among the authors: still that group's paper
+    # a CDS member is last author, another group's lead is among the authors: still labelled as that group's paper
     w = {"id": "W1", "authors": ["A", "Frank Verhaegen", "M Member"], "author_members": [None, None, "m"], "group_members": ["m"],
          "verified": True, "counted": True, "manual": "confirmed", "senior_affiliations": []}
     seen = {"id": "W2", "authors": ["B", "Frank Verhaegen"], "author_members": [None, None], "group_members": [], "senior_affiliations": grow}
     out = {x["id"]: x for x in apply_overrides([w, seen], {"confirm": set(), "reject": set()}, people=people, senior_keywords=["grow"])}
-    assert out["W1"]["other_group"] == "Frank Verhaegen" and not out["W1"]["counted"] and "manual" not in out["W1"]
+    assert out["W1"]["other_group"] == "Frank Verhaegen" and out["W1"]["counted"] and "manual" not in out["W1"]

@@ -54,6 +54,9 @@
           >Year
           <select id="dv-year"><option value="">All years</option></select>
         </label>
+        <label class="dv-check" title="Papers with a CDS member as co-author where the lead of another group is among the authors, or where the last author is outside Maastricht and no CDS member is first or last author"
+          ><input type="checkbox" id="dv-own" /> Leave papers led by another group out of Clinical Data Science</label
+        >
         <button type="button" class="button button-small button-ghost" id="dv-csv" disabled>Download CSV</button>
       </form>
 
@@ -88,8 +91,10 @@
           <b>How to read this.</b> All papers where an author lists Maastro (OpenAlex's institution record, or
           "Maastro" in the affiliation text), plus papers where a division leader lists a Maastricht affiliation
           (<span id="dv-keywords"></span>). A paper counts for Clinical Data Science when anyone in the CDS group is on
-          it, unless the lead of another Maastricht group is among its authors: then it is that group's paper (it still
-          counts for CDS when a CDS member is first author or the CDS professor is on it). A paper counts for another
+          it. Some of these were led by another group: the lead of another Maastricht group is among the authors, or the
+          last author is outside Maastricht and no CDS member is first or last author (never when a CDS member is first
+          author or the CDS professor is on it). They count for CDS; tick <i>Leave papers led by another group out of
+          Clinical Data Science</i> above to see the division without them. A paper counts for another
           division when its leader is on it. Papers with neither are listed as <i>division not
           identified</i>, with their first and last author. A paper credited to two divisions counts in both rows and
           once in the Maastro total. When a preprint's published version is also listed, only the published version is

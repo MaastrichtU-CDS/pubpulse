@@ -157,10 +157,9 @@ def _member_label(w: dict, slug: str, names: dict[str, str]) -> str:
     return names.get(slug, slug) + (f" ({affs[0]})" if other else "")
 
 
-# Papers a team member co-authored but another Maastricht group led: a section of their own, in a compact layout.
+# Papers a team member co-authored but another group led (in Maastricht or outside): a section of their own, in a compact layout.
 OTHER_GROUPS = ("Also by team members, led by another group",
-                "A team member is co-author; another Maastricht group, named with each paper, led the work. "
-                "Not counted as Clinical Data Science papers.")
+                "A team member is co-author; another group, named with each paper, led the work.")
 
 
 def _lead(w: dict) -> str:
@@ -274,13 +273,14 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
             weeks.append((day, ws))
         all_items = recent = [w for _day, ws in weeks for w in ws]
     # The newsletter follows the team-window rule (verified group affiliation, or a team member with no other
-    # affiliation listed); papers led by another Maastricht group get a section of their own. Papers listing every team
+    # affiliation listed); papers led by another group get a section of their own. Papers listing every team
     # member with another institution only are not in the collection at all (sync.fetch_works).
     counted = lambda w: bool(w.get("counted", w.get("verified", True)))  # noqa: E731
     skip_types = set(dg.get("exclude_types", ["dataset"]))  # data deposits are not news; they stay on the website
     recent = [w for w in recent if w.get("type") not in skip_types]
-    items = [w for w in recent if counted(w)]
-    elsewhere = [w for w in recent if not counted(w) and w.get("listed_elsewhere")]
+    led_elsewhere = lambda w: bool(w.get("other_group")) or (not counted(w) and bool(w.get("listed_elsewhere")))  # noqa: E731
+    items = [w for w in recent if counted(w) and not led_elsewhere(w)]
+    elsewhere = [w for w in recent if led_elsewhere(w)]
     # Papers with a LinkedIn draft (headline and card) lead the issue.
     items.sort(key=lambda w: _draft_for(w) is None)
     # Sections, so nothing looks like a mistake: last week's papers; earlier ones (within recent_days) that OpenAlex
@@ -469,7 +469,7 @@ def build_digest(pubs: dict, cfg: dict, pending_ids: list[str] | None = None, is
             {"type": "TextBlock", "wrap": True, "spacing": "Medium",
              "text": (f"**{headline}**  \n" if headline else "")
                      + f"[{w['title']}]({work_link(w)})  \n{w.get('journal') or ''} · {w.get('publication_date') or ''}  \n"
-                     + (f"_Led by the group of {_lead(w) or 'another Maastricht group'} · from our team: {members}_"
+                     + (f"_Led by the group of {_lead(w) or 'another group'} · from our team: {members}_"
                         if any(w is x for x in elsewhere) else f"_{_authors(w, names) or members}_")}
         )
     if n > teams_max:

@@ -110,8 +110,8 @@ def test_leads_are_labelled_for_division_leaders_and_frequent_maastro_last_autho
     assert works[3]["led_by_division"] == "Physics"
 
 
-def test_another_groups_paper_is_not_a_cds_paper_and_its_lead_replaces_a_cds_last_author(tmp_path):
-    from pubpulse.divisions import cds_work_ids, label_leads, other_group_leads
+def test_another_groups_paper_counts_for_cds_is_marked_and_its_lead_replaces_a_cds_last_author(tmp_path):
+    from pubpulse.divisions import cds_other_group, cds_work_ids, label_leads, mark_other_group, other_group_leads
     pubs = tmp_path / "publications.json"
     pubs.write_text(json.dumps({"works": [
         {"id": "W1", "group_members": ["m"], "author_members": [None, "m"]},                                        # a CDS paper
@@ -119,7 +119,13 @@ def test_another_groups_paper_is_not_a_cds_paper_and_its_lead_replaces_a_cds_las
         {"id": "W3", "group_members": ["m"], "author_members": [None, "m", None], "other_group": "Lizza Hendriks"},   # CDS in the middle
         {"id": "W4", "group_members": []},
     ]}))
-    assert cds_work_ids(pubs) == {"W1"}
+    assert cds_work_ids(pubs) == {"W1", "W2", "W3"}
+    assert cds_other_group(pubs) == {"W2": "Frank Verhaegen", "W3": "Lizza Hendriks"}
+    # marked for the page's option, except where the CDS division leader is on the paper or CDS is not credited
+    marked = [{"id": "W2", "divisions": ["CDS", "Physics"], "leaders": {"Physics": {}}}, {"id": "W3", "divisions": ["CDS"], "leaders": {"CDS": {}}},
+              {"id": "W1", "divisions": ["CDS"], "leaders": {}}, {"id": "W3", "divisions": [], "leaders": {}}]
+    mark_other_group(marked, [{"division": "CDS", "leader": "Andre Dekker", "cds": True}], cds_other_group(pubs))
+    assert [w.get("cds_other_group") for w in marked] == ["Frank Verhaegen", None, None, None]
     assert other_group_leads(pubs) == {"W2": "Frank Verhaegen"}
     divs = [{"division": "CDS", "leader": "Andre Dekker"}, {"division": "Physics", "leader": "Frank Verhaegen"}]
     works = [{"id": "W2", "last_author": "Mia Member", "last_author_home": True, "divisions": []},
