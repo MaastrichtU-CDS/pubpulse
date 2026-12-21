@@ -4,15 +4,29 @@
 <link href="https://maastrichtu-cds.github.io/pubpulse/"/>
 <link rel="self" href="https://maastrichtu-cds.github.io/pubpulse/feed.xml"/>
 <id>https://maastrichtu-cds.github.io/pubpulse/</id>
-<updated>2026-12-18T11:30:28+00:00</updated>
+<updated>2026-12-21T13:11:12+00:00</updated>
+<entry>
+<title>Visualisation themes</title>
+<link href="https://doi.org/10.17605/osf.io/pnj3v"/>
+<id>https://openalex.org/W7163658796</id>
+<updated>2026-12-21T00:00:00Z</updated>
+<summary>OSF Preprints (OSF Preprints) · 2026-01-01 · group authors: Anniek van Hienen</summary>
+</entry>
+<entry>
+<title>Step 4 - Integrate methods and the practical applications into an organized program</title>
+<link href="https://doi.org/10.17605/osf.io/wzg7p"/>
+<id>https://openalex.org/W7156654232</id>
+<updated>2026-12-21T00:00:00Z</updated>
+<summary> · 2026-01-01 · group authors: Anniek van Hienen</summary>
+</entry>
 <entry>
 <title>Do whole-slide foundation-model embeddings improve clinicopathologic prognostic models in head and neck cancer?</title>
 <link href="https://doi.org/10.64898/2026.12.13.26370346"/>
 <id>https://openalex.org/W7252389015</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<summary>medRxiv · 2026-12-15 · group authors: Andre Dekker, Leonard Wee
+<summary>medRxiv · 2026-12-15 · group authors: Farshad Jafarpour, Andre Dekker, Leonard Wee
 
-Purpose. Studies report that whole-slide images (WSI) improve prognostic models in head and neck squamous cell carcinoma over staging-based models. We tested whether WSI foundation-model embeddings add prognostic value for cancer-specific survival (CSS) and recurrence to routine clinical variables and pathology-report fields. Methods. In the HANCOCK cohort (763 surgical patients; 124 CSS events, 175 recurrences; 611 training, 152 test), we fitted penalized Cox models from 25 clinical and pathology-report variables (Clin+Path model), with and without UNI foundation-model embeddings averaged over each lymph-node or primary-tumor slide. We measured the change in concordance index (Δc) in test patients, with paired-bootstrap 95% CIs. We repeated each fit on three random training samples, counting added value if at least two CIs lay above zero. We set this rule and the Clin+Path model's features and penalty post hoc. We also compared the Clin+Path model with a staging-only model of pathological tumor (T) and node (N) categories. Results. Values are means of three fits, and ranges span their 95% CIs. The Clin+Path model's concordance index was 0.771 (0.684 to 0.839) for CSS and 0.720 (0.609 to 0.818) for recurrence. For CSS, the Clin+Path model exceeded the staging-only model by Δc = +0.119 (+0.002 to +0.260). No WSI comparison had its CI above zero in more than one fit. The largest mean gain was +0.048 (−0.037 to +0.164; 14 test events; minimum detectable effect, 0.107), from lymph-node slides on CSS. Conclusion. In HANCOCK, averaged UNI embeddings added no detectable value to the Clin+Path model. For CSS, the Clin+Path model discriminated better than the staging-only model. Claims of added value from WSI should be tested against pathology-report fields with paired tests.</summary>
+Purpose Studies report that whole-slide images (WSI) improve prognostic models in head and neck squamous cell carcinoma over staging-based models. We tested whether WSI foundation-model embeddings add prognostic value for cancer-specific survival (CSS) and recurrence to routine clinical variables and pathology-report fields. Methods In the HANCOCK cohort (763 surgical patients; 124 CSS events, 175 recurrences; 611 training, 152 test), we fitted penalized Cox models from 25 clinical and pathology-report variables (Clin+Path model), with and without UNI foundation-model embeddings averaged over each lymph-node or primary-tumor slide. We measured the change in concordance index (Δ c) in test patients, with paired-bootstrap 95% CIs. We repeated each fit on three random training samples, counting added value if at least two CIs lay above zero. We set this rule and the Clin+Path model’s features and penalty post hoc. We also compared the Clin+Path model with a staging-only model of pathological tumor (T) and node (N) categories. Results Values are means of three fits, and ranges span their 95% CIs. The Clin+Path model’s concordance index was 0.771 (0.684 to 0.839) for CSS and 0.720 (0.609 to 0.818) for recurrence. For CSS, the Clin+Path model exceeded the staging-only model by Δ c = +0.119 (+0.002 to +0.260). No WSI comparison had its CI above zero in more than one fit. The largest mean gain was +0.048 (− 0.037 to +0.164; 14 test events; minimum detectable effect, 0.107), from lymph-node slides on CSS. Conclusion In HANCOCK, averaged UNI embeddings added no detectable value to the Clin+Path model. For CSS, the Clin+Path model discriminated better than the staging-only model. Claims of added value from WSI should be tested against pathology-report fields with paired tests.</summary>
 </entry>
 <entry>
 <title>Interfraction Error Identification In Transit Portal Dosimetry Time Series Using Spatio-Temporal Deep Learning</title>
@@ -396,21 +410,5 @@ Objective. Radiotherapy planning requires significant expertise to balance tumor
 <summary>Frontiers in Cardiovascular Medicine · 2024-07-29 · group authors: Rutger van Mierlo
 
 Introduction: Cardiac rehabilitation programs face the challenge of suboptimal participation, despite being a level Ia recommendation. Cardiac telerehabilitation, with its potential to engage patients who might otherwise not show interest, necessitates the adaption of existing center-based cardiac rehabilitation programs to facilitate rehabilitation at home. REHAB + is a mobile cardiac telerehabilitation program cocreated with patients and rehabilitation centers, aiming to future-proof cardiac rehabilitation and improve accessibility. The REHAB + application enables users to remotely communicate with their coach, receive on-demand feedback on health goal progression, and reduces the need for frequent in-person meetings at the cardiac rehabilitation center. The REHAB + study seeks to compare patient-related outcomes and characteristics of patients between those offered the option to participate in cardiac telerehabilitation and those attending center-based cardiac rehabilitation over a twelve-month period. Methods: The REHAB + study is a multicenter, prospective, matched controlled, observational study that includes (N)STEMI patients eligible for cardiac rehabilitation. We aim to enroll 300 participants for cardiac telerehabilitation and 600 for center-based cardiac rehabilitation. Participants opting for cardiac telerehabilitation (REHAB+) will be matched with center-based cardiac rehabilitation participants. Additionally, characteristics of patients unwilling to participate in either center-based rehabilitation or telerehabilitation but are willing to share their demographics will be collected. The primary endpoint is quality of life measured with the SF-36 questionnaire at three and twelve months, with patient-related characteristics driving intervention choice as the most important secondary endpoint. Secondary endpoints include physical activity, modifiable risk factors, and digital health experience. The trial is registered at clinicaltrials.gov with registration number NCT05207072. Discussion: The REHAB + trial is unique by offering patients freedom to choose between cardiac telerehabilitation and center-based rehabilitation. The integration of digital components into cardiac rehabilitation has the potential to complement behavioral change strategies for specific patient groups. Offering patients the option of cardiac telerehabilitation next to center-based rehabilitation could enhance overall cardiac rehabilitation participation rates.</summary>
-</entry>
-<entry>
-<title>Data auditing and quality assurance in a federated learning consortium: getting the best of both worlds from cross-institutional and in-house data quality inspection</title>
-<link href="https://doi.org/10.3389/fams.2026.1981705"/>
-<id>https://openalex.org/W7213458335</id>
-<updated>2026-10-21T00:00:00Z</updated>
-<summary>Frontiers in Applied Mathematics and Statistics · 2026-11-10 · group authors: Joshi Hogenboom, Aiara Lobo Gomes, Andre Dekker, Leonard Wee, Varsha Gouthamchand
-
-Introduction Rare and heterogeneous disease research increasingly relies on privacy-enhancing technologies such as federated learning (FL) to enable cross-institutional collaboration across fragmented datasets. However, data quality assurance in FL can be limited, because individual-level data are not directly accessible to researchers. While schema-dependent inspection offers a partial solution, it requires standardised schemas or resource-intensive frameworks, hindering scalability and collaboration. To address these challenges, we implemented two complementary dashboards and evaluated their interplay. Methodology We adapted a recognised data quality control framework for re-use of electronic health record (EHR) data using breast cancer records from Centre Léon Bérard into two dashboards: (1) an in-house dashboard for intra-clinic quality assessment, and (2) a federated dashboard for inter-clinic quality assessment. To evaluate detection capabilities, artificial inconsistencies were introduced into distributed datasets mirroring the in-house source. Results The in-house dashboard provided granularity and reliability, pinpointing individual-level inconsistencies, while the federated dashboard enabled cross-institutional pattern detection–trade-offs inherent to their designs. The federated system revealed ecosystem-wide trends inaccessible to single-institution tools, whereas the in-house dashboard provided local validation and thoroughness. Discussion Our findings confirm a complementary relationship: FL dashboards provide scalable, collaborative oversight but may require additional quality checks, while in-house tools ensure thoroughness at the cost of scalability. A combined model seemingly offers the optimal balance, accommodating both institution-specific needs and collaborative research requirements in evolving, multi-institutional ecosystems.</summary>
-</entry>
-<entry>
-<title>Strategic cancer-system data for radiation medicine: Value-feasibility gaps in global planning and decision-making from the SUNRISE initiative</title>
-<link href="https://doi.org/10.1016/j.jcpo.2026.100834"/>
-<id>https://openalex.org/W7203935885</id>
-<updated>2026-10-21T00:00:00Z</updated>
-<summary>Journal of Cancer Policy · 2026-11-10 · group authors: Andre Dekker</summary>
 </entry>
 </feed>
