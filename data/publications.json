@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:11:12+00:00",
+ "generated": "2026-12-22T12:53:00+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -12,13 +12,10 @@
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "baseline": false,
-  "new_count": 2,
-  "new_ids": [
-   "W7156654232",
-   "W7163658796"
-  ],
+  "new_count": 0,
+  "new_ids": [],
   "needs_review": [
    "alexandra-afanasiuc",
    "ali-al-zein",
@@ -1277,8 +1274,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1308,8 +1305,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 19,
     "recent_shared_papers": 15,
@@ -1356,8 +1353,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 17,
     "recent_shared_papers": 2,
@@ -1388,8 +1385,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -1422,8 +1419,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -1455,8 +1452,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -1489,8 +1486,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1517,8 +1514,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -1547,8 +1544,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -1577,8 +1574,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1605,8 +1602,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1633,8 +1630,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1661,8 +1658,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1689,8 +1686,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1719,8 +1716,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 2,
@@ -1750,8 +1747,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1778,8 +1775,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1806,8 +1803,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1834,8 +1831,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1862,8 +1859,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1890,8 +1887,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1920,8 +1917,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 9,
     "recent_shared_papers": 3,
@@ -1955,8 +1952,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 0,
@@ -1985,8 +1982,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 5,
@@ -2022,8 +2019,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2050,8 +2047,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2078,8 +2075,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2108,8 +2105,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2139,8 +2136,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2167,8 +2164,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2197,8 +2194,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -2228,8 +2225,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2256,8 +2253,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2284,8 +2281,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2314,8 +2311,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 0,
@@ -2346,8 +2343,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2380,8 +2377,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -2413,8 +2410,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2441,8 +2438,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2469,8 +2466,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2497,8 +2494,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2525,8 +2522,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2553,8 +2550,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2581,8 +2578,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2609,8 +2606,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2637,8 +2634,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2665,8 +2662,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2693,8 +2690,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2723,8 +2720,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2756,8 +2753,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2787,8 +2784,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 6,
     "recent_shared_papers": 5,
@@ -2826,8 +2823,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2861,8 +2858,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2893,8 +2890,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 5,
@@ -2927,8 +2924,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2957,8 +2954,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 1,
@@ -2987,8 +2984,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3017,8 +3014,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -3047,8 +3044,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3075,8 +3072,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3103,8 +3100,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3131,8 +3128,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3159,8 +3156,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3190,8 +3187,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 4,
@@ -3220,8 +3217,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3248,8 +3245,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3276,8 +3273,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3304,8 +3301,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3334,8 +3331,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3366,8 +3363,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3394,8 +3391,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3422,8 +3419,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3450,8 +3447,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3480,8 +3477,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3510,8 +3507,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3541,8 +3538,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3569,8 +3566,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3597,8 +3594,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3625,8 +3622,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3653,8 +3650,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3681,8 +3678,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3709,8 +3706,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3739,8 +3736,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 11,
     "recent_shared_papers": 9,
@@ -3781,8 +3778,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3813,8 +3810,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3843,8 +3840,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 0,
@@ -3874,8 +3871,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3908,8 +3905,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 21,
     "recent_shared_papers": 15,
@@ -3949,8 +3946,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 4,
@@ -3983,8 +3980,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-21",
-    "window_start": "2024-12-21",
+    "checked_at": "2026-12-22",
+    "window_start": "2024-12-22",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 3,
@@ -8144,7 +8141,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "abstract": "Intratumor heterogeneity (ITH), the coexistence of diverse subclones within a single tumor, may pose a major challenge to effective chemotherapy in breast cancer. This cellular diversity contributes to treatment failure, residual disease, and early relapse by enabling tumor adaptation and therapeutic resistance. Although increasingly recognized as a critical feature of breast cancer biology, it remains under-investigated and has not yet been integrated into routine clinical care. This review synthesizes current evidence on the role of ITH in chemotherapy resistance in primary breast cancer. Following PRISMA guidelines, we searched MEDLINE via PubMed, Web of Science, and Scopus through June 2026. Twelve studies met the inclusion criteria. Data were extracted on tumor subtypes, study design, ITH assessment modality (genomic, transcriptomic, radiomic, or immunologic), sampling method, treatment type, and outcomes. Among the 12 included studies, covering triple-negative, HER2-positive, and mixed breast cancer cohorts, high or increasing ITH, assessed using molecular or imaging-based methods, was associated with reduced sensitivity to chemotherapy. Proposed mechanisms underlying resistance included clonal selection, transcriptional plasticity, immune exclusion, and phenotypic drift. Radiomic and MRI-derived features may provide additional predictive value beyond molecular classifiers, and integrated radiomic-genomic models outperformed either modality alone in identifying patients with poor treatment response. In conclusion, current evidence suggests that ITH may be associated with chemotherapy resistance in primary breast cancer through several biological mechanisms. Integrating radiomic and imaging-based assessments with molecular profiling has the potential to improve the prediction of treatment response and facilitate monitoring of changes in tumor heterogeneity during therapy, although further prospective validation is needed before routine clinical implementation. Protocol Registration Number at PROSPERO: CRD42024533885.",
    "verified": true,
    "counted_members": [
@@ -8333,7 +8330,7 @@
     "Anna Esteve",
     "Stephanie T.H. Peeters",
     "Marlou M. Dimmers",
-    "Daphne Dumoulin",
+    "Daphne W. Dumoulin",
     "Florit D. Marcuse",
     "Myrurgia A. Abdul‐Hamid",
     "Rianne Fijten",
@@ -8445,7 +8442,7 @@
     "Anna Esteve",
     "Stephanie T.H. Peeters",
     "Marlou M. Dimmers",
-    "Daphne Dumoulin",
+    "Daphne W. Dumoulin",
     "Florit D. Marcuse",
     "Myrurgia A. Abdul‐Hamid",
     "Rianne Fijten",
@@ -10233,7 +10230,10 @@
      "openalex_id": "A5059773341",
      "orcid": "0009-0009-4156-5669",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastro Clinic",
+      "Maastro"
+     ]
     }
    },
    "author_positions": [
@@ -10252,15 +10252,21 @@
     "rutger-van-mierlo"
    ],
    "member_affiliations": {
-    "rutger-van-mierlo": []
+    "rutger-van-mierlo": [
+     "Maastro Clinic",
+     "Maastro"
+    ]
    },
    "affiliation_status": {
-    "rutger-van-mierlo": "unknown"
+    "rutger-van-mierlo": "verified"
    },
-   "senior_affiliations": [],
+   "senior_affiliations": [
+    "Maastro Clinic",
+    "Maastro"
+   ],
    "cited_by_count": 0,
    "abstract": "This deliverable reports on the explainability/causability-related work done in Task 5.3 of the AIDAVA project. It briefly describes the conceptualisation of the explainability module which served as a blueprint for the explainability features implemented in the AIDAVA G2 prototype. The core emphasis of this deliverable is the formative causability evaluation of the implemented explainability features. The causability evaluation aimed to determine whether explanations were understandable, useful for users’ tasks, and free of missing or misleading information that could impair safe use. To achieve this, controlled user tests (n=6) were carried out in the causability lab using a think‑aloud protocol comprising five task‑based sessions, which covered the main explainability features of AIDAVA G2. Complementing these lab tests, explainability-related feedback was systematically collected via targeted questionnaires from curators/study nurses (n=9) participating in the AIDAVA G2 prototype assessment study in the Netherlands, Estonia, and Austria. Key findingsCausability evaluation results confirmed that the overall concept of the AIDAVA explainability module with layered information design and on-demand progressive disclosure is appropriate —users prefer concise top‑level explanations in lay language with optional deeper detail and tailoring to digital literacy. Identified strengths of the implemented explainability features included explicit “relevant part” text in human-in-the-loop (HITL) dialogues and visual highlighting of related source text which were deemed to be useful and valued when these worked as intended. Major weaknesses were confusing or misleading provenance views for International Patient Summary (IPS) entries, unclear attribution of human contributors in HITL interactions, overly technical and poorly structured descriptions of curation tools/processes, and critical safety messages buried in long global explanations. Perceived importance of explainability features varies by role and task: for test users in the lab tests (who assessed AIDAVA from point of view of patients) the most important explainability feature was the provenance of IPS entries since they wanted to understand curated results, while curators prioritized explanations that pinpoint which input triggered a HITL request and what issue the request aims to resolve since these explanations support their curation work. Recommendations for future developments to improve causability-Improve provenance: make “source” links open the source document and auto-highlight exact excerpt(s); show clear name, role and timestamp where humans entered data.-Simplify and structure explanations: default to brief, lay-language descriptions with clear “more information” links; make technical terms clickable for obtaining concise descriptions of their meaning, and provide expert-level links separately.-Make critical safety and AI-disclosure messages prominent on the pre-login and IPS screens. ConclusionThe AIDAVA G2 explainability module concept establishes a solid, principled foundation—modular, layered, and on-demand explanations—validated by formative testing. The causability evaluation identified clear, actionable improvements (provenance clarity, simplification of technical explanations, and consistent application of the principle of ‘progressive disclosure’ in all explanations) that are essential (future) steps towards a safe, trustworthy application and regulatory alignment.",
-   "verified": false,
+   "verified": true,
    "counted_members": [
     "rutger-van-mierlo"
    ],
@@ -10268,10 +10274,7 @@
    "listed_elsewhere": false,
    "first_seen": "2026-10-23",
    "journal_impact": null,
-   "journal_h_index": null,
-   "identity_unconfirmed": [
-    "rutger-van-mierlo"
-   ]
+   "journal_h_index": null
   },
   {
    "id": "W7167904514",
@@ -13787,7 +13790,7 @@
     "Technical University of Kosice,Intelligent Information Systems Lab,Kosice,Slovakia,04201"
    ],
    "cited_by_count": 0,
-   "abstract": "The field of computer vision is undergoing a paradigm shift toward large-scale foundation model pre-training via selfsupervised learning (SSL). Leveraging large volumes of unlabeled brain MRI data, such models can learn anatomical priors that improve few-shot performance in diverse neuroimaging tasks. However, most SSL frameworks are tailored to natural images, and their adaptation to capture multi-modal MRI information remains underexplored. This work proposes a modality-invariant representation learning setup and evaluates its effectiveness in stroke and epilepsy lesion segmentation, following large-scale pre-training. Experimental results suggest that despite successful cross-modality alignment, lesion segmentation primarily benefits from preserving fine-grained modality-specific features. Model checkpoints and code are made publicly available.11https://github.com/BraveDistribution/UMBRA/ tree/main",
+   "abstract": "The field of computer vision is undergoing a paradigm shift toward large-scale foundation model pre-training via selfsupervised learning (SSL). Leveraging large volumes of unlabeled brain MRI data, such models can learn anatomical priors that improve few-shot performance in diverse neuroimaging tasks. However, most SSL frameworks are tailored to natural images, and their adaptation to capture multi-modal MRI information remains underexplored. This work proposes a modality-invariant representation learning setup and evaluates its effectiveness in stroke and epilepsy lesion segmentation, following large-scale pre-training. Experimental results suggest that despite successful cross-modality alignment, lesion segmentation primarily benefits from preserving fine-grained modality-specific features. Model checkpoints and code are made publicly available. 11https://github.com/BraveDistribution/UMBRA/ tree/main",
    "verified": true,
    "counted_members": [
     "petros-koutsouvelis",
@@ -14183,7 +14186,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology (Maastro), Research Institute for Oncology and Reproduction (GROW), Maastricht University Medical Centre, Maastricht, Netherlands"
    ],
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "abstract": "Artificial intelligence (AI) is often presented as a transformative technology for healthcare, promising to augment clinical decision-making, streamline workflows, and enhance diagnostic precision. Yet its integration into healthcare practice is shaped by the complex and often ambiguous notion of trust. While trust in AI has become a recurring theme across disciplines, there has been little systematic analysis of different conceptualizations of the term. This paper addresses this gap through an interdisciplinary scoping review that examines how trust, trustworthiness, distrust, and mistrust are articulated in literature on AI in healthcare. Drawing on 82 publications (2015-2025) retrieved from six databases (Web of Science, Scopus, PubMed, PhilPapers, SocINDEX, and ACM Digital Library), it maps how trust is defined, measured, or problematized, and identifies the conceptual, epistemological, and disciplinary boundaries that shape these approaches. The analysis puts forward five different conceptualizations: trust as a set of designable principles, trust as an attitude or belief, trust as a binary between cognition/affect or human/technology, trust as a structural mechanism within uncertainty, and trust as a relational process embedded in socio-technical systems. These framings illuminate how trust is treated as an attribute to be engineered, a behavior to be calibrated, or a relation to be cultivated-often removed from clinical practice. Yet, across literature, trust disruptions which manifest as distrust, mistrust, overtrust, and undertrust are undertheorized and are typically framed as obstacles to overcome rather than phenomena warranting analysis in their own right. By introducing these diverging conceptualizations, the paper argues that trust in healthcare AI is less a stable condition than a dynamic negotiation that reveals power relations, uncertainties, and institutional dependencies of AI. Recognizing distrust and mistrust as analytically productive allows for a more reflexive understanding of how trust is enacted, distributed, and contested within healthcare. This review contributes to an emerging body of work that reframes trust not as a prerequisite for technological adoption but as a contested and dynamic concept. Supplementary Information: The online version contains supplementary material available at 10.1007/s00146-026-02997-9.",
    "verified": true,
    "counted_members": [
@@ -19843,7 +19846,7 @@
     "Tianjin Medical University Cancer Institute and Hospital",
     "Department of Radiation Oncology, Key Laboratory of Cancer Prevention and Therapy, Tianjin Medical University Cancer Institute & Hospital, Tianjin's Clinical Research Center for Cancer, National Clinical Research Center for Cancer, Tianjin, China. Electronic address: zyuan@tmu.edu.cn"
    ],
-   "cited_by_count": 2,
+   "cited_by_count": 3,
    "abstract": null,
    "verified": true,
    "counted_members": [
@@ -25259,7 +25262,7 @@
     "C. Janneke van der Woude",
     "Elisabeth F. C. van Rossum",
     "Laurents P. S. Stassen",
-    "Annemarie C. de Vries"
+    "Annemarie Charlotte de Vries"
    ],
    "author_members": [
     null,
@@ -27837,7 +27840,7 @@
     "Zhejiang Key Laboratory of Prevention Diagnosis and Therapy for Gastrointestinal Cancer, Hangzhou, Zhejiang, China",
     "Zhejiang Cancer Hospital,Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, China jiyl@zjcc.org.cn jiangyh@zjcc.org.cn"
    ],
-   "cited_by_count": 80,
+   "cited_by_count": 81,
    "abstract": "BACKGROUND: Accurate prediction of pathologic complete response (pCR) following neoadjuvant immunotherapy combined with chemotherapy (nICT) is crucial for tailoring patient care in esophageal squamous cell carcinoma (ESCC). This study aimed to develop and validate a deep learning model using a novel voxel-level radiomics approach to predict pCR based on preoperative CT images. METHODS: In this multicenter, retrospective study, 741 patients with ESCC who underwent nICT followed by radical esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (469 patients) and an internal validation set (118 patients) while the data from the other two centers was used as external validation sets (120 and 34 patients, respectively). The deep learning model, Vision-Mamba, integrated voxel-level radiomics feature maps and CT images for pCR prediction. Additionally, other commonly used deep learning models, including 3D-ResNet and Vision Transformer, as well as traditional radiomics methods, were developed for comparison. Model performance was evaluated using accuracy, area under the curve (AUC), sensitivity, specificity, and prognostic stratification capabilities. The SHapley Additive exPlanations analysis was employed to interpret the model's predictions. RESULTS: The Vision-Mamba model demonstrated robust predictive performance in the training set (accuracy: 0.89, AUC: 0.91, sensitivity: 0.82, specificity: 0.92) and validation sets (accuracy: 0.83-0.91, AUC: 0.83-0.92, sensitivity: 0.73-0.94, specificity: 0.84-1.0). The model outperformed other deep learning models and traditional radiomics methods. The model's ability to stratify patients into high and low-risk groups was validated, showing superior prognostic stratification compared with traditional methods. SHAP provided quantitative and visual model interpretation. CONCLUSIONS: We present a voxel-level radiomics-based deep learning model to predict pCR to neoadjuvant immunotherapy combined with chemotherapy based on pretreatment diagnostic CT images with high accuracy and robustness. This model could provide a promising tool for individualized management of patients with ESCC.",
    "verified": true,
    "counted_members": [
@@ -34173,7 +34176,7 @@
     "Maastricht University Medical Centre",
     "Department of Respiratory Medicine, NUTRIM – Institute of Nutrition and Translational Research in Metabolism Maastricht University Medical Center  Maastricht The Netherlands"
    ],
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "abstract": "BACKGROUND: Cachexia, a syndrome with high prevalence in non-small cell lung cancer patients, impairs quality of life and reduces tolerance and responsiveness to cancer therapy resulting in decreased survival. Optimal nutritional care is pivotal in the treatment of cachexia and a recommended cornerstone of multimodal therapy. Here, we investigated the therapeutic effect of an intervention diet consisting of a specific combination of high protein, leucine, fish oil, vitamin D, galacto-oligosaccharides, and fructo-oligosaccharides on the development and progression of cachexia in an orthotopic lung cancer mouse model. METHODS: Eleven-week-old male 129S2/Sv mice were orthotopically implanted with 344P lung epithelial tumour cells or vehicle (control). Seven days post-implantation tumour-bearing (TB) mice were allocated to either intervention- or isocaloric control diet. Cachexia was defined as 5 days of consecutive body weight loss, after which mice were euthanized for tissue analyses. RESULTS: TB mice developed cachexia accompanied by significant loss of skeletal muscle mass and epididymal fat mass compared with sham operated mice. The cachectic endpoint was significantly delayed (46.0 ± 15.2 vs. 34.7 ± 11.4 days), and the amount (-1.57 ± 0.62 vs. -2.13 ± 0.57 g) and progression (-0.26 ± 0.14 vs. -0.39 ± 0.11 g/day) of body weight loss were significantly reduced by the intervention compared with control diet. Moreover, systemic inflammation (pentraxin-2 plasma levels) and alterations in molecular markers for proteolysis and protein synthesis, indicative of muscle atrophy signalling in TB-mice, were suppressed in skeletal muscle by the intervention diet. CONCLUSIONS: Together, these data demonstrate the potential of this multinutrient intervention, targeting multiple components of cachexia, as integral part of lung cancer management.",
    "verified": true,
    "counted_members": [
@@ -36555,7 +36558,7 @@
     "Nanne K.H. de Boer",
     "C. Janneke van der Woude",
     "Laurents P. S. Stassen",
-    "Annemarie C. de Vries"
+    "Annemarie Charlotte de Vries"
    ],
    "author_members": [
     null,
@@ -39612,7 +39615,7 @@
     "Department of Radiation Oncology, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Tianjin, China. zyuan@tmu.edu.cn",
     "Department of Radiation Oncology, Tianjin Medical University Cancer Institute and Hospital, National Clinical Research Center for Cancer, Tianjin, China"
    ],
-   "cited_by_count": 20,
+   "cited_by_count": 21,
    "abstract": "OBJECTIVES: Stereotactic body radiotherapy (SBRT) is a treatment option for patients with early-stage non-small cell lung cancer (NSCLC) who are unfit for surgery. Some patients may experience distant metastasis. This study aimed to develop and validate a radiomics model for predicting distant metastasis in patients with early-stage NSCLC treated with SBRT. METHODS: Patients at five institutions were enrolled in this study. Radiomics features were extracted based on the PET/CT images. After feature selection in the training set (from Tianjin), CT-based and PET-based radiomics signatures were built. Models based on CT and PET signatures were built and validated using external datasets (from Zhejiang, Zhengzhou, Shandong, and Shanghai). An integrated model that included CT and PET radiomic signatures was developed. The performance of the proposed model was evaluated in terms of its discrimination, calibration, and clinical utility. Multivariate logistic regression was used to calculate the probability of distant metastases. The cutoff value was obtained using the receiver operator characteristic curve (ROC), and the patients were divided into high- and low-risk groups. Kaplan-Meier analysis was used to evaluate the distant metastasis-free survival (DMFS) of different risk groups. RESULTS: In total, 228 patients were enrolled. The median follow-up time was 31.4 (2.0-111.4) months. The model based on CT radiomics signatures had an area under the curve (AUC) of 0.819 in the training set (n = 139) and 0.786 in the external dataset (n = 89). The PET radiomics model had an AUC of 0.763 for the training set and 0.804 for the external dataset. The model combining CT and PET radiomics had an AUC of 0.835 for the training set and 0.819 for the external dataset. The combined model showed a moderate calibration and a positive net benefit. When the probability of distant metastasis was greater than 0.19, the patient was considered to be at high risk. The DMFS of patients with high- and low-risk was significantly stratified (P < 0.001). CONCLUSIONS: The proposed PET/CT radiomics model can be used to predict distant metastasis in patients with early-stage NSCLC treated with SBRT and provide a reference for clinical decision-making. In this study, the model was established by combining CT and PET radiomics signatures in a moderate-quantity training cohort of early-stage NSCLC patients treated with SBRT and was successfully validated in independent cohorts. Physicians could use this easy-to-use model to assess the risk of distant metastasis after SBRT. Identifying subgroups of patients with different risk factors for distant metastasis is useful for guiding personalized treatment approaches.",
    "verified": true,
    "counted_members": [
