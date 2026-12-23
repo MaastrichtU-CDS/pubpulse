@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:53:00+00:00",
+ "generated": "2026-12-23T12:33:11+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -12,7 +12,7 @@
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "baseline": false,
   "new_count": 0,
   "new_ids": [],
@@ -1274,8 +1274,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1305,13 +1305,13 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
-    "shared_papers": 19,
-    "recent_shared_papers": 15,
-    "last_collaboration_date": "2026-11-10",
-    "followup_until": "2028-11-10",
+    "shared_papers": 20,
+    "recent_shared_papers": 16,
+    "last_collaboration_date": "2026-11-17",
+    "followup_until": "2028-11-17",
     "current_coauthors": [
      "ananya-choudhury",
      "andre-dekker",
@@ -1333,7 +1333,7 @@
     ]
    },
    "tracked": true,
-   "tracked_until": "2028-11-10",
+   "tracked_until": "2028-11-17",
    "needs_review": false
   },
   {
@@ -1353,8 +1353,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 17,
     "recent_shared_papers": 2,
@@ -1385,8 +1385,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -1419,8 +1419,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -1452,8 +1452,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -1486,8 +1486,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1514,8 +1514,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -1544,8 +1544,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -1574,8 +1574,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1602,8 +1602,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1630,8 +1630,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1658,8 +1658,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1686,8 +1686,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1716,8 +1716,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 2,
@@ -1747,8 +1747,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1775,8 +1775,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1803,8 +1803,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1831,8 +1831,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1859,8 +1859,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1887,8 +1887,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1917,8 +1917,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 9,
     "recent_shared_papers": 3,
@@ -1952,8 +1952,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 0,
@@ -1982,8 +1982,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 5,
@@ -2019,8 +2019,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2047,8 +2047,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2075,8 +2075,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2105,8 +2105,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2136,8 +2136,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2164,8 +2164,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2194,8 +2194,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -2225,8 +2225,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2253,8 +2253,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2281,8 +2281,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2311,8 +2311,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 0,
@@ -2336,15 +2336,14 @@
    "scholar_id": null,
    "openalex_ids": [
     "A5101524297",
-    "A5137834855",
-    "A5134102169"
+    "A5137834855"
    ],
    "match": "name",
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2377,8 +2376,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -2410,8 +2409,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2438,8 +2437,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2466,8 +2465,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2494,8 +2493,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2522,8 +2521,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2550,8 +2549,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2578,8 +2577,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2606,8 +2605,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2634,8 +2633,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2662,8 +2661,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2690,8 +2689,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2720,8 +2719,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2753,8 +2752,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2784,8 +2783,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 6,
     "recent_shared_papers": 5,
@@ -2823,8 +2822,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2858,8 +2857,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2890,8 +2889,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 5,
@@ -2924,8 +2923,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2954,8 +2953,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 1,
@@ -2984,8 +2983,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3014,8 +3013,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -3044,8 +3043,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3072,8 +3071,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3100,8 +3099,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3128,8 +3127,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3156,8 +3155,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3187,8 +3186,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 4,
@@ -3217,8 +3216,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3245,8 +3244,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3273,8 +3272,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3301,8 +3300,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3331,8 +3330,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3363,8 +3362,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3391,8 +3390,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3419,8 +3418,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3447,8 +3446,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3477,8 +3476,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3507,8 +3506,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3538,8 +3537,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3566,8 +3565,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3594,8 +3593,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3622,8 +3621,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3650,8 +3649,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3678,8 +3677,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3706,8 +3705,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3736,8 +3735,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 11,
     "recent_shared_papers": 9,
@@ -3778,8 +3777,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3810,8 +3809,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3840,8 +3839,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 0,
@@ -3871,8 +3870,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3905,8 +3904,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 21,
     "recent_shared_papers": 15,
@@ -3946,8 +3945,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 4,
@@ -3980,8 +3979,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-22",
-    "window_start": "2024-12-22",
+    "checked_at": "2026-12-23",
+    "window_start": "2024-12-23",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 3,
@@ -4567,7 +4566,7 @@
     "Cheryl Roumen",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     null,
@@ -4832,7 +4831,7 @@
     "Hemalatha Kanakarajan",
     "Wouter De Baene",
     "Andre L.A.J. Dekker",
-    "A. Lobo Gomes",
+    "Aiara Lobo Gomes",
     "Petros Kalendralis"
    ],
    "author_members": [
@@ -4841,7 +4840,7 @@
     null,
     null,
     "andre-dekker",
-    null,
+    "aiara-lobo-gomes",
     "petros-kalendralis"
    ],
    "author_profiles": {
@@ -4852,6 +4851,15 @@
      "affiliations": [
       "Maastricht University",
       "Department of Radiation Oncology, Maastricht University, Maastricht, Netherlands"
+     ]
+    },
+    "aiara-lobo-gomes": {
+     "openalex_id": "A5082702576",
+     "orcid": "0000-0003-4670-6036",
+     "match": "openalex",
+     "affiliations": [
+      "Universitätsklinikum Aachen",
+      "Institute for Molecular Medicine, Uniklinik RWTH Aachen, Aachen, Germany"
      ]
     },
     "petros-kalendralis": {
@@ -5030,7 +5038,7 @@
     "Claudia J.W. Offermann-Wulms",
     "Maria Jacobs",
     "Liesbeth Jorinne Boersma",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -5378,7 +5386,7 @@
    "authors": [
     "Simone M.B. Mingels",
     "Hannah Piehl",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Ricky Janssen",
     "Bart Penders"
    ],
@@ -5510,7 +5518,7 @@
     "Inger L. Abma",
     "Jeroen J. W. M. Janssen",
     "Eduardus F. M. Posthuma",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Ewald Maria Bronkhorst",
     "Andre L.A.J. Dekker",
     "Rosella P. M. G. Hermens",
@@ -8333,7 +8341,7 @@
     "Daphne W. Dumoulin",
     "Florit D. Marcuse",
     "Myrurgia A. Abdul‐Hamid",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Yunlei Li",
     "Andrew Stubbs",
     "Dirk De Ruysscher",
@@ -8445,7 +8453,7 @@
     "Daphne W. Dumoulin",
     "Florit D. Marcuse",
     "Myrurgia A. Abdul‐Hamid",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Yunlei Li",
     "Andrew Stubbs",
     "Dirk De Ruysscher",
@@ -9027,7 +9035,7 @@
    "author_profiles": {
     "jikai-zhou": {
      "openalex_id": "A5121326451",
-     "orcid": "0000-0002-5192-4532",
+     "orcid": null,
      "match": "name",
      "affiliations": [
       "Maastricht University Medical Centre",
@@ -9431,7 +9439,7 @@
    "license": null,
    "pdf_url": null,
    "authors": [
-    "C. Zacharatou",
+    "Christina Zacharatou",
     "A. Sarno",
     "E. Pace",
     "M.A. Suero Rodrigo",
@@ -9944,7 +9952,7 @@
    "pdf_url": null,
    "authors": [
     "Anniek R. van Hienen",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -10482,7 +10490,7 @@
     },
     "jikai-zhou": {
      "openalex_id": "A5121326451",
-     "orcid": "0000-0002-5192-4532",
+     "orcid": null,
      "match": "name",
      "affiliations": [
       "Maastricht University Medical Centre",
@@ -10951,7 +10959,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -11319,7 +11327,7 @@
     "Zlatan Mujagic",
     "Andre L.A.J. Dekker",
     "Marieke J. Pierik",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "jiaxu-zhang",
@@ -11742,8 +11750,8 @@
    "publication_date": "2026-05-03",
    "year": 2026,
    "type": "other",
-   "journal": "OSF Preprints (OSF Preprints)",
-   "source_id": "S4306401127",
+   "journal": "Open Science Framework",
+   "source_id": "S7407050956",
    "source_type": "repository",
    "biblio": {},
    "landing_url": "https://osf.io/4x8q5",
@@ -11758,7 +11766,7 @@
     "Peter Reniers",
     "Thomas Gültzow",
     "Egon Willighagen",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Szilvia Zörgő",
     "Madeline Therrien",
     "Gjalt-Jorn Peters",
@@ -12161,7 +12169,7 @@
    "license": null,
    "pdf_url": null,
    "authors": [
-    "C. Zacharatou",
+    "Christina Zacharatou",
     "Antonio Sarno",
     "Eric Pace",
     "Miguel Angel Suero Rodrigo",
@@ -12267,7 +12275,7 @@
     "Laura M. J. Hochstenbach",
     "Andre L.A.J. Dekker",
     "Olga Catherina Damman",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "simone-mingels",
@@ -12779,7 +12787,7 @@
    "author_profiles": {
     "jikai-zhou": {
      "openalex_id": "A5121326451",
-     "orcid": "0000-0002-5192-4532",
+     "orcid": null,
      "match": "name",
      "affiliations": [
       "Department of Radiation Oncology (MAASTRO)"
@@ -12927,7 +12935,7 @@
     "Frederik Behets",
     "Rachelle Swart",
     "Martine Lipsch",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Maria Jacobs",
     "Andre L.A.J. Dekker"
    ],
@@ -13588,7 +13596,7 @@
     "Department of Computer Science, University of Copenhagen, Copenhagen, Denmark",
     "Pioneer Centre for AI, Copenhagen, Denmark"
    ],
-   "cited_by_count": 9,
+   "cited_by_count": 10,
    "abstract": "Clinical deployment of automated brain MRI analysis faces a fundamental challenge: clinical data is heterogeneous and noisy, and high-quality labels are prohibitively costly to obtain. Self-supervised learning (SSL) can address this by leveraging the vast amounts of unlabeled data produced in clinical workflows to train robust \\textit{foundation models} that adapt out-of-domain with minimal supervision. However, the development of foundation models for brain MRI has been limited by small pretraining datasets and in-domain benchmarking focused on high-quality, research-grade data. To address this gap, we organized the FOMO25 challenge as a satellite event at MICCAI 2025. FOMO25 provided participants with a large pretraining dataset, FOMO60K, and evaluated models on data sourced directly from clinical workflows in few-shot and out-of-domain settings. Tasks covered infarct classification, meningioma segmentation, and brain age regression, and considered both models trained on FOMO60K (method track) and any data (open track). Nineteen foundation models from sixteen teams were evaluated using a standardized containerized pipeline. Results show that (a) self-supervised pretraining improves generalization on clinical data under domain shift, with the strongest models trained \\textit{out-of-domain} surpassing supervised baselines trained \\textit{in-domain}. (b) No single pretraining objective benefits all tasks: MAE favors segmentation, hybrid reconstruction-contrastive objectives favor classification, and (c) strong performance was achieved by small pretrained models, and improvements from scaling model size and training duration did not yield reliable benefits.",
    "verified": true,
    "counted_members": [
@@ -13967,7 +13975,7 @@
    "authors": [
     "Angelica Maria Maineri",
     "Santosh Ilamparuthi",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     null,
@@ -14124,7 +14132,7 @@
     "Hannah Piehl",
     "Ricky Janssen",
     "Bart Penders",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "hannah-piehl",
@@ -14335,7 +14343,7 @@
    "license": "cc-by-sa",
    "pdf_url": null,
    "authors": [
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Egon Willighagen",
     "Monika Barget",
     "Dennie G.A.J. Hebels"
@@ -14919,7 +14927,7 @@
     "Zlatan Mujagic",
     "Andre L.A.J. Dekker",
     "Marieke J. Pierik",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "yomi-okegunna",
@@ -15087,7 +15095,7 @@
     "Laura M. J. Hochstenbach",
     "Andre L.A.J. Dekker",
     "Olga Catherina Damman",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "simone-mingels",
@@ -15473,7 +15481,7 @@
    "authors": [
     "Madeline Therrien",
     "Simone M.B. Mingels",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "D.B. Raphael",
     "Marcel R. Stam",
     "H.J.G.D. van den Bongard",
@@ -15755,7 +15763,7 @@
     "Amal Joseph Varghese",
     "Andre L.A.J. Dekker",
     "Leonard Wee",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Aparna Irodi",
     "Hannah Mary T. Thomas"
    ],
@@ -16614,15 +16622,15 @@
    "title": "Scripts and mappings to harmonise dementia cohorts into the OMOP Common Data Model",
    "publication_date": "2026-01-20",
    "year": 2026,
-   "type": "software",
-   "journal": null,
-   "source_id": null,
-   "source_type": null,
+   "type": "other",
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source_id": "S4306400562",
+   "source_type": "repository",
    "biblio": {},
-   "landing_url": "https://github.com/MaastrichtU-CDS/omop-converter/",
+   "landing_url": "https://doi.org/10.5281/zenodo.18316379",
    "is_oa": true,
-   "oa_url": "https://github.com/MaastrichtU-CDS/omop-converter/",
-   "license": null,
+   "oa_url": "https://doi.org/10.5281/zenodo.18316379",
+   "license": "other-oa",
    "pdf_url": null,
    "authors": [
     "Pedro da Costa Mateus",
@@ -16842,7 +16850,7 @@
    "pdf_url": null,
    "authors": [
     "Dennie G.A.J. Hebels",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     null,
@@ -16939,7 +16947,7 @@
    "author_profiles": {
     "jikai-zhou": {
      "openalex_id": "A5121326451",
-     "orcid": "0000-0002-5192-4532",
+     "orcid": null,
      "match": "name",
      "affiliations": [
       "Maastricht University Medical Centre",
@@ -17364,7 +17372,7 @@
    "authors": [
     "Gjalt-Jorn Peters",
     "Egon Willighagen",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Tugce Varol",
     "Linsay Ketelings",
     "Madeline Therrien",
@@ -17445,8 +17453,8 @@
    "publication_date": "2026-01-01",
    "year": 2026,
    "type": "other",
-   "journal": "OSF Preprints (OSF Preprints)",
-   "source_id": "S4306401127",
+   "journal": "Open Science Framework",
+   "source_id": "S7407050956",
    "source_type": "repository",
    "biblio": {},
    "landing_url": "https://osf.io/pnj3v",
@@ -17788,7 +17796,7 @@
    "pdf_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/18b7af65-5c10-4396-8bd3-2c3a3d501d15/download",
    "authors": [
     "Luca M. Heising",
-    "Carol Ou",
+    "Carol Xiaojuan Ou",
     "Frank Verhaegen",
     "Cecile J A Wolfs",
     "Martina Cinquini",
@@ -18069,7 +18077,7 @@
     "Nicole M. A. Blijlevens",
     "E.F.M. Posthuma",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Esri Wener",
     "Corien C G Kromkamp"
    ],
@@ -18728,7 +18736,7 @@
     "Ananya Choudhury",
     "Joshi Hogenboom",
     "Marine Jacquemin",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Leonard Wee",
     "David M. R. Townend",
     "Darian Meacham",
@@ -19129,7 +19137,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -19572,7 +19580,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -19655,7 +19663,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology (Maastro), GROW Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "abstract": "Childhood vaccination is a cornerstone of public health, significantly reducing morbidity and mortality from vaccine-preventable diseases. However, immunization coverage remains suboptimal in many low-resource settings, including Ethiopia. Mobile health (mHealth) interventions, such as SMS reminders, have shown promise in improving healthcare service utilization, yet their effectiveness in enhancing childhood vaccination uptake remains underexplored in Ethiopia. This study assesses the impact of an mHealth intervention on childhood vaccination coverage and associated factors among mothers in the Gamo and Gofa zones of South Ethiopia. A cluster randomized controlled trial (cRCT) was conducted among 680 pregnant mothers recruited from 20 randomly selected health institutions in the Gamo and Gofa zones. Participants were assigned to either the intervention group (n = 340), which received SMS reminders and health education messages, or the control group (n = 340), which received standard care. Eligible participants were pregnant women (≥ 18 years old) with a gestational age of 16-28 weeks, literate, and able to use mobile phones. The primary outcome was childhood vaccination completion, while secondary outcomes included timely Bacillus Calmette-Guérin (BCG) vaccination at birth. Data were collected through structured interviews and analyzed using multilevel logistic regression and generalized linear mixed models. The intervention group demonstrated a significantly higher childhood vaccination completion rate (AOR = 4.80, 95% CI: 1.75-13.01, p < 0.01). Timely BCG vaccination at birth was also significantly improved in the intervention group (Log Odds = 2.19, 95% CI: 0.69-3.70, p < 0.01). Sociodemographic factors, such as maternal age, colostrum feeding, provider, and family planning, were significantly associated with vaccination uptake. The study suggests that mHealth interventions, such as SMS health information and reminders, might significantly enhance childhood vaccination coverage. Implementing mobile-based strategies could help bridge immunization gaps and support national vaccination programs. Future studies should explore the scalability of mHealth interventions in diverse settings. Clinical Trial Registration number: PACTR202211547107725; Date 22/11/2022.",
    "verified": true,
    "counted_members": [
@@ -20213,7 +20221,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -20726,7 +20734,7 @@
     "Nicola Hughes",
     "Emily Connearn",
     "Aiara Lobo Gomes",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Simone Hanebaum",
     "Dan Stark",
     "Andre L.A.J. Dekker",
@@ -22622,7 +22630,7 @@
    "authors": [
     "Rachelle Swart",
     "Liesbeth Jorinne Boersma",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Henricus‐Paul Cremers",
     "Fiona Y. W. Ho",
     "Maria Jacobs"
@@ -22673,7 +22681,7 @@
     "Tilburg University",
     "Tilburg School of Economics and Management, Tilburg University, Tilburg, The Netherlands"
    ],
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "abstract": "BACKGROUND/AIM: Centres of Excellence (CoEs) are assumed to indicate centres that are leading in healthcare, research, and innovation. However, there is no consensus on the criteria or frameworks for defining CoEs. This review aims to identify which criteria have been mentioned in literature for CoEs in oncology, and what the evidence is for these criteria. METHODS: A scoping review was conducted in PubMed, Web of Science, and EMBASE, following PRISMA guidelines. Data extraction categorised findings into four pillars: medical care, organisation/management, research, and education. RESULTS: A total of 5717 records were retrieved, of which 20 papers were included in the review. CoE features in Medical care included: multidisciplinary team participation (10/20), specialised treatments (8/20), ICT interoperability (6/20), innovation (5/20), patient-centred care (5/20), and state-of-the-art equipment (3/20). For Organisation/Management notable features were strong HR policies for career development (4/20), high-performance teams (4/20), and frameworks promoting excellence (3/20). For Research we found: focused on international collaboration (5/20), clinical trials (4/20), and high-quality translational research (3/20). Education included residency and fellowship programs (7/20), comprehensive training programs (5/20), and continuous education (3/20). These findings emphasise the comprehensive approach necessary for achieving excellence in oncology care, although no papers were found where these criteria were correlated with outcome. CONCLUSION: We found that most studies mentioned integrated care, and specific characteristics of organisation & operational management, research, and education when defining CoE in oncology, but these criteria have not been validated with outcome.",
    "verified": true,
    "counted_members": [
@@ -25381,7 +25389,7 @@
     "Fiona Ho",
     "Rachelle Swart",
     "Paul Cremers",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs"
    ],
@@ -25803,7 +25811,7 @@
     "Cheryl Roumen",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     null,
@@ -25901,7 +25909,7 @@
    "authors": [
     "Madeline S. Therrien",
     "Simone M.B. Mingels",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Olga Catherina Damman",
     "Liesbeth Jorinne Boersma"
    ],
@@ -26172,7 +26180,7 @@
     "Anniek H. Boer",
     "Heleen M. Ceha",
     "Jeltsje S. Cnossen",
-    "Martijn Intven",
+    "Martijn P.W. Intven",
     "M.M. Leseman-Hoogenboom",
     "G. Ebrahimi",
     "K. Muller",
@@ -26903,7 +26911,7 @@
     "Fiona Y. W. Ho",
     "Rachelle Swart",
     "Liesbeth Jorinne Boersma",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Henricus‐Paul Cremers",
     "Frits van Merode",
     "Maria Jacobs",
@@ -28477,7 +28485,7 @@
     "Ananya Choudhury",
     "Leroy Volmer",
     "Frank Joseph Martin",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Leonard Wee",
     "Andre L.A.J. Dekker",
     "Johan van Soest"
@@ -29149,7 +29157,7 @@
    "authors": [
     "Eva Schmidt",
     "Paul Martin Putora",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     null,
@@ -29395,7 +29403,7 @@
     "Zlatan Mujagic",
     "Andre L.A.J. Dekker",
     "Marieke J. Pierik",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "yomi-okegunna",
@@ -29577,7 +29585,7 @@
     "Varsha Gouthamchand",
     "Louise de Almeida Ferreira Fonseca",
     "Frank J P Hoebers",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Andre L.A.J. Dekker",
     "Leonard Wee",
     "Hannah Mary T. Thomas"
@@ -29766,7 +29774,7 @@
     "Tessa E H Römkens",
     "Andre L.A.J. Dekker",
     "Marieke J. Pierik",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "manon-cloots",
@@ -29948,7 +29956,7 @@
     "Marjolijn Duijvestein",
     "Andre L.A.J. Dekker",
     "Marieke J. Pierik",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "yomi-okegunna",
@@ -30133,7 +30141,7 @@
    "pdf_url": "https://academic.oup.com/ecco-jcc/article-pdf/19/Supplement_1/i1517/61545703/jjae190.0962.pdf",
    "authors": [
     "J Zhang",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Sander Puts",
     "Evelien M. B. Hendrix",
     "Yomi Okegunna",
@@ -30427,7 +30435,7 @@
    "authors": [
     "Rachelle Swart",
     "Liesbeth Jorinne Boersma",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Wouter van Elmpt",
     "Henricus‐Paul Cremers",
     "Maria Jacobs"
@@ -30778,7 +30786,7 @@
     "Lars Henrik Jensen",
     "Claus Lohman Brasen",
     "Ole Hilberg",
-    "Morten Tolstrup Andersen",
+    "Martin Ask Klausholt Andersen",
     "Elise Humerfelt",
     "Leonard Wee",
     "Iñigo Bermejo"
@@ -30891,7 +30899,7 @@
     "Claudia J.W. Offermann",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -31543,7 +31551,7 @@
     "Girma Gilano",
     "Eshetu Andarge",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -32005,8 +32013,8 @@
    "publication_date": "2024-10-01",
    "year": 2024,
    "type": "other",
-   "journal": "OSF Preprints (OSF Preprints)",
-   "source_id": "S4306401127",
+   "journal": "Open Science Framework",
+   "source_id": "S7407050956",
    "source_type": "repository",
    "biblio": {},
    "landing_url": "https://osf.io/ghjs6",
@@ -32027,7 +32035,7 @@
     "Markus Konkol",
     "Kristina Korshunova",
     "Emmy Tsang",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Loek Brinkman",
     "Gjalt-Jorn Peters",
     "Maximilian Primbs",
@@ -33584,7 +33592,7 @@
    "authors": [
     "Zhixiang Wang",
     "Huiqiao Gao",
-    "Xinghao Wang",
+    "Xin Wang",
     "Marcin Grzegorzek",
     "Jinfeng Li",
     "Hengzi Sun",
@@ -34214,7 +34222,7 @@
     "Claudia J.W. Offermann",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -35061,7 +35069,7 @@
     "Claudia J.W. Offermann",
     "Liesbeth Jorinne Boersma",
     "Maria Jacobs",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -35329,7 +35337,7 @@
    "license": null,
    "pdf_url": null,
    "authors": [
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Hajar Hasannejadasl",
     "Claudia J.W. Offermann",
     "Emma Essink",
@@ -35799,7 +35807,7 @@
    "authors": [
     "Rachelle Swart",
     "Liesbeth Jorinne Boersma",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Wouter van Elmpt",
     "Henricus‐Paul Cremers",
     "Maria Jacobs"
@@ -36978,7 +36986,7 @@
     "Ana Vaniqui",
     "Pavel Vítek",
     "Renata Kopeć",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Carola Lütgendorf‐Caucig",
     "Pawel Olko"
    ],
@@ -37778,7 +37786,7 @@
     "Ingham Institute",
     "South Western Sydney Clinical Campus, School of Clinical Medicine, UNSW, Sydney, New South Wales, Australia; Ingham Institute for Applied Medical Research, Liverpool, New South Wales, Australia; South Western Sydney Cancer Services, NSW Health, Sydney, New South Wales, Australia; Institute of Medical Physics, School of Physics, University of Sydney, Sydney, New South Wales, Australia"
    ],
-   "cited_by_count": 25,
+   "cited_by_count": 24,
    "abstract": "AIMS: The objective of this study was to develop a two-year overall survival model for inoperable stage I-III non-small cell lung cancer (NSCLC) patients using routine radiation oncology data over a federated (distributed) learning network and evaluate the potential of decision support for curative versus palliative radiotherapy. METHODS: A federated infrastructure of data extraction, de-identification, standardisation, image analysis, and modelling was installed for seven clinics to obtain clinical and imaging features and survival information for patients treated in 2011-2019. A logistic regression model was trained for the 2011-2016 curative patient cohort and validated for the 2017-2019 cohort. Features were selected with univariate and model-based analysis and optimised using bootstrapping. System performance was assessed by the receiver operating characteristic (ROC) and corresponding area under curve (AUC), C-index, calibration metrics and Kaplan-Meier survival curves, with risk groups defined by model probability quartiles. Decision support was evaluated using a case-control analysis using propensity matching between treatment groups. RESULTS: 1655 patient datasets were included. The overall model AUC was 0.68. Fifty-eight percent of patients treated with palliative radiotherapy had a low-to-moderate risk prediction according to the model, with survival times not significantly different (p = 0.87 and 0.061) from patients treated with curative radiotherapy classified as high-risk by the model. When survival was simulated by risk group and model-indicated treatment, there was an estimated 11% increase in survival rate at two years (p < 0.01). CONCLUSION: Federated learning over multiple institution data can be used to develop and validate decision support systems for lung cancer while quantifying the potential impact of their use in practice. This paves the way for personalised medicine, where decisions can be based more closely on individual patient details from routine care.",
    "verified": true,
    "counted_members": [
@@ -38213,7 +38221,7 @@
     "Sanne Sweegers",
     "Camilla Krakstad",
     "Willem Jan van Weelden",
-    "Rianne Fijten",
+    "Rianne R.R. Fijten",
     "Andrea Romano"
    ],
    "author_members": [
@@ -38316,7 +38324,7 @@
    "pdf_url": null,
    "authors": [
     "Anniek R. van Hienen",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "anniek-van-hienen",
@@ -38524,7 +38532,7 @@
     "Sewunet Sako",
     "Berihun Molla Gedefaw",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -38673,7 +38681,7 @@
     "Yenny Leal",
     "Ádám Lénárt",
     "Ewan R. Pearson",
-    "Thomas Sparsø",
+    "Thomas Hempel Sparsø",
     "Giuseppe Nicola Giordano",
     "Vassilios Ioannidis",
     "Keng Soh",
@@ -38861,7 +38869,7 @@
     "Laura M. J. Hochstenbach",
     "Esther Bloemen‐van Gurp",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "biche-osong",
@@ -39020,7 +39028,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -39126,7 +39134,7 @@
    "authors": [
     "Girma Gilano",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "girma-gilano",
@@ -40136,7 +40144,7 @@
     "Guangdong Provincial Key Laboratory of Artificial Intelligence in Medical Image Analysis and Application, Guangzhou, 510080, China",
     "School of Medicine, South China University of Technology, Guangzhou, 510006, China"
    ],
-   "cited_by_count": 31,
+   "cited_by_count": 32,
    "abstract": "Accurate and automated segmentation of breast tumors in dynamic contrast-enhanced magnetic resonance imaging (DCE-MRI) plays a critical role in computer-aided diagnosis and treatment of breast cancer. However, this task is challenging, due to random variation in tumor sizes, shapes, appearances, and blurred boundaries of tumors caused by inherent heterogeneity of breast cancer. Moreover, the presence of ill-posed artifacts in DCE-MRI further complicate the process of tumor region annotation. To address the challenges above, we propose a scheme (named SwinHR) integrating prior DCE-MRI knowledge and temporal-spatial information of breast tumors. The prior DCE-MRI knowledge refers to hemodynamic information extracted from multiple DCE-MRI phases, which can provide pharmacokinetics information to describe metabolic changes of the tumor cells over the scanning time. The Swin Transformer with hierarchical re-parameterization large kernel architecture (H-RLK) can capture long-range dependencies within DCE-MRI while maintaining computational efficiency by a shifted window-based self-attention mechanism. The use of H-RLK can extract high-level features with a wider receptive field, which can make the model capture contextual information at different levels of abstraction. Extensive experiments are conducted in large-scale datasets to validate the effectiveness of our proposed SwinHR scheme, demonstrating its superiority over recent state-of-the-art segmentation methods. Also, a subgroup analysis split by MRI scanners, field strength, and tumor size is conducted to verify its generalization. The source code is released on (https://github.com/GDPHMediaLab/SwinHR).",
    "verified": true,
    "counted_members": [
@@ -40832,7 +40840,7 @@
     "Sanjay Aneja",
     "Arif S. Rashid",
     "Andre L.A.J. Dekker",
-    "Rianne Fijten"
+    "Rianne R.R. Fijten"
    ],
    "author_members": [
     "petros-kalendralis",
@@ -41137,7 +41145,7 @@
     "Apollo Hospitals, Hyderabad, Telangana, India drsujoy_k@apollohospitals.com",
     "Apollo Hospitals, Hyderabad, Telangana, India"
    ],
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "abstract": "OBJECTIVE: Cardiovascular diseases (CVD) are one of the most prevalent diseases in India amounting for nearly 30% of total deaths. A dearth of research on CVD risk scores in Indian population, limited performance of conventional risk scores and inability to reproduce the initial accuracies in randomised clinical trials has led to this study on large-scale patient data. The objective is to develop an Artificial Intelligence-based Risk Score (AICVD) to predict CVD event (eg, acute myocardial infarction/acute coronary syndrome) in the next 10 years and compare the model with the Framingham Heart Risk Score (FHRS) and QRisk3. METHODS: Our study included 31 599 participants aged 18-91 years from 2009 to 2018 in six Apollo Hospitals in India. A multistep risk factors selection process using Spearman correlation coefficient and propensity score matching yielded 21 risk factors. A deep learning hazards model was built on risk factors to predict event occurrence (classification) and time to event (hazards model) using multilayered neural network. Further, the model was validated with independent retrospective cohorts of participants from India and the Netherlands and compared with FHRS and QRisk3. RESULTS: The deep learning hazards model had a good performance (area under the curve (AUC) 0.853). Validation and comparative results showed AUCs between 0.84 and 0.92 with better positive likelihood ratio (AICVD -6.16 to FHRS -2.24 and QRisk3 -1.16) and accuracy (AICVD -80.15% to FHRS 59.71% and QRisk3 51.57%). In the Netherlands cohort, AICVD also outperformed the Framingham Heart Risk Model (AUC -0.737 vs 0.707). CONCLUSIONS: This study concludes that the novel AI-based CVD Risk Score has a higher predictive performance for cardiac events than conventional risk scores in Indian population. TRIAL REGISTRATION NUMBER: CTRI/2019/07/020471.",
    "verified": true,
    "counted_members": [

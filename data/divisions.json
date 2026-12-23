@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:53:19+00:00",
+ "generated": "2026-12-23T12:33:32+00:00",
  "since_year": 2024,
  "keywords": [
   "maastro",
@@ -65,7 +65,7 @@
  ],
  "frequent_leaders": [
   {
-   "name": "Rianne Fijten",
+   "name": "Rianne R.R. Fijten",
    "papers": 21,
    "unidentified": 0,
    "divisions": {
@@ -92,6 +92,14 @@
    }
   },
   {
+   "name": "Stefano Trebeschi",
+   "papers": 11,
+   "unidentified": 0,
+   "divisions": {
+    "Imaging Innovation Research": 11
+   }
+  },
+  {
    "name": "Daniëlle B. P. Eekers",
    "papers": 10,
    "unidentified": 9,
@@ -105,14 +113,6 @@
    "unidentified": 0,
    "divisions": {
     "Clinical Data Science": 10
-   }
-  },
-  {
-   "name": "Stefano Trebeschi",
-   "papers": 10,
-   "unidentified": 0,
-   "divisions": {
-    "Imaging Innovation Research": 10
    }
   },
   {
@@ -217,6 +217,14 @@
    "divisions": {}
   },
   {
+   "name": "Wouter van Elmpt",
+   "papers": 4,
+   "unidentified": 3,
+   "divisions": {
+    "Physics Research": 1
+   }
+  },
+  {
    "name": "Marjolein L. Smidt",
    "papers": 3,
    "unidentified": 3,
@@ -236,14 +244,6 @@
    "unidentified": 0,
    "divisions": {
     "Imaging Innovation Research": 3
-   }
-  },
-  {
-   "name": "Wouter van Elmpt",
-   "papers": 3,
-   "unidentified": 2,
-   "divisions": {
-    "Physics Research": 1
    }
   },
   {
@@ -461,7 +461,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 7,
-   "first_author": "Fiona Ho",
+   "first_author": "Fiona Y. W. Ho",
    "last_author": "Maria Jacobs",
    "last_author_home": true,
    "maastro": true,
@@ -602,24 +602,6 @@
    "leaders": {}
   },
   {
-   "id": "W7242572451",
-   "doi": "https://doi.org/10.1158/2767-9764.crc-26-0476",
-   "title": "Anti-HER2 CAR NK Cells Show Superior Cytotoxicity Compared with Trastuzumab-Activated NK Cells in HER2-Low Breast Cancer",
-   "publication_date": "2026-12-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Cancer Research Communications",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 8,
-   "first_author": "Meric Birben",
-   "last_author": "Roel G. J. Klein Wolterink",
-   "last_author_home": true,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7252678550",
    "doi": "https://doi.org/10.1016/j.jcpo.2026.100867",
    "title": "UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUALITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE",
@@ -699,6 +681,43 @@
    "leaders": {}
   },
   {
+   "id": "W7253897117",
+   "doi": "https://doi.org/10.1016/s1470-2045(26)00518-8",
+   "title": "High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial",
+   "publication_date": "2026-12-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "The Lancet Oncology",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 68,
+   "first_author": "Sophie C.J. Bosma",
+   "last_author": "V. Strnad",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W7253978178",
+   "doi": "https://doi.org/10.1016/j.radonc.2026.111921",
+   "title": "Evaluation of markerless spine position monitoring using gantry-mounted kV imaging on a C-arm linear accelerator",
+   "publication_date": "2026-12-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Radiotherapy and Oncology",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 10,
+   "first_author": "Colien Hazelaar",
+   "last_author": "Wouter van Elmpt",
+   "last_author_home": true,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {},
+   "led_by": "Wouter van Elmpt"
+  },
+  {
    "id": "W7252751208",
    "doi": "https://doi.org/10.1016/j.clnesp.2026.104035",
    "title": "MUSCLE LOSS DURING NEOADJUVANT CHEMOTHERAPY IN PATIENTS WITHIN THE PREOPANC-2 STUDY PREDICTS OVERALL SURVIVAL",
@@ -715,6 +734,31 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
+  },
+  {
+   "id": "W7240541267",
+   "doi": "https://doi.org/10.1007/s00520-026-11514-z",
+   "title": "Salvage irinotecan-TACE preserves patient-reported functioning when disease control is achieved: health-related quality of life from the CIREL registry",
+   "publication_date": "2026-11-28",
+   "year": 2026,
+   "type": "article",
+   "journal": "Supportive Care in Cancer",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 17,
+   "first_author": "Zuhir Bodalal",
+   "last_author": "Philippe Lucien Pereira",
+   "last_author_home": false,
+   "maastro": false,
+   "divisions": [
+    "Imaging Innovation Research"
+   ],
+   "leaders": {
+    "Imaging Innovation Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   }
   },
   {
    "id": "W7241595261",
@@ -767,7 +811,7 @@
    "is_oa": true,
    "author_count": 9,
    "first_author": "Claudia J.W. Offermann-Wulms",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -892,7 +936,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 24,
    "first_author": "A M de Jong",
    "last_author": "Joost J.C. Verhoeff",
@@ -910,7 +954,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 13,
    "first_author": "D J Palm",
    "last_author": "I Compter",
@@ -928,7 +972,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 14,
    "first_author": "Maxine Gorter",
    "last_author": "L Douw",
@@ -946,7 +990,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 9,
    "first_author": "D J Palm",
    "last_author": "I Compter",
@@ -964,7 +1008,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 22,
    "first_author": "Maikel Verduin",
    "last_author": "F De Smet",
@@ -989,7 +1033,7 @@
    "type": "conference-abstract",
    "journal": "Neuro-Oncology",
    "cited_by_count": 0,
-   "is_oa": true,
+   "is_oa": false,
    "author_count": 26,
    "first_author": "Chiara Caprioli",
    "last_author": "F De Smet",
@@ -1121,7 +1165,7 @@
    "is_oa": true,
    "author_count": 6,
    "first_author": "Anniek R. van Hienen",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -1134,7 +1178,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7235732145",
@@ -1926,6 +1970,32 @@
    "maastro": true,
    "divisions": [],
    "leaders": {}
+  },
+  {
+   "id": "W7221594503",
+   "doi": "https://doi.org/10.1186/s13244-026-02397-z",
+   "title": "Reproducibility and diagnostic performance of ADC for assessing response to neoadjuvant immunotherapy in muscle-invasive bladder cancer: a multi-ROI comparison analysis from the phase-Ib NABUCCO trial",
+   "publication_date": "2026-10-13",
+   "year": 2026,
+   "type": "article",
+   "journal": "Insights into Imaging",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 12,
+   "first_author": "Joyce Greidanus",
+   "last_author": "Stefano Trebeschi",
+   "last_author_home": true,
+   "maastro": false,
+   "divisions": [
+    "Imaging Innovation Research"
+   ],
+   "leaders": {
+    "Imaging Innovation Research": {
+     "position": "middle",
+     "maastricht": true
+    }
+   },
+   "led_by": "Stefano Trebeschi"
   },
   {
    "id": "W7128449036",
@@ -3576,7 +3646,7 @@
    "cited_by_count": 1,
    "is_oa": true,
    "author_count": 9,
-   "first_author": "Lotta Meijerink",
+   "first_author": "Lotta M. Meijerink",
    "last_author": "Ewoud Schuit",
    "last_author_home": false,
    "maastro": true,
@@ -3708,24 +3778,6 @@
    "leaders": {}
   },
   {
-   "id": "W7167817818",
-   "doi": "https://doi.org/10.1186/s12913-026-15021-z",
-   "title": "Clinical impact of medication reconciliation on physicians’ treatment policies at outpatient clinics: a cross-sectional study",
-   "publication_date": "2026-07-09",
-   "year": 2026,
-   "type": "article",
-   "journal": "BMC Health Services Research",
-   "cited_by_count": 0,
-   "is_oa": true,
-   "author_count": 7,
-   "first_author": "Veronica J. Hilhorst",
-   "last_author": "Fatma Karapinar‐Çarkit",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W7167837773",
    "doi": "https://doi.org/10.1038/s41698-026-01598-5",
    "title": "Development of a rapid ex vivo tumor platform for drug response prediction in lung cancer",
@@ -3733,7 +3785,7 @@
    "year": 2026,
    "type": "article",
    "journal": "npj Precision Oncology",
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Rianne D.W. Vaes",
@@ -3756,6 +3808,24 @@
    },
    "led_by": "Dirk De Ruysscher",
    "led_by_division": "Clinical Research"
+  },
+  {
+   "id": "W7167817818",
+   "doi": "https://doi.org/10.1186/s12913-026-15021-z",
+   "title": "Clinical impact of medication reconciliation on physicians’ treatment policies at outpatient clinics: a cross-sectional study",
+   "publication_date": "2026-07-09",
+   "year": 2026,
+   "type": "article",
+   "journal": "BMC Health Services Research",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "author_count": 7,
+   "first_author": "Veronica J. Hilhorst",
+   "last_author": "Fatma Karapinar‐Çarkit",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
   },
   {
    "id": "W7167462435",
@@ -4395,7 +4465,7 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -4407,7 +4477,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7164735127",
@@ -4560,7 +4630,7 @@
    "is_oa": true,
    "author_count": 10,
    "first_author": "J Zhang",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -4572,7 +4642,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7214169792",
@@ -4744,7 +4814,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Nature Cancer",
-   "cited_by_count": 10,
+   "cited_by_count": 11,
    "is_oa": true,
    "author_count": 23,
    "first_author": "Solange Peters",
@@ -4855,7 +4925,7 @@
    "is_oa": true,
    "author_count": 13,
    "first_author": "Mark L. Frederiks",
-   "last_author": "C.T. Muijs",
+   "last_author": "Christina T. Muijs",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -5290,7 +5360,7 @@
    "year": 2026,
    "type": "preprint",
    "journal": "arXiv",
-   "cited_by_count": 9,
+   "cited_by_count": 10,
    "is_oa": true,
    "author_count": 84,
    "first_author": "Asbjørn Munk",
@@ -5705,14 +5775,14 @@
    "is_oa": true,
    "author_count": 4,
    "first_author": "Hannah Piehl",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
     "Clinical Data Science"
    ],
    "leaders": {},
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7140295177",
@@ -5743,7 +5813,7 @@
    "cited_by_count": 1,
    "is_oa": true,
    "author_count": 10,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Frank Verhaegen",
    "last_author_home": true,
    "maastro": true,
@@ -5841,7 +5911,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 4,
-   "first_author": "Rianne Fijten",
+   "first_author": "Rianne R.R. Fijten",
    "last_author": "Dennie G.A.J. Hebels",
    "last_author_home": false,
    "maastro": true,
@@ -6084,7 +6154,7 @@
    "is_oa": true,
    "author_count": 10,
    "first_author": "Simone M.B. Mingels",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -6096,7 +6166,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7135024226",
@@ -6110,7 +6180,7 @@
    "is_oa": true,
    "author_count": 13,
    "first_author": "Yomi Okegunna",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -6122,7 +6192,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7135097728",
@@ -6162,7 +6232,7 @@
    "cited_by_count": 4,
    "is_oa": true,
    "author_count": 7,
-   "first_author": "Eduardo Pooch",
+   "first_author": "Eduardo Henrique Pais Pooch",
    "last_author": "Ivo G. Schoots",
    "last_author_home": false,
    "maastro": false,
@@ -6625,7 +6695,7 @@
    "year": 2026,
    "type": "article",
    "journal": "Clinical and Translational Radiation Oncology",
-   "cited_by_count": 1,
+   "cited_by_count": 2,
    "is_oa": true,
    "author_count": 16,
    "first_author": "Giuditta Chiloiro",
@@ -7132,7 +7202,7 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 56,
+   "cited_by_count": 58,
    "is_oa": true,
    "author_count": 33,
    "first_author": "ESGAR Rectal Imaging Guideline Group",
@@ -7157,10 +7227,10 @@
    "year": 2026,
    "type": "article",
    "journal": "European Radiology",
-   "cited_by_count": 12,
+   "cited_by_count": 13,
    "is_oa": true,
    "author_count": 10,
-   "first_author": "Eduardo Pooch",
+   "first_author": "Eduardo Henrique Pais Pooch",
    "last_author": "Ivo G. Schoots",
    "last_author_home": false,
    "maastro": false,
@@ -7185,7 +7255,7 @@
    "cited_by_count": 1,
    "is_oa": true,
    "author_count": 10,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Frank Verhaegen",
    "last_author_home": true,
    "maastro": true,
@@ -7257,8 +7327,8 @@
    "title": "Scripts and mappings to harmonise dementia cohorts into the OMOP Common Data Model",
    "publication_date": "2026-01-20",
    "year": 2026,
-   "type": "software",
-   "journal": null,
+   "type": "other",
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 17,
@@ -7306,14 +7376,14 @@
    "is_oa": true,
    "author_count": 2,
    "first_author": "Dennie G.A.J. Hebels",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
     "Clinical Data Science"
    ],
    "leaders": {},
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W7123926908",
@@ -7636,7 +7706,7 @@
    "cited_by_count": 0,
    "is_oa": true,
    "author_count": 1,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "",
    "last_author_home": true,
    "maastro": true,
@@ -7973,7 +8043,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Advances in Radiation Oncology",
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "is_oa": true,
    "author_count": 12,
    "first_author": "Gloria Vilches‐Freixas",
@@ -8021,7 +8091,7 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -8033,7 +8103,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4417183608",
@@ -8544,11 +8614,11 @@
    "year": 2025,
    "type": "article",
    "journal": "Scientific Reports",
-   "cited_by_count": 5,
+   "cited_by_count": 6,
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -8560,7 +8630,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4416373305",
@@ -8735,7 +8805,7 @@
    "cited_by_count": 8,
    "is_oa": true,
    "author_count": 7,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Frank Verhaegen",
    "last_author_home": true,
    "maastro": true,
@@ -8782,7 +8852,7 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -8794,7 +8864,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4415992228",
@@ -8822,7 +8892,7 @@
    "year": 2025,
    "type": "article",
    "journal": "European Respiratory Journal",
-   "cited_by_count": 65,
+   "cited_by_count": 66,
    "is_oa": true,
    "author_count": 36,
    "first_author": "Alessandro Brunelli",
@@ -9297,7 +9367,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Lung Cancer",
-   "cited_by_count": 19,
+   "cited_by_count": 20,
    "is_oa": true,
    "author_count": 54,
    "first_author": "Mariana Brandão",
@@ -9658,7 +9728,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Annals of Oncology",
-   "cited_by_count": 37,
+   "cited_by_count": 38,
    "is_oa": true,
    "author_count": 28,
    "first_author": "Evert S.M. van Aken",
@@ -9676,24 +9746,6 @@
    }
   },
   {
-   "id": "W4416637383",
-   "doi": "https://doi.org/10.1183/13993003.congress-2025.pa5281",
-   "title": "Myostatin signaling blockade impacts on muscle wasting in a mouse model of glucocorticoid-treated ECOPD",
-   "publication_date": "2025-09-27",
-   "year": 2025,
-   "type": "conference-abstract",
-   "journal": "European Respiratory Journal",
-   "cited_by_count": 0,
-   "is_oa": false,
-   "author_count": 9,
-   "first_author": "Sandra Jessica van Krimpen",
-   "last_author": "Harry R. Gosker",
-   "last_author_home": false,
-   "maastro": true,
-   "divisions": [],
-   "leaders": {}
-  },
-  {
    "id": "W4416638479",
    "doi": "https://doi.org/10.1183/13993003.congress-2025.pa5284",
    "title": "The effects of nandrolone on muscle wasting in a mouse model of glucocorticoid-treated ECOPD",
@@ -9706,6 +9758,24 @@
    "author_count": 9,
    "first_author": "Sandra Jessica van Krimpen",
    "last_author": "Ramon C. J. Langen",
+   "last_author_home": false,
+   "maastro": true,
+   "divisions": [],
+   "leaders": {}
+  },
+  {
+   "id": "W4416637383",
+   "doi": "https://doi.org/10.1183/13993003.congress-2025.pa5281",
+   "title": "Myostatin signaling blockade impacts on muscle wasting in a mouse model of glucocorticoid-treated ECOPD",
+   "publication_date": "2025-09-27",
+   "year": 2025,
+   "type": "conference-abstract",
+   "journal": "European Respiratory Journal",
+   "cited_by_count": 0,
+   "is_oa": false,
+   "author_count": 9,
+   "first_author": "Sandra Jessica van Krimpen",
+   "last_author": "Harry R. Gosker",
    "last_author_home": false,
    "maastro": true,
    "divisions": [],
@@ -10407,7 +10477,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Nature Reviews Disease Primers",
-   "cited_by_count": 33,
+   "cited_by_count": 34,
    "is_oa": true,
    "author_count": 7,
    "first_author": "Lodovica Zullo",
@@ -10684,7 +10754,7 @@
    "year": 2025,
    "type": "review",
    "journal": "BMC Health Services Research",
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "is_oa": true,
    "author_count": 6,
    "first_author": "Rachelle Swart",
@@ -10902,7 +10972,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Extracellular Vesicles and Circulating Nucleic Acids",
-   "cited_by_count": 32,
+   "cited_by_count": 33,
    "is_oa": true,
    "author_count": 5,
    "first_author": "Jinzhe Ju",
@@ -10968,7 +11038,7 @@
    "is_oa": true,
    "author_count": 4,
    "first_author": "A. Hu",
-   "last_author": "Eduardo Pooch",
+   "last_author": "Eduardo Henrique Pais Pooch",
    "last_author_home": true,
    "maastro": false,
    "divisions": [
@@ -11154,7 +11224,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Journal of Personalized Medicine",
-   "cited_by_count": 17,
+   "cited_by_count": 18,
    "is_oa": true,
    "author_count": 9,
    "first_author": "Stephan Ursprung",
@@ -11901,7 +11971,7 @@
    "cited_by_count": 11,
    "is_oa": true,
    "author_count": 7,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Frank Verhaegen",
    "last_author_home": true,
    "maastro": true,
@@ -12066,7 +12136,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Molecular and Cellular Biology",
-   "cited_by_count": 63,
+   "cited_by_count": 64,
    "is_oa": true,
    "author_count": 3,
    "first_author": "Rui Zhang",
@@ -12238,7 +12308,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 40,
+   "cited_by_count": 41,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Evert S.M. van Aken",
@@ -12616,7 +12686,7 @@
    "year": 2025,
    "type": "article",
    "journal": "Radiotherapy and Oncology",
-   "cited_by_count": 81,
+   "cited_by_count": 82,
    "is_oa": true,
    "author_count": 14,
    "first_author": "Dirk De Ruysscher",
@@ -12988,7 +13058,7 @@
    "publication_date": "2025-03-03",
    "year": 2025,
    "type": "article",
-   "journal": "Cancer Epidemiology Biomarkers & Prevention",
+   "journal": "Cancer Epidemiology, Biomarkers & Prevention",
    "cited_by_count": 9,
    "is_oa": true,
    "author_count": 38,
@@ -13633,7 +13703,7 @@
    "year": 2025,
    "type": "review",
    "journal": "Journal of Clinical Oncology",
-   "cited_by_count": 35,
+   "cited_by_count": 36,
    "is_oa": true,
    "author_count": 13,
    "first_author": "Jordi Remón",
@@ -13746,14 +13816,14 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Eva Schmidt",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
     "Clinical Data Science"
    ],
    "leaders": {},
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4406240801",
@@ -14144,7 +14214,7 @@
    "is_oa": true,
    "author_count": 11,
    "first_author": "Yomi Okegunna",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -14156,7 +14226,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4406705129",
@@ -14170,7 +14240,7 @@
    "is_oa": true,
    "author_count": 13,
    "first_author": "M Cloots",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -14182,7 +14252,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4405950794",
@@ -14415,7 +14485,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Lung Cancer",
-   "cited_by_count": 79,
+   "cited_by_count": 80,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Ilias Houda",
@@ -14767,7 +14837,7 @@
    "is_oa": true,
    "author_count": 5,
    "first_author": "Anniek R. van Hienen",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -14780,7 +14850,7 @@
      "maastricht": false
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4404631096",
@@ -15239,7 +15309,7 @@
    "is_oa": true,
    "author_count": 4,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -15251,7 +15321,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4403524255",
@@ -15519,7 +15589,7 @@
    "cited_by_count": 15,
    "is_oa": true,
    "author_count": 9,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Gabriel Paiva Fonseca",
    "last_author_home": true,
    "maastro": true,
@@ -16133,7 +16203,7 @@
    "year": 2024,
    "type": "article",
    "journal": "European Radiology Experimental",
-   "cited_by_count": 30,
+   "cited_by_count": 31,
    "is_oa": true,
    "author_count": 13,
    "first_author": "Zuhir Bodalal",
@@ -16257,7 +16327,7 @@
    "year": 2024,
    "type": "review",
    "journal": "European Journal of Nuclear Medicine and Molecular Imaging",
-   "cited_by_count": 17,
+   "cited_by_count": 18,
    "is_oa": true,
    "author_count": 16,
    "first_author": "Jeroen R. J. Willemse",
@@ -16348,7 +16418,7 @@
    "year": 2024,
    "type": "article",
    "journal": "JCO Global Oncology",
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "is_oa": true,
    "author_count": 34,
    "first_author": "Mathis Ersted Rasmussen",
@@ -16827,7 +16897,7 @@
    "is_oa": false,
    "author_count": 5,
    "first_author": "Anniek R. van Hienen",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -16840,7 +16910,7 @@
      "maastricht": false
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4400221912",
@@ -17075,7 +17145,7 @@
    "year": 2024,
    "type": "article",
    "journal": "New England Journal of Medicine",
-   "cited_by_count": 639,
+   "cited_by_count": 640,
    "is_oa": true,
    "author_count": 24,
    "first_author": "Myriam Chalabi",
@@ -17284,7 +17354,7 @@
    "cited_by_count": 83,
    "is_oa": true,
    "author_count": 7,
-   "first_author": "Didier Lustermans",
+   "first_author": "Didier R.P.R.M. Lustermans",
    "last_author": "Frank Verhaegen",
    "last_author_home": true,
    "maastro": true,
@@ -17484,7 +17554,7 @@
    "cited_by_count": 1,
    "is_oa": false,
    "author_count": 6,
-   "first_author": "Rianne Fijten",
+   "first_author": "Rianne R.R. Fijten",
    "last_author": "Cheryl Roumen",
    "last_author_home": false,
    "maastro": false,
@@ -18242,7 +18312,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Clinical Oncology",
-   "cited_by_count": 25,
+   "cited_by_count": 24,
    "is_oa": true,
    "author_count": 17,
    "first_author": "Matthew Field",
@@ -18581,7 +18651,7 @@
    "year": 2024,
    "type": "article",
    "journal": "The Lancet Oncology",
-   "cited_by_count": 150,
+   "cited_by_count": 152,
    "is_oa": false,
    "author_count": 35,
    "first_author": "Shankar Siva",
@@ -18603,7 +18673,7 @@
    "is_oa": true,
    "author_count": 5,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -18615,7 +18685,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4391996917",
@@ -18747,7 +18817,7 @@
    "is_oa": true,
    "author_count": 12,
    "first_author": "Biche Osong",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -18759,7 +18829,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4391657914",
@@ -18773,7 +18843,7 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -18785,7 +18855,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4391647573",
@@ -18826,7 +18896,7 @@
    "is_oa": true,
    "author_count": 3,
    "first_author": "Girma Gilano",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -18838,7 +18908,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4391258615",
@@ -18891,7 +18961,7 @@
    "year": 2024,
    "type": "article",
    "journal": "ESMO Open",
-   "cited_by_count": 15,
+   "cited_by_count": 16,
    "is_oa": true,
    "author_count": 30,
    "first_author": "Yvonne M.G. Geurts",
@@ -19294,7 +19364,7 @@
    "year": 2024,
    "type": "article",
    "journal": "Computers in Biology and Medicine",
-   "cited_by_count": 31,
+   "cited_by_count": 32,
    "is_oa": true,
    "author_count": 20,
    "first_author": "Zhihe Zhao",
@@ -19381,7 +19451,7 @@
    "year": 2024,
    "type": "conference-abstract",
    "journal": "Family Medicine and Community Health",
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "is_oa": true,
    "author_count": 5,
    "first_author": "Shiv Kumar Jalepalli",
@@ -19487,7 +19557,7 @@
    "is_oa": false,
    "author_count": 7,
    "first_author": "Petros Kalendralis",
-   "last_author": "Rianne Fijten",
+   "last_author": "Rianne R.R. Fijten",
    "last_author_home": true,
    "maastro": true,
    "divisions": [
@@ -19499,7 +19569,7 @@
      "maastricht": true
     }
    },
-   "led_by": "Rianne Fijten"
+   "led_by": "Rianne R.R. Fijten"
   },
   {
    "id": "W4391134849",
