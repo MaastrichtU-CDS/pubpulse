@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:47:57+00:00",
+ "generated": "2026-12-30T13:01:01+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -12,7 +12,7 @@
   "list_name": "the pubpulse weekly list"
  },
  "last_run": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "baseline": false,
   "new_count": 0,
   "new_ids": [],
@@ -1276,8 +1276,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1307,8 +1307,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 20,
     "recent_shared_papers": 16,
@@ -1355,8 +1355,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 17,
     "recent_shared_papers": 2,
@@ -1387,8 +1387,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -1421,8 +1421,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -1454,8 +1454,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -1488,8 +1488,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1516,8 +1516,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -1546,8 +1546,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 1,
@@ -1576,8 +1576,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1604,8 +1604,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1632,8 +1632,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1660,8 +1660,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1688,8 +1688,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1718,8 +1718,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 2,
@@ -1749,8 +1749,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1777,8 +1777,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1805,8 +1805,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1833,8 +1833,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1861,8 +1861,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1889,8 +1889,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -1919,8 +1919,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 9,
     "recent_shared_papers": 3,
@@ -1954,8 +1954,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 0,
@@ -1984,8 +1984,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 5,
@@ -2021,8 +2021,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2049,8 +2049,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2077,8 +2077,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2107,8 +2107,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2138,8 +2138,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2166,8 +2166,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2196,8 +2196,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 8,
     "recent_shared_papers": 4,
@@ -2227,8 +2227,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2255,8 +2255,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2283,8 +2283,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2313,8 +2313,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 2,
     "recent_shared_papers": 0,
@@ -2344,8 +2344,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 4,
@@ -2378,8 +2378,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 3,
@@ -2411,8 +2411,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -2439,8 +2439,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2467,8 +2467,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2495,8 +2495,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2523,8 +2523,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2551,8 +2551,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2579,8 +2579,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2607,8 +2607,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2635,8 +2635,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2663,8 +2663,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2691,8 +2691,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2721,8 +2721,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2754,8 +2754,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2785,8 +2785,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 6,
     "recent_shared_papers": 5,
@@ -2824,8 +2824,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2859,8 +2859,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -2891,8 +2891,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 5,
@@ -2925,8 +2925,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -2955,8 +2955,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 1,
@@ -2985,8 +2985,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3015,8 +3015,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 1,
@@ -3045,8 +3045,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3073,8 +3073,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3101,8 +3101,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3129,8 +3129,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3157,8 +3157,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3188,8 +3188,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 5,
     "recent_shared_papers": 4,
@@ -3218,8 +3218,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3246,8 +3246,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3274,8 +3274,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3302,8 +3302,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3332,8 +3332,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3364,8 +3364,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3392,8 +3392,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3420,8 +3420,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3448,8 +3448,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3478,8 +3478,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 1,
     "recent_shared_papers": 0,
@@ -3508,8 +3508,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3539,8 +3539,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3567,8 +3567,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3595,8 +3595,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3623,8 +3623,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3651,8 +3651,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3679,8 +3679,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3707,8 +3707,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3737,8 +3737,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 11,
     "recent_shared_papers": 9,
@@ -3779,8 +3779,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 3,
@@ -3811,8 +3811,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 0,
     "recent_shared_papers": 0,
@@ -3841,8 +3841,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 4,
     "recent_shared_papers": 0,
@@ -3872,8 +3872,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 3,
     "recent_shared_papers": 2,
@@ -3906,8 +3906,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 21,
     "recent_shared_papers": 15,
@@ -3947,8 +3947,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 4,
@@ -3981,8 +3981,8 @@
    "active": false,
    "former": true,
    "former_collaboration": {
-    "checked_at": "2026-12-29",
-    "window_start": "2024-12-29",
+    "checked_at": "2026-12-30",
+    "window_start": "2024-12-30",
     "recent_months": 24,
     "shared_papers": 7,
     "recent_shared_papers": 3,
@@ -6526,9 +6526,9 @@
    "biblio": {},
    "landing_url": "https://doi.org/10.64898/2026.10.24.761586",
    "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2026.10.24.761586",
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/10/29/2026.10.24.761586.full.pdf",
    "license": "cc-by-nc-nd",
-   "pdf_url": null,
+   "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/10/29/2026.10.24.761586.full.pdf",
    "authors": [
     "Han Wang",
     "Joe Yeong",
@@ -6712,8 +6712,8 @@
    "counted": true,
    "listed_elsewhere": false,
    "first_seen": "2026-10-30",
-   "journal_impact": 9.4,
-   "journal_h_index": 68
+   "journal_impact": 9.8,
+   "journal_h_index": 72
   },
   {
    "id": "W7224308387",
@@ -10300,9 +10300,9 @@
    "biblio": {},
    "landing_url": "https://doi.org/10.1016/j.ijrobp.2026.06.3083",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/b6a1e2d6-ae2b-4987-b411-71075e5d828c",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/323329992/Dekker-2026-Center-specific-Federated-Learning-for-Radiation.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/323329992/Dekker-2026-Center-specific-Federated-Learning-for-Radiation.pdf",
    "authors": [
     "Meng Yan",
     "Zhixiang Wang",
@@ -13598,7 +13598,7 @@
     "Department of Computer Science, University of Copenhagen, Copenhagen, Denmark",
     "Pioneer Centre for AI, Copenhagen, Denmark"
    ],
-   "cited_by_count": 10,
+   "cited_by_count": 12,
    "abstract": "Clinical deployment of automated brain MRI analysis faces a fundamental challenge: clinical data is heterogeneous and noisy, and high-quality labels are prohibitively costly to obtain. Self-supervised learning (SSL) can address this by leveraging the vast amounts of unlabeled data produced in clinical workflows to train robust \\textit{foundation models} that adapt out-of-domain with minimal supervision. However, the development of foundation models for brain MRI has been limited by small pretraining datasets and in-domain benchmarking focused on high-quality, research-grade data. To address this gap, we organized the FOMO25 challenge as a satellite event at MICCAI 2025. FOMO25 provided participants with a large pretraining dataset, FOMO60K, and evaluated models on data sourced directly from clinical workflows in few-shot and out-of-domain settings. Tasks covered infarct classification, meningioma segmentation, and brain age regression, and considered both models trained on FOMO60K (method track) and any data (open track). Nineteen foundation models from sixteen teams were evaluated using a standardized containerized pipeline. Results show that (a) self-supervised pretraining improves generalization on clinical data under domain shift, with the strongest models trained \\textit{out-of-domain} surpassing supervised baselines trained \\textit{in-domain}. (b) No single pretraining objective benefits all tasks: MAE favors segmentation, hybrid reconstruction-contrastive objectives favor classification, and (c) strong performance was achieved by small pretrained models, and improvements from scaling model size and training duration did not yield reliable benefits.",
    "verified": true,
    "counted_members": [
@@ -18118,7 +18118,7 @@
     "Department of General, Visceral and Transplantation Surgery, University Hospital Essen , Essen, 45147, Germany",
     "Department of Surgery, NUTRIM Institute of Nutrition and Translational Research in Metabolism, Maastricht University , Maastricht, 6200 MD, The Netherlands"
    ],
-   "cited_by_count": 0,
+   "cited_by_count": 1,
    "abstract": "Objectives: Deep learning neural network (DLNN)-based tools can automate body composition analysis for cancer cachexia research. We aimed to evaluate a DLNN tool trained on a European population of Chinese cancer patients. Methods: Computed tomography (CT) images at the 3rd lumbar vertebral (L3) level of Chinese gastric cancer patients were retrospectively collected. An externally validated DLNN tool (Mosamatic) was used to segment skeletal muscle, visceral adipose tissue (VAT), and subcutaneous adipose tissue (SAT). Manual segmentation was performed using SliceOmatic software (TomoVision, version 5.0). Geometric similarity between automated and manual segmentation, and the reliability was assessed. Results: The cohort comprised 203 patients with a median body mass index (BMI) of 22.2 kg/m2, and 604 CT images at L3 were collected. The median Dice Similarity Coefficient (IQR) of skeletal muscle, VAT and SAT were 0.973 (0.961-0.980), 0.980 (0.964-0.989), and 0.967 (0.945-0.977), respectively. The median Lin's Concordance Correlation Coefficient for skeletal muscle area (0.983), VAT area (1.000), SAT area (0.998), skeletal muscle radiation attenuation (0.995), VAT radiation attenuation (0.994), and SAT radiation attenuation (0.997) demonstrated excellent reliability. Low BMI (<18.5 kg/m2) and ascites impaired the agreement between the 2 methods. The automated method showed high diagnostic concordance with manual segmentation for sarcopenia (κ = 0.843, P < .001) and myosteatosis (κ = 0.946, P < .001). Conclusions: The Mosamatic tool displays excellent generalizability to analyse body compositions in Chinese gastric cancer patients and can facilitate cachexia research. Advances in knowledge: The Mosamatic tool displayed excellent generalizability without recalibration to analyse body composition on the 3rd lumbar vertebral CT images in Chinese gastric cancer patients.",
    "verified": true,
    "counted_members": [
@@ -19223,7 +19223,7 @@
     "Department of Radiation Oncology, Key Laboratory of Cancer Prevention and Therapy, Tianjin Medical University Cancer Institute & Hospital, National Clinical Research Center for Cancer, Tianjin’s Clinical Research Center for Cancer, Tianjin, 300060, China",
     "Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang 310022, China"
    ],
-   "cited_by_count": 14,
+   "cited_by_count": 15,
    "abstract": "BACKGROUND: Accurate preoperative prediction of pathological complete response (pCR) following neoadjuvant chemoimmunotherapy (nCIT) could help individualize treatment for patients with esophageal squamous cell carcinoma (ESCC). This study aimed to develop and externally validate an interpretable multimodal machine learning framework that integrates CT radiomics and H&E-stained whole-slide images pathomics to predict pCR. METHODS: In this multicenter, retrospective study, 335 patients with ESCC who received nCIT followed by esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (181 patients) and an internal test set (115 patients), while data from the other two centers comprised an external test set (39 patients). We developed unimodal radiomics and pathomics models, and two multimodal fusion models-an intermediate fusion model (MIFM) and a late fusion model (MLFM). Model performance was evaluated using the area under the curve (AUC), accuracy, sensitivity, specificity, and F1 score, with exploratory survival stratification by observed and model-predicted pCR status. Interpretability was treated as a design constraint and operationalized at both the feature and model levels. RESULTS: The MIFM outperformed unimodal models and the MLFM across all cohorts, achieving AUC/accuracy/sensitivity/specificity/F1 score of 0.97/0.93/0.84/0.96/0.86 (training set), 0.78/0.87/0.62/0.93/0.63 (internal test set), and 0.76/0.77/0.54/0.88/0.61 (external test set). Both observed and predicted pCR status showed exploratory prognostic stratification for overall survival. Feature definitions were mathematically or morphologically explicit, and case-level/cohort-level explanations together with decision-pathway views provided insights into model reasoning. We additionally provide a user-friendly Graphical User Interface to facilitate clinical practice. CONCLUSIONS: We developed and externally validated an interpretable radiopathomics fusion framework that predicts pCR after nCIT in ESCC using standard-of-care data. This model holds promise as an effective tool for guiding individualized decisions between surveillance and timely surgery.",
    "verified": true,
    "counted_members": [
@@ -19697,9 +19697,9 @@
    },
    "landing_url": "https://doi.org/10.1016/j.compmedimag.2025.102663",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/7e81f580-c7d6-49d5-8816-1b6b046d1a3f",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/291727191/Wee-2026-PET-CT-based-deep-learning-model-predicts.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/291727191/Wee-2026-PET-CT-based-deep-learning-model-predicts.pdf",
    "authors": [
     "Yu Lu",
     "Shenlun Chen",
@@ -20337,9 +20337,9 @@
    },
    "landing_url": "https://doi.org/10.1007/s00330-025-12094-y",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/71cbfdf1-905e-46dc-b157-8092b779eb35",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/286952803/Wee-2025-Malignant-pleural-mesothelioma-classification.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/286952803/Wee-2025-Malignant-pleural-mesothelioma-classification.pdf",
    "authors": [
     "Mengtao Zhou",
     "Ming‐Hua Li",
@@ -21549,9 +21549,9 @@
    },
    "landing_url": "https://doi.org/10.1201/9781003527749-13",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/5c4cdd11-832d-4617-835b-35d173d6c02e",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/301483631/Dekker-2025-Global-Collaboration-on-Data-Sharing..pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/301483631/Dekker-2025-Global-Collaboration-on-Data-Sharing..pdf",
    "authors": [
     "M. Fernando",
     "K. Ruwani",
@@ -21573,7 +21573,10 @@
      "openalex_id": "A5013513157",
      "orcid": "0000-0002-0422-7996",
      "match": "openalex",
-     "affiliations": []
+     "affiliations": [
+      "Maastro Clinic",
+      "MAASTRO Clinic , Maastricht , The Netherlands"
+     ]
     }
    },
    "author_positions": [
@@ -21589,15 +21592,18 @@
     "andre-dekker"
    ],
    "member_affiliations": {
-    "andre-dekker": []
+    "andre-dekker": [
+     "Maastro Clinic",
+     "MAASTRO Clinic , Maastricht , The Netherlands"
+    ]
    },
    "affiliation_status": {
-    "andre-dekker": "unknown"
+    "andre-dekker": "verified"
    },
    "senior_affiliations": [],
    "cited_by_count": 0,
    "abstract": "Data sharing is a key component of medical physics clinical practice and scientific research. In this chapter, we discuss the various types of data typically used in medical physics applications, including clinical, imaging, molecular markers, and treatment data. We also delve into the challenges and requirements of data sharing, highlighting the ethical, political, legal, and technical obstacles. We present the main approaches for facilitating data sharing, such as centralized databases and federated learning, highlighting their pros and cons. We provide examples of successful international data-sharing initiatives in the field. We conclude with a summary and recommendations for effective data sharing in medical physics.",
-   "verified": false,
+   "verified": true,
    "counted_members": [
     "andre-dekker"
    ],
@@ -21605,10 +21611,7 @@
    "listed_elsewhere": false,
    "first_seen": "2026-10-21",
    "journal_impact": null,
-   "journal_h_index": null,
-   "identity_unconfirmed": [
-    "andre-dekker"
-   ]
+   "journal_h_index": null
   },
   {
    "id": "W4414063075",
@@ -22122,7 +22125,7 @@
     "Data Science Institute (DSI), Hasselt University, Hasselt, Belgium",
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
    ],
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "abstract": "BACKGROUND: Organ preservation in patients with locally advanced rectal cancer has attracted interest due to improved quality of life and functional outcomes compared with total mesorectal excision. Hence, patients who achieve clinical complete response (cCR) after (chemo)radiotherapy are offered a watch-and-wait strategy. Those who are likely to fall short of the strict criteria of cCR and only achieve near complete response (NCR) might benefit from radiation boosting to avoid surgery. PURPOSE: To develop a prediction model that estimates the probability of NCR trained on data from different clinics. METHODS: We used data from two clinics (Maastro and Gemelli) on 1305 patients. We set up and used a federated learning infrastructure to leverage patient data from the clinics without transferring it. We used Bayesian networks for their capacity to combine expert knowledge with data and their ability to handle missing data. In this article, we propose a novel federated learning algorithm for Bayesian networks. In addition, we explore different approaches to handle missing data and train the models, combining expert elicited structures and those learnt from data. The discriminative performance of the models is reported using the area under the ROC curve (AUC). RESULTS: The model trained on data from both clinics and a structure learnt from data performed well (AUC 0.77). When using a structure elicited from an expert, the performance of the model decreased (AUC 0.68). Fine-tuning the expert structure with data led to a middle ground performance (AUC 0.72). Models trained on data from a single clinic failed to generalize when tested on data from the other clinic (AUCs 0.50 and 0.59). CONCLUSIONS: The model trained with federated learning showed good discriminative performance, which indicates that it could be useful to identify which patients with rectal cancer would benefit the most from a radiotherapy boost. This study shows that federated learning has the potential to lead to better models by allowing access to more data.",
    "verified": true,
    "counted_members": [
@@ -22500,7 +22503,7 @@
     "Erasmus MC",
     "Biomedical Imaging Group Rotterdam, Department of Radiology & Nuclear Medicine, Erasmus MC - University Medical Center Rotterdam, Rotterdam, The Netherlands"
    ],
-   "cited_by_count": 6,
+   "cited_by_count": 7,
    "abstract": "While biological age scores have been shown to characterize aging by estimating chronological age based on physiological biomarkers, interactions between different age scores are largely unknown. To study this, large-scale multi-modal data are crucial. However, such data are scarce as population-based cohorts are generally restricted in sharing their data. Here, we employ federated learning to study the relationship between the two types of biological age scores: BrainAge based on brain MRI and MetaboAge based on metabolites. Using three large population-based cohorts, we trained a federated deep learning model to estimate BrainAge and compared its performance to models trained in a single cohort. The federated BrainAge model yielded significantly lower error for age prediction across the cohorts than locally trained models. Harmonizing the age interval between cohorts further improved BrainAge accuracy. Subsequently, we compared BrainAge and MetaboAge by performing association analysis and survival analysis for dementia and mortality prediction to further characterize both scores. The association analysis showed a weak association between BrainAge and MetaboAge, while the survival analysis indicated complementary predictive values for the mortality risk of the two scores. Federated learning has been shown to be a valuable technique for enabling the use of research cohorts that are restricted in data sharing. We conclude that BrainAge and MetaboAge act synergetically for the prediction of time to all-cause mortality, and both aging scores capture different aspects of the aging process. Supplementary Information: The online version contains supplementary material available at 10.1007/s41666-025-00208-6.",
    "verified": true,
    "counted_members": [
@@ -23615,9 +23618,9 @@
    },
    "landing_url": "https://doi.org/10.1016/j.ijrobp.2025.05.088",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/f7738a0c-297e-4ed6-bbc7-b789ab6106dc",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/270537272/Dekker-2025-Pragmatic-Patient-Choice-Driven-Radical.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/270537272/Dekker-2025-Pragmatic-Patient-Choice-Driven-Radical.pdf",
    "authors": [
     "Balu Krishna Sasidharan",
     "Sharief K Sidhique",
@@ -23965,7 +23968,7 @@
     "Southern Medical University",
     "Department of Radiology, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou, China; Guangdong Provincial Key Laboratory of Artificial Intelligence in Medical Image Analysis and Application, Guangzhou, China. Electronic address: liuzaiyi@gdph.org.cn"
    ],
-   "cited_by_count": 52,
+   "cited_by_count": 53,
    "abstract": "BACKGROUND: Current risk stratification for stage II colorectal cancer (CRC) has limited accuracy in identifying patients who would benefit from adjuvant chemotherapy, leading to potential overtreatment or undertreatment. We aimed to develop a more precise risk stratification system by integrating artificial intelligence-based imaging analysis with pathological markers. PATIENTS AND METHODS: We analyzed 2992 stage II CRC patients from 12 centers. A deep learning classifier (Swin Transformer Assisted Risk-stratification for CRC, STAR-CRC) was developed using multi-planar computed tomography (CT) images from 1587 patients (training : internal validation = 7 : 3) and validated in 1405 patients from eight independent centers, which stratified patients into low-, uncertain-, and high-risk groups. To further refine the uncertain-risk group, a composite score based on pathological markers (pT4 stage, number of lymph nodes sampled, perineural invasion, and lymphovascular invasion) was applied, forming the Intelligent Risk Integration System for stage II Colorectal Cancer (IRIS-CRC). IRIS-CRC was compared against the guideline-based risk stratification system (GRSS-CRC) for prediction performance and validated in the validation dataset. RESULTS: IRIS-CRC stratified patients into four prognostic groups with distinct 3-year disease-free survival rates (≥95%, 95%-75%, 75%-55%, ≤55%). Upon external validation, compared with GRSS-CRC, IRIS-CRC downstaged 27.1% of high-risk patients into the favorable group, and upstaged 6.5% of low-risk patients into the very poor prognosis group who might require more aggressive treatment. In the GRSS-CRC intermediate-risk group of the external validation dataset, IRIS-CRC reclassified 40.1% as favorable prognosis and 7.0% as very poor prognosis. IRIS-CRC's performance maintained generalizability in both chemotherapy and non-chemotherapy cohorts. CONCLUSIONS: IRIS-CRC offers a more precise and personalized risk assessment than current guideline-based risk factors, potentially sparing low-risk patients from unnecessary adjuvant chemotherapy while identifying high-risk individuals for more aggressive treatment. This novel approach holds promise for improving clinical decision-making and outcomes in stage II CRC.",
    "verified": true,
    "counted_members": [
@@ -27574,7 +27577,7 @@
     "Zhejiang Key Laboratory of Prevention Diagnosis and Therapy for Gastrointestinal Cancer, Hangzhou, Zhejiang, China",
     "Zhejiang Cancer Hospital,Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, China jiyl@zjcc.org.cn jiangyh@zjcc.org.cn"
    ],
-   "cited_by_count": 86,
+   "cited_by_count": 87,
    "abstract": "BACKGROUND: Accurate prediction of pathologic complete response (pCR) following neoadjuvant immunotherapy combined with chemotherapy (nICT) is crucial for tailoring patient care in esophageal squamous cell carcinoma (ESCC). This study aimed to develop and validate a deep learning model using a novel voxel-level radiomics approach to predict pCR based on preoperative CT images. METHODS: In this multicenter, retrospective study, 741 patients with ESCC who underwent nICT followed by radical esophagectomy were enrolled from three institutions. Patients from one center were divided into a training set (469 patients) and an internal validation set (118 patients) while the data from the other two centers was used as external validation sets (120 and 34 patients, respectively). The deep learning model, Vision-Mamba, integrated voxel-level radiomics feature maps and CT images for pCR prediction. Additionally, other commonly used deep learning models, including 3D-ResNet and Vision Transformer, as well as traditional radiomics methods, were developed for comparison. Model performance was evaluated using accuracy, area under the curve (AUC), sensitivity, specificity, and prognostic stratification capabilities. The SHapley Additive exPlanations analysis was employed to interpret the model's predictions. RESULTS: The Vision-Mamba model demonstrated robust predictive performance in the training set (accuracy: 0.89, AUC: 0.91, sensitivity: 0.82, specificity: 0.92) and validation sets (accuracy: 0.83-0.91, AUC: 0.83-0.92, sensitivity: 0.73-0.94, specificity: 0.84-1.0). The model outperformed other deep learning models and traditional radiomics methods. The model's ability to stratify patients into high and low-risk groups was validated, showing superior prognostic stratification compared with traditional methods. SHAP provided quantitative and visual model interpretation. CONCLUSIONS: We present a voxel-level radiomics-based deep learning model to predict pCR to neoadjuvant immunotherapy combined with chemotherapy based on pretreatment diagnostic CT images with high accuracy and robustness. This model could provide a promising tool for individualized management of patients with ESCC.",
    "verified": true,
    "counted_members": [
@@ -27958,7 +27961,7 @@
     "Erasmus MC Cancer Institute",
     "Department of Medical Oncology, Netherlands Cancer Institute, Antoni van Leeuwenhoek, Amsterdam, The Netherlands; Department of Medical Oncology, Erasmus MC Cancer Institute, Erasmus University Medical Center, Rotterdam, The Netherlands. Electronic address: o.husson@nki.nl"
    ],
-   "cited_by_count": 8,
+   "cited_by_count": 9,
    "abstract": "Patient involvement and engagement (PI&E) in health care and research has gained prominence, shifting towards person-centred approaches and shared decision making. Patients actively participating in health care design and research lead to better quality and efficiency of care. However, implementing meaningful PI&E is challenging and requires adequate resources and evaluation frameworks so that it does not result in tokenism. This is particularly important when considering niche areas like adolescents and young adults (AYAs) with cancer. As AYAs' unique needs continue to gain recognition, it is becoming increasingly important to incorporate their expertise and diverse perspectives in navigating care. Large-scale European consortia that focus specifically on AYAs offer opportunities to establish successful partnerships with AYAs in the design and creation of the next generation of equitable, diverse, and inclusive cancer care. Concrete actions for meaningful AYA PI&E are discussed.",
    "verified": true,
    "counted_members": [
@@ -28347,7 +28350,7 @@
     "Department of Neurology, Alzheimer Centre Amsterdam, Amsterdam Neuroscience, Amsterdam UMC location VUmc, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands",
     "Department of Psychiatry and Neuropsychology, School for Mental Health and Neuroscience, Alzheimer Centrum Limburg, Maastricht University, P.O. Box 616, Maastricht, 6200 MD, The Netherlands"
    ],
-   "cited_by_count": 3,
+   "cited_by_count": 4,
    "abstract": "BACKGROUND: Aggregation of cohort data increases precision for studying neurodegenerative disease pathways, but efforts to combine data and expertise are often hampered by infrastructural, ethical and legal considerations. We aimed to unite various cohort studies in the Netherlands to enhance research infrastructure and facilitate research on dementia etiology and its public health implications. METHODS: The Netherlands Consortium of Dementia Cohorts (NCDC) includes participants with initially no established cognitive impairment from 9 Dutch cohorts: the Amsterdam Dementia Cohort (ADC), Doetinchem Cohort Study (DCS), European Medical Information Framework for Alzheimer's Disease (EMIF-AD), Longitudinal Aging Study Amsterdam (LASA), the Leiden Longevity Study (LLS), The Maastricht Study, the Memolife substudy of the Lifelines cohort, Rotterdam Study and Second Manifestations of ARTerial disease-Magnetic Resonance (SMART-MR) study. The objectives of NCDC are to improve data infrastructure and access to cohorts related to aging and dementia, investigate the role of Alzheimer's disease and vascular pathology in the development of dementia and estimate the public health impact of established dementia risk factors by assessing their relative contribution to the population burden of dementia. RESULTS: We increased the findability, accessibility, interoperability and reusability (FAIR) status of the cohorts through harmonization of data across cohorts, implementation of medical imaging repositories for scan management, implementation of the Personal Health Train infrastructure and provision of meta-data in existing cohort catalogues. We established the ethical and legal frameworks required for federated and pooled analyses and performed the first remote federated data analyses using the Personal Health Train infrastructure. To determine biomarkers of Alzheimer's disease, endothelial dysfunction and inflammation, 2554 plasma samples were analyzed centrally. Federated, pooled, and coordinated meta-analyses have led to multiple publications in the context of NCDC. CONCLUSION: The combination of population-based and clinical cohorts, the coordinated assessment of plasma markers in previously collected samples and implementation and use of the Personal Health Train infrastructure for federated analysis are both feasible and promising for future collaborative efforts.",
    "verified": true,
    "counted_members": [
@@ -29961,7 +29964,7 @@
     "jiaxu-zhang": {
      "openalex_id": "A5076548714",
      "orcid": null,
-     "match": "name",
+     "match": "openalex",
      "affiliations": [
       "Maastricht University Medical Centre",
       "Maastro Clinic",
@@ -29971,7 +29974,7 @@
     "andre-dekker": {
      "openalex_id": "A5138691755",
      "orcid": null,
-     "match": "name",
+     "match": "openalex",
      "affiliations": [
       "Maastricht University Medical Centre",
       "Maastro Clinic",
@@ -30301,7 +30304,7 @@
     "Quantitative Imaging Research and Artificial Intelligence Lab, Department of Radiation Oncology, Unit II, Christian Medical College , Vellore, Tamil Nadu, 632004, India",
     "Unit II, Christian Medical College Quantitative Imaging Research and Artificial Intelligence Lab, Department of Radiation Oncology, , Vellore, Tamil Nadu,"
    ],
-   "cited_by_count": 7,
+   "cited_by_count": 8,
    "abstract": "Head and neck squamous cell carcinoma (HNSCC) presents a complex clinical challenge due to its heterogeneous nature and diverse treatment responses. This review critically appraises the performance of handcrafted radiomics (HC) and deep learning (DL) models in prognosticating outcomes in HNSCC patients treated with (chemo)-radiotherapy. The focus was on methodological rigor, performance metrics, and long-term outcome reporting. A comprehensive literature search was conducted up to May 2023, identifying 23 eligible studies that met the inclusion criteria. We analyzed methodological variability and predictive performance metrics of both models for outcomes including overall survival, loco-regional recurrence, and distant metastasi. Our findings concluded that DL models exhibited slightly superior performance metrics compared to HC models, particularly in outcome prediction. However, the highest methodological quality was noted predominantly in HC studies. Substantial variability in methodology, outcome definitions, and performance metrics was observed, highlighting the need for standardization. While DL models show potential for improved prognostic performance, the methodological robustness in HC studies underscores their reliability. This emphasizes the necessity for methodological improvements, including pre-registration of protocols and clinical utility assessments, to enhance the reliability and applicability of radiomics-based prognostic models in clinical practice.",
    "verified": true,
    "counted_members": [
@@ -30565,7 +30568,7 @@
     "Tilburg University",
     "Tilburg School of Economics and Management, Tilburg University, Tilburg, the Netherlands"
    ],
-   "cited_by_count": 21,
+   "cited_by_count": 22,
    "abstract": "PURPOSE: Artificial intelligence (AI) applications in radiotherapy (RT) are expected to save time and improve quality, but implementation remains limited. Therefore, we used implementation science to develop a format for designing an implementation strategy for AI. This study aimed to (1) apply this format to develop an AI implementation strategy for our center; (2) identify insights gained to enhance AI implementation using this format; and (3) assess the feasibility and acceptability of this format to design a center-specific implementation strategy for departments aiming to implement AI. METHODS: We created an AI-implementation strategy for our own center using implementation science methods. This included a stakeholder analysis, literature review, and interviews to identify facilitators and barriers, and designed strategies to overcome the barriers. These methods were subsequently used in a workshop with teams from seven Dutch RT centers to develop their own AI-implementation plans. The applicability, appropriateness, and feasibility were evaluated by the workshop participants, and relevant insights for AI implementation were summarized. RESULTS: The stakeholder analysis identified internal (physicians, physicists, RT technicians, information technology, and education) and external (patients and representatives) stakeholders. Barriers and facilitators included concerns about opacity, privacy, data quality, legal aspects, knowledge, trust, stakeholder involvement, ethics, and multidisciplinary collaboration, all integrated into our implementation strategy. The workshop evaluation showed high acceptability (18 participants [90%]), appropriateness (17 participants [85%]), and feasibility (15 participants [75%]) of the implementation strategy. Sixteen participants fully agreed with the format. CONCLUSION: Our study highlights the need for a collaborative approach to implement AI in RT. We designed a strategy to overcome organizational challenges, improve AI integration, and enhance patient care. Workshop feedback indicates the proposed methods are useful for multiple RT centers. Insights gained by applying the methods highlight the importance of multidisciplinary collaboration in the development and implementation of AI.",
    "verified": true,
    "counted_members": [
@@ -31690,7 +31693,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 15,
+   "cited_by_count": 16,
    "abstract": "INTRODUCTION: Mobile health (mHealth) interventions have shown potential to improve maternal and child health outcomes in Africa, but their effectiveness depends on specific interventions, context, and implementation quality. Challenges such as limited infrastructure, low digital literacy, and sustainability need to be addressed. Further evaluation studies are essential to summarize the impact of mHealth interventions. Thus, this synthesis focuses on qualitative evidence of the impact of mHealth on maternal and child health in Africa to summarize such evidence to help policy decisions. METHODS: A qualitative systematic review guided by the concepts of Intervention, Context, Mechanism, and Outcome (ICAMO) was employed in this study. The GRADE CERQual assessment and methodological constraints tools were utilized in the review to ascertain the level of confidence in the evidence and to examine the methodological limitations. The JBI checklist for qualitative research appraisal was also consulted during the review. RESULTS: The current review contains 32 eligible studies from databases such as CINAHL, EMBASE, MEDLINE, Scopus, Web of Science, HINARI, and Cochrane Library. The review demonstrated substantial improvements in the HCP-woman relationship, communication system, maternal and child healthcare uptake, health-seeking behavior, and HCP skills. Economic capacities, maternal education, and the low quality of existing services challenged participants. CONCLUSION: mHealth significantly improves maternal and child health outcomes in Africa. This review showed it can improve healthcare access, empower women, and contribute to the region's goal of universal health coverage. However, the challenges such as low partner support, high costs for services, and poor quality of current care as narrated by women need commitment from health authorities in the continent. The evidence from this review suggests that mHealth can be implemented to improve maternal and child health in Africa. TRIAL REGISTRATION: PROSPERO: CRD42023461425.",
    "verified": true,
    "counted_members": [
@@ -32856,7 +32859,7 @@
     "leonard-wee": "verified"
    },
    "senior_affiliations": [],
-   "cited_by_count": 41,
+   "cited_by_count": 42,
    "abstract": "OBJECTIVES: Body composition assessment using CT images at the L3-level is increasingly applied in cancer research and has been shown to be strongly associated with long-term survival. Robust high-throughput automated segmentation is key to assess large patient cohorts and to support implementation of body composition analysis into routine clinical practice. We trained and externally validated a deep learning neural network (DLNN) to automatically segment L3-CT images. METHODS: Expert-drawn segmentations of visceral and subcutaneous adipose tissue (VAT/SAT) and skeletal muscle (SM) of L3-CT-images of 3187 patients undergoing abdominal surgery were used to train a DLNN. The external validation cohort was comprised of 2535 patients with abdominal cancer. DLNN performance was evaluated with (geometric) dice similarity (DS) and Lin's concordance correlation coefficient. RESULTS: There was a strong concordance between automatic and manual segmentations with median DS for SM, VAT, and SAT of 0.97 (IQR: 0.95-0.98), 0.98 (IQR: 0.95-0.98), and 0.95 (IQR: 0.92-0.97), respectively. Concordance correlations were excellent: SM 0.964 (0.959-0.968), VAT 0.998 (0.998-0.998), and SAT 0.992 (0.991-0.993). Bland-Altman metrics indicated only small and clinically insignificant systematic offsets; SM radiodensity: 0.23 Hounsfield units (0.5%), SM: 1.26 cm2.m-2 (2.8%), VAT: -1.02 cm2.m-2 (1.7%), and SAT: 3.24 cm2.m-2 (4.6%). CONCLUSION: A robustly-performing and independently externally validated DLNN for automated body composition analysis was developed. ADVANCES IN KNOWLEDGE: This DLNN was successfully trained and externally validated on several large patient cohorts. The trained algorithm could facilitate large-scale population studies and implementation of body composition analysis into clinical practice.",
    "verified": true,
    "counted_members": [
@@ -33039,9 +33042,9 @@
    },
    "landing_url": "https://doi.org/10.1177/02841851241268463",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/816d7ba2-218d-4dad-9570-9dec70282b24",
+   "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/219699990/Dekker-2024-Predicting-axillary-lymph-node-metastasis.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/219699990/Dekker-2024-Predicting-axillary-lymph-node-metastasis.pdf",
    "authors": [
     "Pengfei Sun",
     "Ruifang Guo",
@@ -33518,7 +33521,7 @@
     "Department of Radiation Oncology (Maastro), GROW Research Institute for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
    "cited_by_count": 2,
-   "abstract": "Objective. The aim of this work was to develop a novel artificial intelligence-assistedin vivodosimetry method using time-resolved (TR) dose verification data to improve quality of external beam radiotherapy. Approach. Although threshold classification methods are commonly used in error classification, they may lead to missing errors due to the loss of information resulting from the compression of multi-dimensional electronic portal imaging device (EPID) data into one or a few numbers. Recent research has investigated the classification of errors on time-integrated (TI)in vivoEPID images, with convolutional neural networks showing promise. However, it has been observed previously that TI approaches may cancel out the error presence onγ-maps during dynamic treatments. To address this limitation, simulated TRγ-maps for each volumetric modulated arc radiotherapy angle were used to detect treatment errors caused by complex patient geometries and beam arrangements. Typically, such images can be interpreted as a set of segments where only set class labels are provided. Inspired by recent weakly supervised approaches on histopathology images, we implemented a transformer based multiple instance learning approach and utilized transfer learning from TI to TRγ-maps. Main results. The proposed algorithm performed well on classification of error type and error magnitude. The accuracy in the test set was up to 0.94 and 0.81 for 11 (error type) and 22 (error magnitude) classes of treatment errors, respectively. Significance. TR dose distributions can enhance treatment delivery decision-making, however manual data analysis is nearly impossible due to the complexity and quantity of this data. Our proposed model efficiently handles data complexity, substantially improving treatment error classification compared to models that leverage TI data.",
+   "abstract": "Objective. The aim of this work was to develop a novel artificial intelligence-assisted in vivo dosimetry method using time-resolved (TR) dose verification data to improve quality of external beam radiotherapy. Approach. Although threshold classification methods are commonly used in error classification, they may lead to missing errors due to the loss of information resulting from the compression of multi-dimensional electronic portal imaging device (EPID) data into one or a few numbers. Recent research has investigated the classification of errors on time-integrated (TI)in vivo EPID images, with convolutional neural networks showing promise. However, it has been observed previously that TI approaches may cancel out the error presence onγ-maps during dynamic treatments. To address this limitation, simulated TRγ-maps for each volumetric modulated arc radiotherapy angle were used to detect treatment errors caused by complex patient geometries and beam arrangements. Typically, such images can be interpreted as a set of segments where only set class labels are provided. Inspired by recent weakly supervised approaches on histopathology images, we implemented a transformer based multiple instance learning approach and utilized transfer learning from TI to TRγ-maps. Main results. The proposed algorithm performed well on classification of error type and error magnitude. The accuracy in the test set was up to 0.94 and 0.81 for 11 (error type) and 22 (error magnitude) classes of treatment errors, respectively. Significance. TR dose distributions can enhance treatment delivery decision-making, however manual data analysis is nearly impossible due to the complexity and quantity of this data. Our proposed model efficiently handles data complexity, substantially improving treatment error classification compared to models that leverage TI data.",
    "verified": true,
    "counted_members": [
     "cecile-wolfs"
@@ -34348,7 +34351,7 @@
     "Maastricht University Medical Centre",
     "Department of Respiratory Medicine, NUTRIM – Institute of Nutrition and Translational Research in Metabolism Maastricht University Medical Center  Maastricht The Netherlands"
    ],
-   "cited_by_count": 8,
+   "cited_by_count": 9,
    "abstract": "BACKGROUND: Cachexia, a syndrome with high prevalence in non-small cell lung cancer patients, impairs quality of life and reduces tolerance and responsiveness to cancer therapy resulting in decreased survival. Optimal nutritional care is pivotal in the treatment of cachexia and a recommended cornerstone of multimodal therapy. Here, we investigated the therapeutic effect of an intervention diet consisting of a specific combination of high protein, leucine, fish oil, vitamin D, galacto-oligosaccharides, and fructo-oligosaccharides on the development and progression of cachexia in an orthotopic lung cancer mouse model. METHODS: Eleven-week-old male 129S2/Sv mice were orthotopically implanted with 344P lung epithelial tumour cells or vehicle (control). Seven days post-implantation tumour-bearing (TB) mice were allocated to either intervention- or isocaloric control diet. Cachexia was defined as 5 days of consecutive body weight loss, after which mice were euthanized for tissue analyses. RESULTS: TB mice developed cachexia accompanied by significant loss of skeletal muscle mass and epididymal fat mass compared with sham operated mice. The cachectic endpoint was significantly delayed (46.0 ± 15.2 vs. 34.7 ± 11.4 days), and the amount (-1.57 ± 0.62 vs. -2.13 ± 0.57 g) and progression (-0.26 ± 0.14 vs. -0.39 ± 0.11 g/day) of body weight loss were significantly reduced by the intervention compared with control diet. Moreover, systemic inflammation (pentraxin-2 plasma levels) and alterations in molecular markers for proteolysis and protein synthesis, indicative of muscle atrophy signalling in TB-mice, were suppressed in skeletal muscle by the intervention diet. CONCLUSIONS: Together, these data demonstrate the potential of this multinutrient intervention, targeting multiple components of cachexia, as integral part of lung cancer management.",
    "verified": true,
    "counted_members": [
@@ -34846,7 +34849,7 @@
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, Netherlands",
     "Department of Radiation Oncology (Maastro), GROW School for Oncology and Reproduction, Maastricht University Medical Centre+, Maastricht, the Netherlands"
    ],
-   "cited_by_count": 40,
+   "cited_by_count": 41,
    "abstract": "BACKGROUND: Establishing collaborations between cohort studies has been fundamental for progress in health research. However, such collaborations are hampered by heterogeneous data representations across cohorts and legal constraints to data sharing. The first arises from a lack of consensus in standards of data collection and representation across cohort studies and is usually tackled by applying data harmonization processes. The second is increasingly important due to raised awareness for privacy protection and stricter regulations, such as the GDPR. Federated learning has emerged as a privacy-preserving alternative to transferring data between institutions through analyzing data in a decentralized manner. METHODS: In this study, we set up a federated learning infrastructure for a consortium of nine Dutch cohorts with appropriate data available to the etiology of dementia, including an extract, transform, and load (ETL) pipeline for data harmonization. Additionally, we assessed the challenges of transforming and standardizing cohort data using the Observational Medical Outcomes Partnership (OMOP) common data model (CDM) and evaluated our tool in one of the cohorts employing federated algorithms. RESULTS: We successfully applied our ETL tool and observed a complete coverage of the cohorts' data by the OMOP CDM. The OMOP CDM facilitated the data representation and standardization, but we identified limitations for cohort-specific data fields and in the scope of the vocabularies available. Specific challenges arise in a multi-cohort federated collaboration due to technical constraints in local environments, data heterogeneity, and lack of direct access to the data. CONCLUSION: In this article, we describe the solutions to these challenges and limitations encountered in our study. Our study shows the potential of federated learning as a privacy-preserving solution for multi-cohort studies that enhance reproducibility and reuse of both data and analyses.",
    "verified": true,
    "counted_members": [
@@ -37028,9 +37031,9 @@
    },
    "landing_url": "https://doi.org/10.1016/j.radonc.2024.110293",
    "is_oa": true,
-   "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/b3510cce-444b-45a8-acda-0740dfea045b",
+   "oa_url": "https://pure.au.dk/ws/files/463140453/Grau_RO2024.pdf",
    "license": "other-oa",
-   "pdf_url": null,
+   "pdf_url": "https://pure.au.dk/ws/files/463140453/Grau_RO2024.pdf",
    "authors": [
     "Cai Grau",
     "Alexandru Daşu",
@@ -38553,7 +38556,7 @@
     "Maastricht University",
     "Maastricht University, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 46,
+   "cited_by_count": 47,
    "abstract": "Synthetic data promises to be a viable alternative when data collection and data sharing may not be feasible or cost effective, but it raises distinct ethical issue that merit serious consideration. [Image: see text]",
    "verified": false,
    "counted_members": [
@@ -39159,7 +39162,7 @@
     "Maastro Clinic",
     "Department of Radiation Oncology [Maastro], GROW School for Oncology and Developmental Biology, Maastricht University Medical Centre+, Maastricht, The Netherlands"
    ],
-   "cited_by_count": 16,
+   "cited_by_count": 17,
    "abstract": "INTRODUCTION: Maternal and child mortality remained higher in developing regions such as Southern Ethiopia due to poor maternal and child health. Technologies such as mobile applications in health may be an opportunity to reduce maternal and child mortality because they can improve access to information. Therefore, the main aim of this study was to explore the role of mHealth in improving maternal and child health in Southern Ethiopia. METHODS: This study employed a qualitative study design to explore the role of mHealth in improving maternal and child health among health professionals in Southern Ethiopia from December 2022 to March 2023. We conducted nine in-depth interviews, six key informants' in-depth interviews, and four focused group discussions among health professionals. This is followed by thematic analyses to synthesize the collected evidence. RESULTS: The results are based on 226 quotations, 5 major themes, and 24 subthemes. The study participants discussed the possible acceptance of mHealth in terms of its fitness in the existing health system, its support to health professionals, and its importance in improving maternal and child health. The participants ascertained the importance of awareness creation before the implementation of mHealth among women, families, communities, and providers. They reported the importance of mHealth for mothers and health professionals and the effectiveness of mHealth services. The participants stated that the main challenges related to acceptance, awareness, negligence, readiness, and workload. However, they also suggested strategic solutions such as using family support, provider support, mothers' forums, and community forums. CONCLUSION: The evidence generated during this analysis is important information for program implementations and can inform policy-making. The planned intervention needs to introduce mHealth in Southern Ethiopia. Planners, decision-makers, and researchers can use it in mobile technology-related interventions. For challenges identified, we recommend solution-identified-based interventions and quality studies.",
    "verified": true,
    "counted_members": [
@@ -39775,7 +39778,7 @@
     "Apollo Hospitals, Hyderabad, Telangana, India drsujoy_k@apollohospitals.com",
     "Apollo Hospitals, Hyderabad, Telangana, India"
    ],
-   "cited_by_count": 23,
+   "cited_by_count": 24,
    "abstract": "OBJECTIVE: Cardiovascular diseases (CVD) are one of the most prevalent diseases in India amounting for nearly 30% of total deaths. A dearth of research on CVD risk scores in Indian population, limited performance of conventional risk scores and inability to reproduce the initial accuracies in randomised clinical trials has led to this study on large-scale patient data. The objective is to develop an Artificial Intelligence-based Risk Score (AICVD) to predict CVD event (eg, acute myocardial infarction/acute coronary syndrome) in the next 10 years and compare the model with the Framingham Heart Risk Score (FHRS) and QRisk3. METHODS: Our study included 31 599 participants aged 18-91 years from 2009 to 2018 in six Apollo Hospitals in India. A multistep risk factors selection process using Spearman correlation coefficient and propensity score matching yielded 21 risk factors. A deep learning hazards model was built on risk factors to predict event occurrence (classification) and time to event (hazards model) using multilayered neural network. Further, the model was validated with independent retrospective cohorts of participants from India and the Netherlands and compared with FHRS and QRisk3. RESULTS: The deep learning hazards model had a good performance (area under the curve (AUC) 0.853). Validation and comparative results showed AUCs between 0.84 and 0.92 with better positive likelihood ratio (AICVD -6.16 to FHRS -2.24 and QRisk3 -1.16) and accuracy (AICVD -80.15% to FHRS 59.71% and QRisk3 51.57%). In the Netherlands cohort, AICVD also outperformed the Framingham Heart Risk Model (AUC -0.737 vs 0.707). CONCLUSIONS: This study concludes that the novel AI-based CVD Risk Score has a higher predictive performance for cardiac events than conventional risk scores in Indian population. TRIAL REGISTRATION NUMBER: CTRI/2019/07/020471.",
    "verified": true,
    "counted_members": [
@@ -40949,7 +40952,7 @@
     "Delft University of Technology",
     "Department of Design, Organisation and Strategy, Faculty of Industrial Design Engineering, Delft University of Technology, Delft, The Netherlands"
    ],
-   "cited_by_count": 36,
+   "cited_by_count": 38,
    "abstract": "Background: Patients with cancer often have to make complex decisions about treatment, with the options varying in risk profiles and effects on survival and quality of life. Moreover, inefficient care paths make it hard for patients to participate in shared decision-making. Data-driven decision-support tools have the potential to empower patients, support personalized care, improve health outcomes and promote health equity. However, decision-support tools currently seldom consider quality of life or individual preferences, and their use in clinical practice remains limited, partly because they are not well integrated in patients' care paths. Aim and objectives: The central aim of the 4D PICTURE project is to redesign patients' care paths and develop and integrate evidence-based decision-support tools to improve decision-making processes in cancer care delivery. This article presents an overview of this international, interdisciplinary project. Design methods and analysis: In co-creation with patients and other stakeholders, we will develop data-driven decision-support tools for patients with breast cancer, prostate cancer and melanoma. We will support treatment decisions by using large, high-quality datasets with state-of-the-art prognostic algorithms. We will further develop a conversation tool, the Metaphor Menu, using text mining combined with citizen science techniques and linguistics, incorporating large datasets of patient experiences, values and preferences. We will further develop a promising methodology, MetroMapping, to redesign care paths. We will evaluate MetroMapping and these integrated decision-support tools, and ensure their sustainability using the Nonadoption, Abandonment, Scale-Up, Spread, and Sustainability (NASSS) framework. We will explore the generalizability of MetroMapping and the decision-support tools for other types of cancer and across other EU member states. Ethics: Through an embedded ethics approach, we will address social and ethical issues. Discussion: Improved care paths integrating comprehensive decision-support tools have the potential to empower patients, their significant others and healthcare providers in decision-making and improve outcomes. This project will strengthen health care at the system level by improving its resilience and efficiency.",
    "verified": true,
    "counted_members": [
