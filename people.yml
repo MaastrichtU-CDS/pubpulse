@@ -122,7 +122,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5024986698
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7161945525
     openalex_id: A5024986698
@@ -148,7 +148,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5013513157
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7128449036
     openalex_id: A5013513157
@@ -266,7 +266,7 @@ people:
       accepted: true
   identifier_discovery_checked_at: '2026-10-21'
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - slug: anshu-ankolekar
   name: Anshu Ankolekar
   profile_url: https://www.clinicaldatascience.nl/Staff/anshu-ankolekar
@@ -321,6 +321,7 @@ people:
       coauthor_profiles: []
       institution_match: true
       accepted: true
+  scholar_checked_at: '2027-01-01'
 - slug: ayesha-qayyum
   name: Ayesha Qayyum
   profile_url: https://www.clinicaldatascience.nl/ayesha-qayyum
@@ -371,7 +372,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5068696493
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7128449036
     openalex_id: A5068696493
@@ -866,6 +867,7 @@ people:
       accepted: true
   identifier_discovery_checked_at: '2026-12-21'
   resolved_at: '2026-12-23'
+  scholar_checked_at: '2027-01-01'
 - slug: ivan-zhovannik
   name: Ivan Zhovannik
   profile_url: https://www.clinicaldatascience.nl/ivan-zhovannik
@@ -995,7 +997,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5034589930
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7221757932
     openalex_id: A5034589930
@@ -1156,7 +1158,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-11-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - slug: leonard-wee
   name: Leonard Wee
   profile_url: https://www.clinicaldatascience.nl/leonard-wee
@@ -1174,7 +1176,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5004688031
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7220851390
     openalex_id: A5004688031
@@ -1621,7 +1623,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5068572381
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7128449036
     openalex_id: A5068572381
@@ -1725,7 +1727,7 @@ people:
   orcid_discovered: 0009-0002-3020-0030
   identifier_discovery_checked_at: '2026-10-21'
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - slug: prabash-darshanapriya-galgane-banduge
   name: Prabash Darshanapriya Galgane Banduge
   profile_url: https://www.clinicaldatascience.nl/prabash-darshanapriya-galgane-banduge
@@ -1807,6 +1809,7 @@ people:
       coauthor_profiles: []
       institution_match: false
       accepted: true
+  scholar_checked_at: '2027-01-01'
 - slug: ralph-brecheisen
   name: Ralph Brecheisen
   profile_url: https://www.clinicaldatascience.nl/ralph-brecheisen
@@ -1849,7 +1852,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5081642553
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7163123298
     openalex_id: A5081642553
@@ -1901,7 +1904,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5089485363
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W7161960653
     openalex_id: A5089485363
@@ -2078,7 +2081,7 @@ people:
   needs_review: false
   openalex_ids:
   - A5036827029
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
   publication_identity_sources:
   - work: W4412041683
     openalex_id: A5036827029
@@ -2301,6 +2304,7 @@ people:
       accepted: true
   identifier_discovery_checked_at: '2026-12-14'
   resolved_at: '2027-01-01'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: abhimanyu-anand
   name: Abhimanyu Anand
@@ -2742,7 +2746,7 @@ people:
   openalex_ids:
   - A5008606043
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: anke-bruninx
   name: Anke Bruninx
@@ -2934,6 +2938,7 @@ people:
         url: https://scholar.google.com/citations?user=aeK2yRsAAAAJ
       institution_match: false
       accepted: true
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: audrey-janssen
   name: Audrey Janssen
@@ -3089,7 +3094,7 @@ people:
   openalex_ids:
   - A5035571354
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - slug: carlos-santiago-rios
   name: Carlos Santiago Rios
   profile_url: https://www.clinicaldatascience.nl/carlos-santiago-rios
@@ -3704,6 +3709,7 @@ people:
   - A5075346171
   resolved_at: '2026-12-23'
   scholar_id: QLpfs2QAAAAJ
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: francesco-cellini
   name: Francesco Cellini
@@ -3814,7 +3820,7 @@ people:
       institution_match: true
       accepted: true
   identifier_discovery_checked_at: '2026-12-28'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: geetha-mahadevaiah
   name: Geetha Mahadevaiah
@@ -4199,7 +4205,7 @@ people:
   openalex_ids:
   - A5001452511
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: ibrahim-hadzic
   name: Ibrahim Hadzic
@@ -4649,7 +4655,7 @@ people:
   resolved_at: '2026-12-23'
   scholar_id: Pl8eLN0AAAAJ
   identifier_discovery_checked_at: '2026-11-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: manon-cloots
   name: Manon Cloots
@@ -5081,7 +5087,7 @@ people:
   openalex_ids:
   - A5101679672
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: ravindra-patil
   name: Ravindra Patil
@@ -5796,7 +5802,7 @@ people:
   resolved_at: '2026-12-23'
   publication_name_aliases:
   - Varsha; id_orcid 0000-0002-4756-2866 Gouthamchand
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: vasco-prudente
   name: Vasco Prudente
@@ -5936,6 +5942,7 @@ people:
   resolved_at: '2026-12-23'
   scholar_id: oyLJz7QAAAAJ
   identifier_discovery_checked_at: '2026-12-14'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: vincenzo-forte
   name: Vincenzo Forte
@@ -6350,7 +6357,7 @@ people:
   openalex_ids:
   - A5004657494
   resolved_at: '2026-12-23'
-  scholar_checked_at: '2026-12-02'
+  scholar_checked_at: '2027-01-01'
 - section: previous
   slug: zhixiang-wang
   name: Zhixiang Wang
