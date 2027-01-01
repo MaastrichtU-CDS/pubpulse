@@ -2325,6 +2325,7 @@ people:
     last_collaboration_date: null
     followup_until: null
     current_coauthors: []
+  identifier_discovery_checked_at: '2027-01-01'
 - section: previous
   slug: aiara-lobo-gomes
   name: Aiara Lobo Gomes
@@ -2454,6 +2455,7 @@ people:
   openalex_ids:
   - A5082702576
   resolved_at: '2026-12-23'
+  identifier_discovery_checked_at: '2027-01-01'
 - section: previous
   slug: alberto-traverso
   name: Alberto Traverso
@@ -4583,6 +4585,7 @@ people:
   openalex_ids:
   - A5009740275
   orcid_openalex: null
+  identifier_discovery_checked_at: '2027-01-01'
 - section: previous
   slug: maike-imkamp
   name: Maike Imkamp

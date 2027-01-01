@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:51:37+00:00",
+ "generated": "2027-01-01T15:23:28+00:00",
  "group_name": "Clinical Data Science (Maastro / Maastricht University)",
  "site_url": "https://maastrichtu-cds.github.io/pubpulse/",
  "repo_url": "https://github.com/MaastrichtU-CDS/pubpulse",
@@ -14464,10 +14464,7 @@
    "listed_elsewhere": false,
    "first_seen": "2026-10-21",
    "journal_impact": 13.2,
-   "journal_h_index": 331,
-   "identity_unconfirmed": [
-    "anshu-ankolekar"
-   ]
+   "journal_h_index": 331
   },
   {
    "id": "W7138207194",
